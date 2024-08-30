@@ -1,0 +1,64 @@
+ 
+### Setting up shell environment and defaults for environment vars ...
+ 
+ 
+### Printing basic job infos to stdout ...
+ 
+START_TIME             = 24-08-30 12:25:27 1725013527
+HOSTNAME               = n1902
+USER                   = st_ac125984
+SLURM_JOB_NAME         = ase_perf
+SLURM_JOB_ID           = 13356665
+SLURM_SUBMIT_DIR       = /lustre/home/st/st_us-031111/st_ac125984/emim_apax_trainings/performance_test_ase
+SLURM_JOB_NUM_NODES    = 1
+SLURM_CPUS_ON_NODE     = 1
+SLURM_NTASKS           = 1
+SLURM_JOB_NODELIST     = n1902
+---------------- ulimit -a -S ----------------
+core file size          (blocks, -c) 0
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 759438
+max locked memory       (kbytes, -l) unlimited
+max memory size         (kbytes, -m) 83886080
+open files                      (-n) 4096
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) 200000
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 16384
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+---------------- ulimit -a -H ----------------
+core file size          (blocks, -c) unlimited
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 759438
+max locked memory       (kbytes, -l) unlimited
+max memory size         (kbytes, -m) 83886080
+open files                      (-n) 131072
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) 200000
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 759438
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+----------------------------------------------
+ 
+### Creating TMP_WORK_DIR directory and changing to it ...
+ 
+TMP_BASE_DIR           = /tmp/st_ac125984.13356665
+JOB_WORK_DIR           = ase_perf.13356665.240830_122527
+TMP_WORK_DIR           = /tmp/st_ac125984.13356665/ase_perf.13356665.240830_122527
+mkdir: created directory '/tmp/st_ac125984.13356665/ase_perf.13356665.240830_122527'
+ 
+### Loading software module:
+ 
+ 
+### Copying input files to TMP_WORK_DIR:
+ 
