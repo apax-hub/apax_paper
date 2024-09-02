@@ -1,0 +1,77 @@
+2024-08-30 12:25:32,119 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-30 12:25:43,975 (WARNING): Please run 'dvc add train_atoms.extxyz' to track the file with DVC. Otherwise, it might end up being git tracked.
+2024-08-30 12:25:43,977 (WARNING): Please run 'dvc add val_atoms.extxyz' to track the file with DVC. Otherwise, it might end up being git tracked.
+2024-08-30 12:25:43,995 (WARNING): Please run 'dvc add emim_bf4/init_struc_480.extxyz' to track the file with DVC. Otherwise, it might end up being git tracked.
+2024-08-30 12:25:44,038 (WARNING): Please run 'dvc add emim_bf4/init_struc_960.extxyz' to track the file with DVC. Otherwise, it might end up being git tracked.
+2024-08-30 12:25:44,086 (WARNING): Please run 'dvc add emim_bf4/init_struc_1920.extxyz' to track the file with DVC. Otherwise, it might end up being git tracked.
+2024-08-30 12:25:44,143 (WARNING): Please run 'dvc add emim_bf4/init_struc_3840.extxyz' to track the file with DVC. Otherwise, it might end up being git tracked.
+2024-08-30 12:25:44,210 (WARNING): Please run 'dvc add emim_bf4/init_struc_7680.extxyz' to track the file with DVC. Otherwise, it might end up being git tracked.
+2024-08-30 12:25:44,293 (WARNING): Please run 'dvc add emim_bf4/init_struc_7680.extxyz' to track the file with DVC. Otherwise, it might end up being git tracked.
+2024-08-30 12:26:31,966 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-30 12:26:36,230 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-30 12:26:43,253 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-30 12:48:16,314 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-30 13:27:33,823 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-30 14:53:53,975 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-30 17:54:40,045 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-30 19:31:57,604 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-30 22:29:07,407 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 03:31:50,286 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 03:31:54,295 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 03:39:50,805 (INFO): Simulation took -475.48638129234314 seconds
+2024-08-31 03:39:55,280 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 03:53:00,606 (INFO): Simulation took -784.3418986797333 seconds
+2024-08-31 03:53:04,755 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 04:24:43,926 (INFO): Simulation took -1898.1702208518982 seconds
+2024-08-31 04:24:48,187 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 05:25:03,006 (INFO): Simulation took -3613.8296370506287 seconds
+2024-08-31 05:25:08,147 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 05:48:42,664 (INFO): Simulation took -1413.5351889133453 seconds
+2024-08-31 05:48:47,000 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 06:27:04,857 (INFO): Simulation took -2296.8677775859833 seconds
+2024-08-31 06:27:09,812 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 07:34:24,325 (INFO): Simulation took -4033.474291086197 seconds
+2024-08-31 07:34:42,623 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 07:34:47,035 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 07:49:24,470 (INFO): Simulation took -876.4053740501404 seconds
+2024-08-31 07:49:29,088 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 08:23:08,987 (INFO): Simulation took -2018.8950788974762 seconds
+2024-08-31 08:23:13,359 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 09:25:32,400 (INFO): Simulation took -3738.029690027237 seconds
+2024-08-31 09:25:59,506 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 11:23:54,495 (INFO): Simulation took -7073.715376377106 seconds
+2024-08-31 11:24:52,379 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 12:11:03,838 (INFO): Simulation took -2769.5346355438232 seconds
+2024-08-31 12:11:09,133 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 13:25:00,727 (INFO): Simulation took -4430.577627182007 seconds
+2024-08-31 13:26:22,608 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 15:41:04,070 (INFO): Simulation took -8078.608957529068 seconds
+2024-08-31 15:45:27,034 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 15:45:37,381 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 16:19:48,318 (INFO): Simulation took -2049.3493740558624 seconds
+2024-08-31 16:19:52,833 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 17:23:06,584 (INFO): Simulation took -3792.7217226028442 seconds
+2024-08-31 17:23:22,718 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 19:22:12,055 (INFO): Simulation took -7127.7870008945465 seconds
+2024-08-31 19:23:20,297 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-08-31 23:21:00,798 (INFO): Simulation took -14257.75018119812 seconds
+2024-08-31 23:21:17,018 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-09-01 01:03:00,675 (INFO): Simulation took -6102.414127826691 seconds
+2024-09-01 01:03:13,123 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-09-01 03:55:55,173 (INFO): Simulation took -10360.816085100174 seconds
+2024-09-01 03:57:44,924 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-09-01 09:22:39,363 (INFO): Simulation took -19490.511986017227 seconds
+2024-09-01 09:24:42,837 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-09-01 09:24:50,484 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-09-01 10:28:51,476 (INFO): Simulation took -3839.7875185012817 seconds
+2024-09-01 10:28:56,553 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-09-01 12:30:11,927 (INFO): Simulation took -7274.318848133087 seconds
+2024-09-01 12:33:28,066 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-09-01 16:36:04,773 (INFO): Simulation took -14551.387112617493 seconds
+2024-09-01 16:39:24,279 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-09-02 00:38:20,141 (INFO): Simulation took -28729.900655031204 seconds
+2024-09-02 00:41:33,073 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-09-02 04:10:15,888 (INFO): Simulation took -12516.884508132935 seconds
+2024-09-02 04:10:28,251 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
+2024-09-02 09:49:47,689 (INFO): Simulation took -20358.15860080719 seconds
+2024-09-02 09:49:55,951 (DEBUG): Welcome to IPS - the Interatomic Potential Suite!
