@@ -1,0 +1,5 @@
+outs:
+- md5: 7172665ec5e8486e8e5368065a6ac6a3
+  size: 12048953
+  hash: md5
+  path: val_atoms.extxyz
