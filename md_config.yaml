@@ -3,12 +3,12 @@ ensemble:
   dt: 0.5 # fs time step
   temperature_schedule:
     name: constant
-    T0: 400
+    T0: 200
   thermostat_chain:
     chain_length: 3
     chain_steps: 2
     sy_steps: 3
-    tau: 100
+    tau: 200 # steps that termostat uses to adaped to temp
 
 duration: 50_000 # fs
 n_inner: 100 # compiled innner steps

@@ -1,1 +1,2262 @@
-{}
+{
+    "load_model_AddData": {
+        "file": "train_atoms.extxyz",
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/load_model/AddData"
+        }
+    },
+    "load_model_AddData_1": {
+        "file": "val_atoms.extxyz",
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/load_model/AddData_1"
+        }
+    },
+    "load_model_Apax": {
+        "config": "configs/config_full.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "log_level": "info",
+        "model": null,
+        "model_directory": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/apax_model"
+        },
+        "train_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/train_atoms.extxyz"
+        },
+        "validation_data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "validation_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/val_atoms.extxyz"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/load_model/Apax"
+        }
+    },
+    "load_model_Apax_1": {
+        "config": "configs/config_full_2.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "log_level": "info",
+        "model": null,
+        "model_directory": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/apax_model"
+        },
+        "train_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/train_atoms.extxyz"
+        },
+        "validation_data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "validation_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/val_atoms.extxyz"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/load_model/Apax_1"
+        }
+    },
+    "load_model_Apax_2": {
+        "config": "configs/config_full_4.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "log_level": "info",
+        "model": null,
+        "model_directory": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/apax_model"
+        },
+        "train_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/train_atoms.extxyz"
+        },
+        "validation_data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "validation_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/val_atoms.extxyz"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/load_model/Apax_2"
+        }
+    },
+    "load_model_Apax_3": {
+        "config": "configs/config_full_8.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "log_level": "info",
+        "model": null,
+        "model_directory": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/apax_model"
+        },
+        "train_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/train_atoms.extxyz"
+        },
+        "validation_data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "validation_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/val_atoms.extxyz"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/load_model/Apax_3"
+        }
+    },
+    "load_model_Apax_4": {
+        "config": "configs/config_shallow_8.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "log_level": "info",
+        "model": null,
+        "model_directory": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/apax_model"
+        },
+        "train_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/train_atoms.extxyz"
+        },
+        "validation_data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "validation_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/val_atoms.extxyz"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/load_model/Apax_4"
+        }
+    },
+    "load_model_Apax_5": {
+        "config": "configs/config_shallow_16.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "log_level": "info",
+        "model": null,
+        "model_directory": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/apax_model"
+        },
+        "train_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/train_atoms.extxyz"
+        },
+        "validation_data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "validation_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/val_atoms.extxyz"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/load_model/Apax_5"
+        }
+    },
+    "load_model_Apax_6": {
+        "config": "configs/config_shallow_32.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "log_level": "info",
+        "model": null,
+        "model_directory": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/apax_model"
+        },
+        "train_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/train_atoms.extxyz"
+        },
+        "validation_data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "validation_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/val_atoms.extxyz"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/load_model/Apax_6"
+        }
+    },
+    "md_480_AddData": {
+        "file": "emim_bf4/init_struc_480.extxyz",
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_480/AddData"
+        }
+    },
+    "md_480_md_1_model": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_480_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_480/md_1_model"
+        }
+    },
+    "md_480_md_full_2": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_480_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_480/md_full_2"
+        }
+    },
+    "md_480_md_full_4": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_480_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_2",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_480/md_full_4"
+        }
+    },
+    "md_480_md_full_8": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_480_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_3",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_480/md_full_8"
+        }
+    },
+    "md_480_md_shallow_8": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_480_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_4",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_480/md_shallow_8"
+        }
+    },
+    "md_480_md_shallow_16": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_480_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_5",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_480/md_shallow_16"
+        }
+    },
+    "md_480_md_shallow_32": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_480_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_6",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_480/md_shallow_32"
+        }
+    },
+    "md_960_AddData": {
+        "file": "emim_bf4/init_struc_960.extxyz",
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_960/AddData"
+        }
+    },
+    "md_960_md_1_model": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_960_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_960/md_1_model"
+        }
+    },
+    "md_960_md_full_2": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_960_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_960/md_full_2"
+        }
+    },
+    "md_960_md_full_4": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_960_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_2",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_960/md_full_4"
+        }
+    },
+    "md_960_md_full_8": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_960_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_3",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_960/md_full_8"
+        }
+    },
+    "md_960_md_shallow_8": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_960_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_4",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_960/md_shallow_8"
+        }
+    },
+    "md_960_md_shallow_16": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_960_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_5",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_960/md_shallow_16"
+        }
+    },
+    "md_960_md_shallow_32": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_960_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_6",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_960/md_shallow_32"
+        }
+    },
+    "md_1920_AddData": {
+        "file": "emim_bf4/init_struc_1920.extxyz",
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_1920/AddData"
+        }
+    },
+    "md_1920_md_1_model": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_1920_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_1920/md_1_model"
+        }
+    },
+    "md_1920_md_full_2": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_1920_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_1920/md_full_2"
+        }
+    },
+    "md_1920_md_full_4": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_1920_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_2",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_1920/md_full_4"
+        }
+    },
+    "md_1920_md_full_8": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_1920_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_3",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_1920/md_full_8"
+        }
+    },
+    "md_1920_md_shallow_8": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_1920_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_4",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_1920/md_shallow_8"
+        }
+    },
+    "md_1920_md_shallow_16": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_1920_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_5",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_1920/md_shallow_16"
+        }
+    },
+    "md_1920_md_shallow_32": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_1920_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_6",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_1920/md_shallow_32"
+        }
+    },
+    "md_3840_AddData": {
+        "file": "emim_bf4/init_struc_3840.extxyz",
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_3840/AddData"
+        }
+    },
+    "md_3840_md_1_model": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_3840_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_3840/md_1_model"
+        }
+    },
+    "md_3840_md_full_2": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_3840_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_3840/md_full_2"
+        }
+    },
+    "md_3840_md_full_4": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_3840_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_2",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_3840/md_full_4"
+        }
+    },
+    "md_3840_md_full_8": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_3840_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_3",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_3840/md_full_8"
+        }
+    },
+    "md_3840_md_shallow_8": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_3840_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_4",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_3840/md_shallow_8"
+        }
+    },
+    "md_3840_md_shallow_16": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_3840_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_5",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_3840/md_shallow_16"
+        }
+    },
+    "md_3840_md_shallow_32": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_3840_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_6",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_3840/md_shallow_32"
+        }
+    },
+    "md_7680_AddData": {
+        "file": "emim_bf4/init_struc_7680.extxyz",
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_7680/AddData"
+        }
+    },
+    "md_7680_md_1_model": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_7680_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_7680/md_1_model"
+        }
+    },
+    "md_7680_md_full_2": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_7680_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_7680/md_full_2"
+        }
+    },
+    "md_7680_md_full_4": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_7680_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_2",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_7680/md_full_4"
+        }
+    },
+    "md_7680_md_full_8": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_7680_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_3",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_7680/md_full_8"
+        }
+    },
+    "md_7680_md_shallow_8": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_7680_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_4",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_7680/md_shallow_8"
+        }
+    },
+    "md_7680_md_shallow_16": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_7680_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_5",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_7680/md_shallow_16"
+        }
+    },
+    "md_7680_md_shallow_32": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "md_7680_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "load_model_Apax_6",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/md_7680/md_shallow_32"
+        }
+    },
+    "chuncked_training_Apax": {
+        "config": "configs/config_shallow_256.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "log_level": "info",
+        "model": null,
+        "model_directory": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/apax_model"
+        },
+        "train_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/train_atoms.extxyz"
+        },
+        "validation_data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "load_model_AddData_1",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "validation_data_file": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/val_atoms.extxyz"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/chuncked_training/Apax"
+        }
+    },
+    "chuncked_training_AddData": {
+        "file": "emim_bf4/init_struc_7680.extxyz",
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/chuncked_training/AddData"
+        }
+    },
+    "chuncked_training_md_normal": {
+        "config": "md_config.yaml",
+        "data": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "ipsuite.nodes",
+                        "cls": "AddData",
+                        "name": "chuncked_training_AddData",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": "atoms",
+                "item": null
+            }
+        },
+        "init_struc_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/initial_structure.extxyz"
+        },
+        "model": {
+            "_type": "znflow.Connection",
+            "value": {
+                "instance": {
+                    "_type": "zntrack.Node",
+                    "value": {
+                        "module": "apax.nodes.model",
+                        "cls": "Apax",
+                        "name": "chuncked_training_Apax",
+                        "remote": null,
+                        "rev": null
+                    }
+                },
+                "attribute": null,
+                "item": null
+            }
+        },
+        "sim_dir": {
+            "_type": "pathlib.Path",
+            "value": "$nwd$/md"
+        },
+        "nwd": {
+            "_type": "pathlib.Path",
+            "value": "nodes/chuncked_training/md_normal"
+        }
+    }
+}

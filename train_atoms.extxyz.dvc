@@ -1,0 +1,5 @@
+outs:
+- md5: f9ac370ceca7b1eb87c644df7f159e7f
+  size: 24097783
+  hash: md5
+  path: train_atoms.extxyz

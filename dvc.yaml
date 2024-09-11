@@ -1,1 +1,925 @@
-{}
+stages:
+  load_model_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name load_model_AddData
+    deps:
+    - train_atoms.extxyz
+    params:
+    - load_model_AddData
+    outs:
+    - nodes/load_model/AddData/atoms.h5
+    metrics:
+    - nodes/load_model/AddData/node-meta.json:
+        cache: false
+  load_model_AddData_1:
+    cmd: zntrack run ipsuite.nodes.AddData --name load_model_AddData_1
+    deps:
+    - val_atoms.extxyz
+    params:
+    - load_model_AddData_1
+    outs:
+    - nodes/load_model/AddData_1/atoms.h5
+    metrics:
+    - nodes/load_model/AddData_1/node-meta.json:
+        cache: false
+  load_model_Apax:
+    cmd: zntrack run apax.nodes.model.Apax --name load_model_Apax
+    deps:
+    - nodes/load_model/AddData/atoms.h5
+    - nodes/load_model/AddData/node-meta.json
+    - nodes/load_model/AddData_1/atoms.h5
+    - nodes/load_model/AddData_1/node-meta.json
+    params:
+    - load_model_Apax
+    - configs/config_full.yaml:
+    outs:
+    - nodes/load_model/Apax/apax_model
+    - nodes/load_model/Apax/train_atoms.extxyz
+    - nodes/load_model/Apax/val_atoms.extxyz
+    metrics:
+    - nodes/load_model/Apax/metrics.json:
+        cache: false
+    - nodes/load_model/Apax/node-meta.json:
+        cache: false
+  load_model_Apax_1:
+    cmd: zntrack run apax.nodes.model.Apax --name load_model_Apax_1
+    deps:
+    - nodes/load_model/AddData/atoms.h5
+    - nodes/load_model/AddData/node-meta.json
+    - nodes/load_model/AddData_1/atoms.h5
+    - nodes/load_model/AddData_1/node-meta.json
+    params:
+    - load_model_Apax_1
+    - configs/config_full_2.yaml:
+    outs:
+    - nodes/load_model/Apax_1/apax_model
+    - nodes/load_model/Apax_1/train_atoms.extxyz
+    - nodes/load_model/Apax_1/val_atoms.extxyz
+    metrics:
+    - nodes/load_model/Apax_1/metrics.json:
+        cache: false
+    - nodes/load_model/Apax_1/node-meta.json:
+        cache: false
+  load_model_Apax_2:
+    cmd: zntrack run apax.nodes.model.Apax --name load_model_Apax_2
+    deps:
+    - nodes/load_model/AddData/atoms.h5
+    - nodes/load_model/AddData/node-meta.json
+    - nodes/load_model/AddData_1/atoms.h5
+    - nodes/load_model/AddData_1/node-meta.json
+    params:
+    - load_model_Apax_2
+    - configs/config_full_4.yaml:
+    outs:
+    - nodes/load_model/Apax_2/apax_model
+    - nodes/load_model/Apax_2/train_atoms.extxyz
+    - nodes/load_model/Apax_2/val_atoms.extxyz
+    metrics:
+    - nodes/load_model/Apax_2/metrics.json:
+        cache: false
+    - nodes/load_model/Apax_2/node-meta.json:
+        cache: false
+  load_model_Apax_3:
+    cmd: zntrack run apax.nodes.model.Apax --name load_model_Apax_3
+    deps:
+    - nodes/load_model/AddData/atoms.h5
+    - nodes/load_model/AddData/node-meta.json
+    - nodes/load_model/AddData_1/atoms.h5
+    - nodes/load_model/AddData_1/node-meta.json
+    params:
+    - load_model_Apax_3
+    - configs/config_full_8.yaml:
+    outs:
+    - nodes/load_model/Apax_3/apax_model
+    - nodes/load_model/Apax_3/train_atoms.extxyz
+    - nodes/load_model/Apax_3/val_atoms.extxyz
+    metrics:
+    - nodes/load_model/Apax_3/metrics.json:
+        cache: false
+    - nodes/load_model/Apax_3/node-meta.json:
+        cache: false
+  load_model_Apax_4:
+    cmd: zntrack run apax.nodes.model.Apax --name load_model_Apax_4
+    deps:
+    - nodes/load_model/AddData/atoms.h5
+    - nodes/load_model/AddData/node-meta.json
+    - nodes/load_model/AddData_1/atoms.h5
+    - nodes/load_model/AddData_1/node-meta.json
+    params:
+    - load_model_Apax_4
+    - configs/config_shallow_8.yaml:
+    outs:
+    - nodes/load_model/Apax_4/apax_model
+    - nodes/load_model/Apax_4/train_atoms.extxyz
+    - nodes/load_model/Apax_4/val_atoms.extxyz
+    metrics:
+    - nodes/load_model/Apax_4/metrics.json:
+        cache: false
+    - nodes/load_model/Apax_4/node-meta.json:
+        cache: false
+  load_model_Apax_5:
+    cmd: zntrack run apax.nodes.model.Apax --name load_model_Apax_5
+    deps:
+    - nodes/load_model/AddData/atoms.h5
+    - nodes/load_model/AddData/node-meta.json
+    - nodes/load_model/AddData_1/atoms.h5
+    - nodes/load_model/AddData_1/node-meta.json
+    params:
+    - load_model_Apax_5
+    - configs/config_shallow_16.yaml:
+    outs:
+    - nodes/load_model/Apax_5/apax_model
+    - nodes/load_model/Apax_5/train_atoms.extxyz
+    - nodes/load_model/Apax_5/val_atoms.extxyz
+    metrics:
+    - nodes/load_model/Apax_5/metrics.json:
+        cache: false
+    - nodes/load_model/Apax_5/node-meta.json:
+        cache: false
+  load_model_Apax_6:
+    cmd: zntrack run apax.nodes.model.Apax --name load_model_Apax_6
+    deps:
+    - nodes/load_model/AddData/atoms.h5
+    - nodes/load_model/AddData/node-meta.json
+    - nodes/load_model/AddData_1/atoms.h5
+    - nodes/load_model/AddData_1/node-meta.json
+    params:
+    - load_model_Apax_6
+    - configs/config_shallow_32.yaml:
+    outs:
+    - nodes/load_model/Apax_6/apax_model
+    - nodes/load_model/Apax_6/train_atoms.extxyz
+    - nodes/load_model/Apax_6/val_atoms.extxyz
+    metrics:
+    - nodes/load_model/Apax_6/metrics.json:
+        cache: false
+    - nodes/load_model/Apax_6/node-meta.json:
+        cache: false
+  md_480_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name md_480_AddData
+    deps:
+    - emim_bf4/init_struc_480.extxyz
+    params:
+    - md_480_AddData
+    outs:
+    - nodes/md_480/AddData/atoms.h5
+    metrics:
+    - nodes/md_480/AddData/node-meta.json:
+        cache: false
+  md_480_md_1_model:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_1_model
+    deps:
+    - nodes/load_model/Apax/apax_model
+    - nodes/load_model/Apax/metrics.json
+    - nodes/load_model/Apax/node-meta.json
+    - nodes/load_model/Apax/train_atoms.extxyz
+    - nodes/load_model/Apax/val_atoms.extxyz
+    - nodes/md_480/AddData/atoms.h5
+    - nodes/md_480/AddData/node-meta.json
+    params:
+    - md_480_md_1_model
+    - md_config.yaml:
+    outs:
+    - nodes/md_480/md_1_model/initial_structure.extxyz
+    - nodes/md_480/md_1_model/md
+    metrics:
+    - nodes/md_480/md_1_model/node-meta.json:
+        cache: false
+  md_480_md_full_2:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_full_2
+    deps:
+    - nodes/load_model/Apax_1/apax_model
+    - nodes/load_model/Apax_1/metrics.json
+    - nodes/load_model/Apax_1/node-meta.json
+    - nodes/load_model/Apax_1/train_atoms.extxyz
+    - nodes/load_model/Apax_1/val_atoms.extxyz
+    - nodes/md_480/AddData/atoms.h5
+    - nodes/md_480/AddData/node-meta.json
+    params:
+    - md_480_md_full_2
+    - md_config.yaml:
+    outs:
+    - nodes/md_480/md_full_2/initial_structure.extxyz
+    - nodes/md_480/md_full_2/md
+    metrics:
+    - nodes/md_480/md_full_2/node-meta.json:
+        cache: false
+  md_480_md_full_4:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_full_4
+    deps:
+    - nodes/load_model/Apax_2/apax_model
+    - nodes/load_model/Apax_2/metrics.json
+    - nodes/load_model/Apax_2/node-meta.json
+    - nodes/load_model/Apax_2/train_atoms.extxyz
+    - nodes/load_model/Apax_2/val_atoms.extxyz
+    - nodes/md_480/AddData/atoms.h5
+    - nodes/md_480/AddData/node-meta.json
+    params:
+    - md_480_md_full_4
+    - md_config.yaml:
+    outs:
+    - nodes/md_480/md_full_4/initial_structure.extxyz
+    - nodes/md_480/md_full_4/md
+    metrics:
+    - nodes/md_480/md_full_4/node-meta.json:
+        cache: false
+  md_480_md_full_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_full_8
+    deps:
+    - nodes/load_model/Apax_3/apax_model
+    - nodes/load_model/Apax_3/metrics.json
+    - nodes/load_model/Apax_3/node-meta.json
+    - nodes/load_model/Apax_3/train_atoms.extxyz
+    - nodes/load_model/Apax_3/val_atoms.extxyz
+    - nodes/md_480/AddData/atoms.h5
+    - nodes/md_480/AddData/node-meta.json
+    params:
+    - md_480_md_full_8
+    - md_config.yaml:
+    outs:
+    - nodes/md_480/md_full_8/initial_structure.extxyz
+    - nodes/md_480/md_full_8/md
+    metrics:
+    - nodes/md_480/md_full_8/node-meta.json:
+        cache: false
+  md_480_md_shallow_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_shallow_8
+    deps:
+    - nodes/load_model/Apax_4/apax_model
+    - nodes/load_model/Apax_4/metrics.json
+    - nodes/load_model/Apax_4/node-meta.json
+    - nodes/load_model/Apax_4/train_atoms.extxyz
+    - nodes/load_model/Apax_4/val_atoms.extxyz
+    - nodes/md_480/AddData/atoms.h5
+    - nodes/md_480/AddData/node-meta.json
+    params:
+    - md_480_md_shallow_8
+    - md_config.yaml:
+    outs:
+    - nodes/md_480/md_shallow_8/initial_structure.extxyz
+    - nodes/md_480/md_shallow_8/md
+    metrics:
+    - nodes/md_480/md_shallow_8/node-meta.json:
+        cache: false
+  md_480_md_shallow_16:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_shallow_16
+    deps:
+    - nodes/load_model/Apax_5/apax_model
+    - nodes/load_model/Apax_5/metrics.json
+    - nodes/load_model/Apax_5/node-meta.json
+    - nodes/load_model/Apax_5/train_atoms.extxyz
+    - nodes/load_model/Apax_5/val_atoms.extxyz
+    - nodes/md_480/AddData/atoms.h5
+    - nodes/md_480/AddData/node-meta.json
+    params:
+    - md_480_md_shallow_16
+    - md_config.yaml:
+    outs:
+    - nodes/md_480/md_shallow_16/initial_structure.extxyz
+    - nodes/md_480/md_shallow_16/md
+    metrics:
+    - nodes/md_480/md_shallow_16/node-meta.json:
+        cache: false
+  md_480_md_shallow_32:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_shallow_32
+    deps:
+    - nodes/load_model/Apax_6/apax_model
+    - nodes/load_model/Apax_6/metrics.json
+    - nodes/load_model/Apax_6/node-meta.json
+    - nodes/load_model/Apax_6/train_atoms.extxyz
+    - nodes/load_model/Apax_6/val_atoms.extxyz
+    - nodes/md_480/AddData/atoms.h5
+    - nodes/md_480/AddData/node-meta.json
+    params:
+    - md_480_md_shallow_32
+    - md_config.yaml:
+    outs:
+    - nodes/md_480/md_shallow_32/initial_structure.extxyz
+    - nodes/md_480/md_shallow_32/md
+    metrics:
+    - nodes/md_480/md_shallow_32/node-meta.json:
+        cache: false
+  md_960_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name md_960_AddData
+    deps:
+    - emim_bf4/init_struc_960.extxyz
+    params:
+    - md_960_AddData
+    outs:
+    - nodes/md_960/AddData/atoms.h5
+    metrics:
+    - nodes/md_960/AddData/node-meta.json:
+        cache: false
+  md_960_md_1_model:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_1_model
+    deps:
+    - nodes/load_model/Apax/apax_model
+    - nodes/load_model/Apax/metrics.json
+    - nodes/load_model/Apax/node-meta.json
+    - nodes/load_model/Apax/train_atoms.extxyz
+    - nodes/load_model/Apax/val_atoms.extxyz
+    - nodes/md_960/AddData/atoms.h5
+    - nodes/md_960/AddData/node-meta.json
+    params:
+    - md_960_md_1_model
+    - md_config.yaml:
+    outs:
+    - nodes/md_960/md_1_model/initial_structure.extxyz
+    - nodes/md_960/md_1_model/md
+    metrics:
+    - nodes/md_960/md_1_model/node-meta.json:
+        cache: false
+  md_960_md_full_2:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_full_2
+    deps:
+    - nodes/load_model/Apax_1/apax_model
+    - nodes/load_model/Apax_1/metrics.json
+    - nodes/load_model/Apax_1/node-meta.json
+    - nodes/load_model/Apax_1/train_atoms.extxyz
+    - nodes/load_model/Apax_1/val_atoms.extxyz
+    - nodes/md_960/AddData/atoms.h5
+    - nodes/md_960/AddData/node-meta.json
+    params:
+    - md_960_md_full_2
+    - md_config.yaml:
+    outs:
+    - nodes/md_960/md_full_2/initial_structure.extxyz
+    - nodes/md_960/md_full_2/md
+    metrics:
+    - nodes/md_960/md_full_2/node-meta.json:
+        cache: false
+  md_960_md_full_4:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_full_4
+    deps:
+    - nodes/load_model/Apax_2/apax_model
+    - nodes/load_model/Apax_2/metrics.json
+    - nodes/load_model/Apax_2/node-meta.json
+    - nodes/load_model/Apax_2/train_atoms.extxyz
+    - nodes/load_model/Apax_2/val_atoms.extxyz
+    - nodes/md_960/AddData/atoms.h5
+    - nodes/md_960/AddData/node-meta.json
+    params:
+    - md_960_md_full_4
+    - md_config.yaml:
+    outs:
+    - nodes/md_960/md_full_4/initial_structure.extxyz
+    - nodes/md_960/md_full_4/md
+    metrics:
+    - nodes/md_960/md_full_4/node-meta.json:
+        cache: false
+  md_960_md_full_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_full_8
+    deps:
+    - nodes/load_model/Apax_3/apax_model
+    - nodes/load_model/Apax_3/metrics.json
+    - nodes/load_model/Apax_3/node-meta.json
+    - nodes/load_model/Apax_3/train_atoms.extxyz
+    - nodes/load_model/Apax_3/val_atoms.extxyz
+    - nodes/md_960/AddData/atoms.h5
+    - nodes/md_960/AddData/node-meta.json
+    params:
+    - md_960_md_full_8
+    - md_config.yaml:
+    outs:
+    - nodes/md_960/md_full_8/initial_structure.extxyz
+    - nodes/md_960/md_full_8/md
+    metrics:
+    - nodes/md_960/md_full_8/node-meta.json:
+        cache: false
+  md_960_md_shallow_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_shallow_8
+    deps:
+    - nodes/load_model/Apax_4/apax_model
+    - nodes/load_model/Apax_4/metrics.json
+    - nodes/load_model/Apax_4/node-meta.json
+    - nodes/load_model/Apax_4/train_atoms.extxyz
+    - nodes/load_model/Apax_4/val_atoms.extxyz
+    - nodes/md_960/AddData/atoms.h5
+    - nodes/md_960/AddData/node-meta.json
+    params:
+    - md_960_md_shallow_8
+    - md_config.yaml:
+    outs:
+    - nodes/md_960/md_shallow_8/initial_structure.extxyz
+    - nodes/md_960/md_shallow_8/md
+    metrics:
+    - nodes/md_960/md_shallow_8/node-meta.json:
+        cache: false
+  md_960_md_shallow_16:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_shallow_16
+    deps:
+    - nodes/load_model/Apax_5/apax_model
+    - nodes/load_model/Apax_5/metrics.json
+    - nodes/load_model/Apax_5/node-meta.json
+    - nodes/load_model/Apax_5/train_atoms.extxyz
+    - nodes/load_model/Apax_5/val_atoms.extxyz
+    - nodes/md_960/AddData/atoms.h5
+    - nodes/md_960/AddData/node-meta.json
+    params:
+    - md_960_md_shallow_16
+    - md_config.yaml:
+    outs:
+    - nodes/md_960/md_shallow_16/initial_structure.extxyz
+    - nodes/md_960/md_shallow_16/md
+    metrics:
+    - nodes/md_960/md_shallow_16/node-meta.json:
+        cache: false
+  md_960_md_shallow_32:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_shallow_32
+    deps:
+    - nodes/load_model/Apax_6/apax_model
+    - nodes/load_model/Apax_6/metrics.json
+    - nodes/load_model/Apax_6/node-meta.json
+    - nodes/load_model/Apax_6/train_atoms.extxyz
+    - nodes/load_model/Apax_6/val_atoms.extxyz
+    - nodes/md_960/AddData/atoms.h5
+    - nodes/md_960/AddData/node-meta.json
+    params:
+    - md_960_md_shallow_32
+    - md_config.yaml:
+    outs:
+    - nodes/md_960/md_shallow_32/initial_structure.extxyz
+    - nodes/md_960/md_shallow_32/md
+    metrics:
+    - nodes/md_960/md_shallow_32/node-meta.json:
+        cache: false
+  md_1920_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name md_1920_AddData
+    deps:
+    - emim_bf4/init_struc_1920.extxyz
+    params:
+    - md_1920_AddData
+    outs:
+    - nodes/md_1920/AddData/atoms.h5
+    metrics:
+    - nodes/md_1920/AddData/node-meta.json:
+        cache: false
+  md_1920_md_1_model:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_1_model
+    deps:
+    - nodes/load_model/Apax/apax_model
+    - nodes/load_model/Apax/metrics.json
+    - nodes/load_model/Apax/node-meta.json
+    - nodes/load_model/Apax/train_atoms.extxyz
+    - nodes/load_model/Apax/val_atoms.extxyz
+    - nodes/md_1920/AddData/atoms.h5
+    - nodes/md_1920/AddData/node-meta.json
+    params:
+    - md_1920_md_1_model
+    - md_config.yaml:
+    outs:
+    - nodes/md_1920/md_1_model/initial_structure.extxyz
+    - nodes/md_1920/md_1_model/md
+    metrics:
+    - nodes/md_1920/md_1_model/node-meta.json:
+        cache: false
+  md_1920_md_full_2:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_full_2
+    deps:
+    - nodes/load_model/Apax_1/apax_model
+    - nodes/load_model/Apax_1/metrics.json
+    - nodes/load_model/Apax_1/node-meta.json
+    - nodes/load_model/Apax_1/train_atoms.extxyz
+    - nodes/load_model/Apax_1/val_atoms.extxyz
+    - nodes/md_1920/AddData/atoms.h5
+    - nodes/md_1920/AddData/node-meta.json
+    params:
+    - md_1920_md_full_2
+    - md_config.yaml:
+    outs:
+    - nodes/md_1920/md_full_2/initial_structure.extxyz
+    - nodes/md_1920/md_full_2/md
+    metrics:
+    - nodes/md_1920/md_full_2/node-meta.json:
+        cache: false
+  md_1920_md_full_4:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_full_4
+    deps:
+    - nodes/load_model/Apax_2/apax_model
+    - nodes/load_model/Apax_2/metrics.json
+    - nodes/load_model/Apax_2/node-meta.json
+    - nodes/load_model/Apax_2/train_atoms.extxyz
+    - nodes/load_model/Apax_2/val_atoms.extxyz
+    - nodes/md_1920/AddData/atoms.h5
+    - nodes/md_1920/AddData/node-meta.json
+    params:
+    - md_1920_md_full_4
+    - md_config.yaml:
+    outs:
+    - nodes/md_1920/md_full_4/initial_structure.extxyz
+    - nodes/md_1920/md_full_4/md
+    metrics:
+    - nodes/md_1920/md_full_4/node-meta.json:
+        cache: false
+  md_1920_md_full_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_full_8
+    deps:
+    - nodes/load_model/Apax_3/apax_model
+    - nodes/load_model/Apax_3/metrics.json
+    - nodes/load_model/Apax_3/node-meta.json
+    - nodes/load_model/Apax_3/train_atoms.extxyz
+    - nodes/load_model/Apax_3/val_atoms.extxyz
+    - nodes/md_1920/AddData/atoms.h5
+    - nodes/md_1920/AddData/node-meta.json
+    params:
+    - md_1920_md_full_8
+    - md_config.yaml:
+    outs:
+    - nodes/md_1920/md_full_8/initial_structure.extxyz
+    - nodes/md_1920/md_full_8/md
+    metrics:
+    - nodes/md_1920/md_full_8/node-meta.json:
+        cache: false
+  md_1920_md_shallow_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_shallow_8
+    deps:
+    - nodes/load_model/Apax_4/apax_model
+    - nodes/load_model/Apax_4/metrics.json
+    - nodes/load_model/Apax_4/node-meta.json
+    - nodes/load_model/Apax_4/train_atoms.extxyz
+    - nodes/load_model/Apax_4/val_atoms.extxyz
+    - nodes/md_1920/AddData/atoms.h5
+    - nodes/md_1920/AddData/node-meta.json
+    params:
+    - md_1920_md_shallow_8
+    - md_config.yaml:
+    outs:
+    - nodes/md_1920/md_shallow_8/initial_structure.extxyz
+    - nodes/md_1920/md_shallow_8/md
+    metrics:
+    - nodes/md_1920/md_shallow_8/node-meta.json:
+        cache: false
+  md_1920_md_shallow_16:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_shallow_16
+    deps:
+    - nodes/load_model/Apax_5/apax_model
+    - nodes/load_model/Apax_5/metrics.json
+    - nodes/load_model/Apax_5/node-meta.json
+    - nodes/load_model/Apax_5/train_atoms.extxyz
+    - nodes/load_model/Apax_5/val_atoms.extxyz
+    - nodes/md_1920/AddData/atoms.h5
+    - nodes/md_1920/AddData/node-meta.json
+    params:
+    - md_1920_md_shallow_16
+    - md_config.yaml:
+    outs:
+    - nodes/md_1920/md_shallow_16/initial_structure.extxyz
+    - nodes/md_1920/md_shallow_16/md
+    metrics:
+    - nodes/md_1920/md_shallow_16/node-meta.json:
+        cache: false
+  md_1920_md_shallow_32:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_shallow_32
+    deps:
+    - nodes/load_model/Apax_6/apax_model
+    - nodes/load_model/Apax_6/metrics.json
+    - nodes/load_model/Apax_6/node-meta.json
+    - nodes/load_model/Apax_6/train_atoms.extxyz
+    - nodes/load_model/Apax_6/val_atoms.extxyz
+    - nodes/md_1920/AddData/atoms.h5
+    - nodes/md_1920/AddData/node-meta.json
+    params:
+    - md_1920_md_shallow_32
+    - md_config.yaml:
+    outs:
+    - nodes/md_1920/md_shallow_32/initial_structure.extxyz
+    - nodes/md_1920/md_shallow_32/md
+    metrics:
+    - nodes/md_1920/md_shallow_32/node-meta.json:
+        cache: false
+  md_3840_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name md_3840_AddData
+    deps:
+    - emim_bf4/init_struc_3840.extxyz
+    params:
+    - md_3840_AddData
+    outs:
+    - nodes/md_3840/AddData/atoms.h5
+    metrics:
+    - nodes/md_3840/AddData/node-meta.json:
+        cache: false
+  md_3840_md_1_model:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_1_model
+    deps:
+    - nodes/load_model/Apax/apax_model
+    - nodes/load_model/Apax/metrics.json
+    - nodes/load_model/Apax/node-meta.json
+    - nodes/load_model/Apax/train_atoms.extxyz
+    - nodes/load_model/Apax/val_atoms.extxyz
+    - nodes/md_3840/AddData/atoms.h5
+    - nodes/md_3840/AddData/node-meta.json
+    params:
+    - md_3840_md_1_model
+    - md_config.yaml:
+    outs:
+    - nodes/md_3840/md_1_model/initial_structure.extxyz
+    - nodes/md_3840/md_1_model/md
+    metrics:
+    - nodes/md_3840/md_1_model/node-meta.json:
+        cache: false
+  md_3840_md_full_2:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_full_2
+    deps:
+    - nodes/load_model/Apax_1/apax_model
+    - nodes/load_model/Apax_1/metrics.json
+    - nodes/load_model/Apax_1/node-meta.json
+    - nodes/load_model/Apax_1/train_atoms.extxyz
+    - nodes/load_model/Apax_1/val_atoms.extxyz
+    - nodes/md_3840/AddData/atoms.h5
+    - nodes/md_3840/AddData/node-meta.json
+    params:
+    - md_3840_md_full_2
+    - md_config.yaml:
+    outs:
+    - nodes/md_3840/md_full_2/initial_structure.extxyz
+    - nodes/md_3840/md_full_2/md
+    metrics:
+    - nodes/md_3840/md_full_2/node-meta.json:
+        cache: false
+  md_3840_md_full_4:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_full_4
+    deps:
+    - nodes/load_model/Apax_2/apax_model
+    - nodes/load_model/Apax_2/metrics.json
+    - nodes/load_model/Apax_2/node-meta.json
+    - nodes/load_model/Apax_2/train_atoms.extxyz
+    - nodes/load_model/Apax_2/val_atoms.extxyz
+    - nodes/md_3840/AddData/atoms.h5
+    - nodes/md_3840/AddData/node-meta.json
+    params:
+    - md_3840_md_full_4
+    - md_config.yaml:
+    outs:
+    - nodes/md_3840/md_full_4/initial_structure.extxyz
+    - nodes/md_3840/md_full_4/md
+    metrics:
+    - nodes/md_3840/md_full_4/node-meta.json:
+        cache: false
+  md_3840_md_full_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_full_8
+    deps:
+    - nodes/load_model/Apax_3/apax_model
+    - nodes/load_model/Apax_3/metrics.json
+    - nodes/load_model/Apax_3/node-meta.json
+    - nodes/load_model/Apax_3/train_atoms.extxyz
+    - nodes/load_model/Apax_3/val_atoms.extxyz
+    - nodes/md_3840/AddData/atoms.h5
+    - nodes/md_3840/AddData/node-meta.json
+    params:
+    - md_3840_md_full_8
+    - md_config.yaml:
+    outs:
+    - nodes/md_3840/md_full_8/initial_structure.extxyz
+    - nodes/md_3840/md_full_8/md
+    metrics:
+    - nodes/md_3840/md_full_8/node-meta.json:
+        cache: false
+  md_3840_md_shallow_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_shallow_8
+    deps:
+    - nodes/load_model/Apax_4/apax_model
+    - nodes/load_model/Apax_4/metrics.json
+    - nodes/load_model/Apax_4/node-meta.json
+    - nodes/load_model/Apax_4/train_atoms.extxyz
+    - nodes/load_model/Apax_4/val_atoms.extxyz
+    - nodes/md_3840/AddData/atoms.h5
+    - nodes/md_3840/AddData/node-meta.json
+    params:
+    - md_3840_md_shallow_8
+    - md_config.yaml:
+    outs:
+    - nodes/md_3840/md_shallow_8/initial_structure.extxyz
+    - nodes/md_3840/md_shallow_8/md
+    metrics:
+    - nodes/md_3840/md_shallow_8/node-meta.json:
+        cache: false
+  md_3840_md_shallow_16:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_shallow_16
+    deps:
+    - nodes/load_model/Apax_5/apax_model
+    - nodes/load_model/Apax_5/metrics.json
+    - nodes/load_model/Apax_5/node-meta.json
+    - nodes/load_model/Apax_5/train_atoms.extxyz
+    - nodes/load_model/Apax_5/val_atoms.extxyz
+    - nodes/md_3840/AddData/atoms.h5
+    - nodes/md_3840/AddData/node-meta.json
+    params:
+    - md_3840_md_shallow_16
+    - md_config.yaml:
+    outs:
+    - nodes/md_3840/md_shallow_16/initial_structure.extxyz
+    - nodes/md_3840/md_shallow_16/md
+    metrics:
+    - nodes/md_3840/md_shallow_16/node-meta.json:
+        cache: false
+  md_3840_md_shallow_32:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_shallow_32
+    deps:
+    - nodes/load_model/Apax_6/apax_model
+    - nodes/load_model/Apax_6/metrics.json
+    - nodes/load_model/Apax_6/node-meta.json
+    - nodes/load_model/Apax_6/train_atoms.extxyz
+    - nodes/load_model/Apax_6/val_atoms.extxyz
+    - nodes/md_3840/AddData/atoms.h5
+    - nodes/md_3840/AddData/node-meta.json
+    params:
+    - md_3840_md_shallow_32
+    - md_config.yaml:
+    outs:
+    - nodes/md_3840/md_shallow_32/initial_structure.extxyz
+    - nodes/md_3840/md_shallow_32/md
+    metrics:
+    - nodes/md_3840/md_shallow_32/node-meta.json:
+        cache: false
+  md_7680_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name md_7680_AddData
+    deps:
+    - emim_bf4/init_struc_7680.extxyz
+    params:
+    - md_7680_AddData
+    outs:
+    - nodes/md_7680/AddData/atoms.h5
+    metrics:
+    - nodes/md_7680/AddData/node-meta.json:
+        cache: false
+  md_7680_md_1_model:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_1_model
+    deps:
+    - nodes/load_model/Apax/apax_model
+    - nodes/load_model/Apax/metrics.json
+    - nodes/load_model/Apax/node-meta.json
+    - nodes/load_model/Apax/train_atoms.extxyz
+    - nodes/load_model/Apax/val_atoms.extxyz
+    - nodes/md_7680/AddData/atoms.h5
+    - nodes/md_7680/AddData/node-meta.json
+    params:
+    - md_7680_md_1_model
+    - md_config.yaml:
+    outs:
+    - nodes/md_7680/md_1_model/initial_structure.extxyz
+    - nodes/md_7680/md_1_model/md
+    metrics:
+    - nodes/md_7680/md_1_model/node-meta.json:
+        cache: false
+  md_7680_md_full_2:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_full_2
+    deps:
+    - nodes/load_model/Apax_1/apax_model
+    - nodes/load_model/Apax_1/metrics.json
+    - nodes/load_model/Apax_1/node-meta.json
+    - nodes/load_model/Apax_1/train_atoms.extxyz
+    - nodes/load_model/Apax_1/val_atoms.extxyz
+    - nodes/md_7680/AddData/atoms.h5
+    - nodes/md_7680/AddData/node-meta.json
+    params:
+    - md_7680_md_full_2
+    - md_config.yaml:
+    outs:
+    - nodes/md_7680/md_full_2/initial_structure.extxyz
+    - nodes/md_7680/md_full_2/md
+    metrics:
+    - nodes/md_7680/md_full_2/node-meta.json:
+        cache: false
+  md_7680_md_full_4:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_full_4
+    deps:
+    - nodes/load_model/Apax_2/apax_model
+    - nodes/load_model/Apax_2/metrics.json
+    - nodes/load_model/Apax_2/node-meta.json
+    - nodes/load_model/Apax_2/train_atoms.extxyz
+    - nodes/load_model/Apax_2/val_atoms.extxyz
+    - nodes/md_7680/AddData/atoms.h5
+    - nodes/md_7680/AddData/node-meta.json
+    params:
+    - md_7680_md_full_4
+    - md_config.yaml:
+    outs:
+    - nodes/md_7680/md_full_4/initial_structure.extxyz
+    - nodes/md_7680/md_full_4/md
+    metrics:
+    - nodes/md_7680/md_full_4/node-meta.json:
+        cache: false
+  md_7680_md_full_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_full_8
+    deps:
+    - nodes/load_model/Apax_3/apax_model
+    - nodes/load_model/Apax_3/metrics.json
+    - nodes/load_model/Apax_3/node-meta.json
+    - nodes/load_model/Apax_3/train_atoms.extxyz
+    - nodes/load_model/Apax_3/val_atoms.extxyz
+    - nodes/md_7680/AddData/atoms.h5
+    - nodes/md_7680/AddData/node-meta.json
+    params:
+    - md_7680_md_full_8
+    - md_config.yaml:
+    outs:
+    - nodes/md_7680/md_full_8/initial_structure.extxyz
+    - nodes/md_7680/md_full_8/md
+    metrics:
+    - nodes/md_7680/md_full_8/node-meta.json:
+        cache: false
+  md_7680_md_shallow_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_shallow_8
+    deps:
+    - nodes/load_model/Apax_4/apax_model
+    - nodes/load_model/Apax_4/metrics.json
+    - nodes/load_model/Apax_4/node-meta.json
+    - nodes/load_model/Apax_4/train_atoms.extxyz
+    - nodes/load_model/Apax_4/val_atoms.extxyz
+    - nodes/md_7680/AddData/atoms.h5
+    - nodes/md_7680/AddData/node-meta.json
+    params:
+    - md_7680_md_shallow_8
+    - md_config.yaml:
+    outs:
+    - nodes/md_7680/md_shallow_8/initial_structure.extxyz
+    - nodes/md_7680/md_shallow_8/md
+    metrics:
+    - nodes/md_7680/md_shallow_8/node-meta.json:
+        cache: false
+  md_7680_md_shallow_16:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_shallow_16
+    deps:
+    - nodes/load_model/Apax_5/apax_model
+    - nodes/load_model/Apax_5/metrics.json
+    - nodes/load_model/Apax_5/node-meta.json
+    - nodes/load_model/Apax_5/train_atoms.extxyz
+    - nodes/load_model/Apax_5/val_atoms.extxyz
+    - nodes/md_7680/AddData/atoms.h5
+    - nodes/md_7680/AddData/node-meta.json
+    params:
+    - md_7680_md_shallow_16
+    - md_config.yaml:
+    outs:
+    - nodes/md_7680/md_shallow_16/initial_structure.extxyz
+    - nodes/md_7680/md_shallow_16/md
+    metrics:
+    - nodes/md_7680/md_shallow_16/node-meta.json:
+        cache: false
+  md_7680_md_shallow_32:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_shallow_32
+    deps:
+    - nodes/load_model/Apax_6/apax_model
+    - nodes/load_model/Apax_6/metrics.json
+    - nodes/load_model/Apax_6/node-meta.json
+    - nodes/load_model/Apax_6/train_atoms.extxyz
+    - nodes/load_model/Apax_6/val_atoms.extxyz
+    - nodes/md_7680/AddData/atoms.h5
+    - nodes/md_7680/AddData/node-meta.json
+    params:
+    - md_7680_md_shallow_32
+    - md_config.yaml:
+    outs:
+    - nodes/md_7680/md_shallow_32/initial_structure.extxyz
+    - nodes/md_7680/md_shallow_32/md
+    metrics:
+    - nodes/md_7680/md_shallow_32/node-meta.json:
+        cache: false
+  chuncked_training_Apax:
+    cmd: zntrack run apax.nodes.model.Apax --name chuncked_training_Apax
+    deps:
+    - nodes/load_model/AddData/atoms.h5
+    - nodes/load_model/AddData/node-meta.json
+    - nodes/load_model/AddData_1/atoms.h5
+    - nodes/load_model/AddData_1/node-meta.json
+    params:
+    - chuncked_training_Apax
+    - configs/config_shallow_256.yaml:
+    outs:
+    - nodes/chuncked_training/Apax/apax_model
+    - nodes/chuncked_training/Apax/train_atoms.extxyz
+    - nodes/chuncked_training/Apax/val_atoms.extxyz
+    metrics:
+    - nodes/chuncked_training/Apax/metrics.json:
+        cache: false
+    - nodes/chuncked_training/Apax/node-meta.json:
+        cache: false
+  chuncked_training_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name chuncked_training_AddData
+    deps:
+    - emim_bf4/init_struc_7680.extxyz
+    params:
+    - chuncked_training_AddData
+    outs:
+    - nodes/chuncked_training/AddData/atoms.h5
+    metrics:
+    - nodes/chuncked_training/AddData/node-meta.json:
+        cache: false
+  chuncked_training_md_normal:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name chuncked_training_md_normal
+    deps:
+    - nodes/chuncked_training/AddData/atoms.h5
+    - nodes/chuncked_training/AddData/node-meta.json
+    - nodes/chuncked_training/Apax/apax_model
+    - nodes/chuncked_training/Apax/metrics.json
+    - nodes/chuncked_training/Apax/node-meta.json
+    - nodes/chuncked_training/Apax/train_atoms.extxyz
+    - nodes/chuncked_training/Apax/val_atoms.extxyz
+    params:
+    - chuncked_training_md_normal
+    - md_config.yaml:
+    outs:
+    - nodes/chuncked_training/md_normal/initial_structure.extxyz
+    - nodes/chuncked_training/md_normal/md
+    metrics:
+    - nodes/chuncked_training/md_normal/node-meta.json:
+        cache: false

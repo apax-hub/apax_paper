@@ -7,7 +7,7 @@
 #       --mail-user='your E-Mail address'
 #SBATCH --nodes=1
 #SBATCH --ntasks-per-node=1
-#SBATCH --mem=80GB
+#SBATCH --mem=100GB
 #SBATCH --time=72:00:00
 #SBATCH --gres=gpu:1
 #SBATCH --signal=B:USR1@600

@@ -1,1 +1,148 @@
-{}
+chuncked_training_AddData:
+    lines_to_read: null
+chuncked_training_Apax:
+    nl_skin: 0.5
+    transformations: null
+chuncked_training_md_normal:
+    data_id: -1
+    repeat: null
+load_model_AddData:
+    lines_to_read: null
+load_model_AddData_1:
+    lines_to_read: null
+load_model_Apax:
+    nl_skin: 0.5
+    transformations: null
+load_model_Apax_1:
+    nl_skin: 0.5
+    transformations: null
+load_model_Apax_2:
+    nl_skin: 0.5
+    transformations: null
+load_model_Apax_3:
+    nl_skin: 0.5
+    transformations: null
+load_model_Apax_4:
+    nl_skin: 0.5
+    transformations: null
+load_model_Apax_5:
+    nl_skin: 0.5
+    transformations: null
+load_model_Apax_6:
+    nl_skin: 0.5
+    transformations: null
+md_1920_AddData:
+    lines_to_read: null
+md_1920_md_1_model:
+    data_id: -1
+    repeat: null
+md_1920_md_full_2:
+    data_id: -1
+    repeat: null
+md_1920_md_full_4:
+    data_id: -1
+    repeat: null
+md_1920_md_full_8:
+    data_id: -1
+    repeat: null
+md_1920_md_shallow_16:
+    data_id: -1
+    repeat: null
+md_1920_md_shallow_32:
+    data_id: -1
+    repeat: null
+md_1920_md_shallow_8:
+    data_id: -1
+    repeat: null
+md_3840_AddData:
+    lines_to_read: null
+md_3840_md_1_model:
+    data_id: -1
+    repeat: null
+md_3840_md_full_2:
+    data_id: -1
+    repeat: null
+md_3840_md_full_4:
+    data_id: -1
+    repeat: null
+md_3840_md_full_8:
+    data_id: -1
+    repeat: null
+md_3840_md_shallow_16:
+    data_id: -1
+    repeat: null
+md_3840_md_shallow_32:
+    data_id: -1
+    repeat: null
+md_3840_md_shallow_8:
+    data_id: -1
+    repeat: null
+md_480_AddData:
+    lines_to_read: null
+md_480_md_1_model:
+    data_id: -1
+    repeat: null
+md_480_md_full_2:
+    data_id: -1
+    repeat: null
+md_480_md_full_4:
+    data_id: -1
+    repeat: null
+md_480_md_full_8:
+    data_id: -1
+    repeat: null
+md_480_md_shallow_16:
+    data_id: -1
+    repeat: null
+md_480_md_shallow_32:
+    data_id: -1
+    repeat: null
+md_480_md_shallow_8:
+    data_id: -1
+    repeat: null
+md_7680_AddData:
+    lines_to_read: null
+md_7680_md_1_model:
+    data_id: -1
+    repeat: null
+md_7680_md_full_2:
+    data_id: -1
+    repeat: null
+md_7680_md_full_4:
+    data_id: -1
+    repeat: null
+md_7680_md_full_8:
+    data_id: -1
+    repeat: null
+md_7680_md_shallow_16:
+    data_id: -1
+    repeat: null
+md_7680_md_shallow_32:
+    data_id: -1
+    repeat: null
+md_7680_md_shallow_8:
+    data_id: -1
+    repeat: null
+md_960_AddData:
+    lines_to_read: null
+md_960_md_1_model:
+    data_id: -1
+    repeat: null
+md_960_md_full_2:
+    data_id: -1
+    repeat: null
+md_960_md_full_4:
+    data_id: -1
+    repeat: null
+md_960_md_full_8:
+    data_id: -1
+    repeat: null
+md_960_md_shallow_16:
+    data_id: -1
+    repeat: null
+md_960_md_shallow_32:
+    data_id: -1
+    repeat: null
+md_960_md_shallow_8:
+    data_id: -1
+    repeat: null
