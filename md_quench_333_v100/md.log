@@ -1,0 +1,11 @@
+INFO | 15:16:41 | reading structure
+INFO | 15:16:43 | Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO | 15:16:43 | Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO | 15:16:43 | initializing model
+INFO | 15:16:44 | loading checkpoint from /tmp/st_ac125984.13448832/li3po4.13448832.240911_151204/test_li3po4/higher_lr_longer_basis12_p50/best
+INFO | 15:16:44 | Bulding Standard model
+INFO | 15:16:44 | initializing simulation
+INFO | 15:16:57 | running simulation for 250.0 ps
+WARNING | 15:42:02 | SaveArgs.aggregate is deprecated, please use custom TypeHandler (https://orbax.readthedocs.io/en/latest/custom_handlers.html#typehandler) or contact Orbax team to migrate before August 1st, 2024.
+INFO | 15:42:02 | simulation finished after: 1505.16 s
+INFO | 15:42:02 | performance summary: 14.35 ns/day, 2.32 mu s/step/atom
