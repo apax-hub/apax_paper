@@ -1,0 +1,5 @@
+outs:
+- md5: bbc402d2d7121b45213a88dd992fc080
+  size: 10019792
+  hash: md5
+  path: checkpoint

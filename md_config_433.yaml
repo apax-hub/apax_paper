@@ -1,0 +1,27 @@
+ensemble:
+  name: nvt
+  dt: 2.0 # fs time step
+  temperature_schedule:
+    name: constant
+    T0: 600 # K
+  thermostat_chain:
+    chain_length: 3
+    chain_steps: 2
+    sy_steps: 3
+    tau: 100
+
+duration: 250_000 # fs
+n_inner: 1000 # compiled innner steps
+sampling_rate: 1000  # dump interval
+buffer_size: 100
+dr_threshold: 0.5 # Neighborlist skin
+extra_capacity: 0
+
+sim_dir: md_quench_433_v100
+initial_structure: data/li3po4_opt_433.extxyz
+load_momenta: true
+traj_name: md.h5
+restart: true
+checkpoint_interval: 50_000
+disable_pbar: false
+seed: 1

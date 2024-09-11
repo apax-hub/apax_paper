@@ -1,0 +1,5 @@
+outs:
+- md5: b6b7b6e7565387e3675aaadcdc0f492e
+  size: 88522
+  hash: md5
+  path: train_val_idxs.npz

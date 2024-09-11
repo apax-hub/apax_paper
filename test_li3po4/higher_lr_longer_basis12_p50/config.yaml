@@ -1,0 +1,90 @@
+callbacks:
+- name: csv
+checkpoints:
+  base_model_checkpoint: null
+  ckpt_interval: 500
+  reset_layers: []
+data:
+  additional_properties_info: {}
+  batch_size: 1
+  data_path: data/li3po4-joint-together.xyz
+  dataset:
+    processing: cached
+    shuffle_buffer_size: 1000
+  directory: test_li3po4
+  energy_unit: eV
+  experiment: higher_lr_longer_basis12_p50
+  n_train: 10000
+  n_valid: 1000
+  pos_unit: Ang
+  scale_method: per_element_force_rms_scale
+  scale_options: {}
+  shift_method: per_element_regression_shift
+  shift_options:
+    energy_regularisation: 1.0
+  test_data_path: null
+  train_data_path: null
+  val_data_path: null
+  valid_batch_size: 100
+data_parallel: true
+loss:
+- atoms_exponent: 1
+  loss_type: huber
+  name: energy
+  parameters:
+    delta: 0.15
+  weight: 1.0
+- atoms_exponent: 1
+  loss_type: huber
+  name: forces
+  parameters:
+    delta: 0.15
+  weight: 2.5
+metrics:
+- name: energy
+  reductions:
+  - mae
+- name: forces
+  reductions:
+  - mae
+model:
+  b_init: zeros
+  basis:
+    n_basis: 10
+    name: bessel
+    r_max: 5.0
+  calc_stress: false
+  descriptor_dtype: fp32
+  emb_init: uniform
+  ensemble: null
+  n_contr: 8
+  n_radial: 5
+  name: gmnn
+  nn:
+  - 256
+  - 128
+  readout_dtype: fp32
+  scale_shift_dtype: fp64
+  use_ntk: false
+  use_zbl: false
+  w_init: lecun
+n_epochs: 2000
+n_jitted_steps: 1
+optimizer:
+  emb_lr: 0.006
+  kwargs: {}
+  name: adam
+  nn_lr: 0.0075
+  scale_lr: 0.001
+  schedule:
+    decay_factor: 0.9
+    name: cyclic_cosine
+    period: 50
+  shift_lr: 0.001
+  zbl_lr: 0.001
+patience: null
+progress_bar:
+  disable_batch_pbar: true
+  disable_epoch_pbar: false
+seed: 1
+weight_average: null

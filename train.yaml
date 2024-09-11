@@ -1,0 +1,81 @@
+n_epochs: 2000
+seed: 1
+# n_models: 1
+n_jitted_steps: 1
+
+data:
+  directory: test_li3po4
+  experiment: higher_lr_longer_basis12_p50
+  dataset:
+    processing: cached
+  data_path: data/li3po4-joint-together.xyz
+
+  n_train: 10000
+  n_valid: 1000
+  
+
+  batch_size: 1
+  valid_batch_size: 100
+
+model:
+  name: gmnn
+  basis: 
+    name: bessel
+    n_basis: 10
+    r_max: 5.0
+
+  n_radial: 5
+  nn: [256, 128]
+
+  w_init: lecun
+  b_init: zeros
+  use_ntk: false
+
+  use_zbl: false
+  calc_stress: false
+
+  descriptor_dtype: fp32
+  readout_dtype: fp32
+  scale_shift_dtype: fp64
+
+
+metrics:
+  - name: energy
+    reductions: [mae]
+  - name: forces
+    reductions: [mae]
+
+loss:
+  - name: energy
+    loss_type: huber
+    parameters:
+      delta: 0.15
+    weight: 1.0
+  - name: forces
+    loss_type: huber
+    parameters:
+      delta: 0.15
+    weight: 2.5
+
+
+callbacks:
+- name: csv
+
+optimizer:
+  name: adam
+  emb_lr:   0.006
+  nn_lr:    0.0075
+  scale_lr: 0.001
+  shift_lr: 0.001
+
+  schedule:
+    name: cyclic_cosine
+    period: 50
+    decay_factor: 0.90
+
+checkpoints:
+  ckpt_interval: 500
+
+progress_bar: 
+  disable_epoch_pbar: false
+  disable_batch_pbar: true

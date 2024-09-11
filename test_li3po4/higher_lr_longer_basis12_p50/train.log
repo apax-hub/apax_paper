@@ -1,0 +1,14 @@
+INFO | 11:46:21 | Running on [CudaDevice(id=0)]
+INFO | 11:46:21 | Initializing Callbacks
+INFO | 11:46:21 | Initializing Loss Function
+INFO | 11:46:21 | Initializing Metrics
+INFO | 11:46:21 | Running Input Pipeline
+INFO | 11:46:21 | Reading data file data/li3po4-joint-together.xyz
+INFO | 11:46:43 | Found n_train: 10000, n_val: 1000
+INFO | 11:47:14 | Computing per element energy regression.
+INFO | 11:47:15 | Bulding Standard model
+INFO | 11:47:15 | initializing 1 model(s)
+INFO | 11:47:23 | Initializing Optimizer
+INFO | 11:47:23 | Beginning Training
+WARNING | 11:48:30 | SaveArgs.aggregate is deprecated, please use custom TypeHandler (https://orbax.readthedocs.io/en/latest/custom_handlers.html#typehandler) or contact Orbax team to migrate before August 1st, 2024.
+INFO | 00:39:44 | Finished training
