@@ -1,0 +1,5 @@
+[core]
+    remote = origin
+['remote "origin"']
+    url = s3://moritz-rene.schaefer/li3po4_benchmark
+    endpointurl = https://minio.icp.uni-stuttgart.de
