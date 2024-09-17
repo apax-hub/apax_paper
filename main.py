@@ -1,10 +1,9 @@
 import ipsuite as ips
-import mace_models
 from ase import units
 import apax.nodes
 
 
-project = ips.Project(automatic_node_names=True, remove_existing_graph=True)
+project = ips.Project(automatic_node_names=True, remove_existing_graph=False)
 
 nvt_thermostat = ips.calculators.LangevinThermostat(
     temperature=400, friction=0.01, time_step=0.5
@@ -68,7 +67,7 @@ for _ in range(5):
             model=apax_model,
             thermostat=nvt_thermostat,
             modifiers=[],
-            steps=100_000,
+            steps=25_000,
             sampling_rate=1000,
             name="md_normal"
         )
@@ -79,7 +78,7 @@ for _ in range(5):
             model=apax_model_full_2,
             thermostat=nvt_thermostat,
             modifiers=[],
-            steps=100_000,
+            steps=25_000,
             sampling_rate=1000,
             name="md_full_2"
         )
@@ -90,7 +89,7 @@ for _ in range(5):
             model=apax_model_full_4,
             thermostat=nvt_thermostat,
             modifiers=[],
-            steps=100_000,
+            steps=25_000,
             sampling_rate=1000,
             name="md_full_4"
         )
@@ -101,7 +100,7 @@ for _ in range(5):
             model=apax_model_full_8,
             thermostat=nvt_thermostat,
             modifiers=[],
-            steps=100_000,
+            steps=25_000,
             sampling_rate=1000,
             name="md_full_8"
         )
@@ -112,7 +111,7 @@ for _ in range(5):
             model=apax_model_shallow_8,
             thermostat=nvt_thermostat,
             modifiers=[],
-            steps=100_000,
+            steps=25_000,
             sampling_rate=1000,
             name="md_shallow_8"
         )
@@ -123,7 +122,7 @@ for _ in range(5):
             model=apax_model_shallow_16,
             thermostat=nvt_thermostat,
             modifiers=[],
-            steps=100_000,
+            steps=25_000,
             sampling_rate=1000,
             name="md_shallow_16"
         )
@@ -134,28 +133,11 @@ for _ in range(5):
             model=apax_model_shallow_32,
             thermostat=nvt_thermostat,
             modifiers=[],
-            steps=100_000,
+            steps=25_000,
             sampling_rate=1000,
             name="md_shallow_32"
         )
 
     x *= 2
-
-with project.group("chuncked_training"):
-        apax_model_shallow_256 = apax.nodes.Apax(
-            config=f"configs/config_shallow_256.yaml",
-            data=train_atoms.atoms,
-            validation_data=val_atoms.atoms,
-        )
         
-        init_struc = ips.data_loading.AddData(f'emim_bf4/init_struc_7680.extxyz')
-
-        md_shallow_32 = apax.nodes.ApaxJaxMD(
-            data=init_struc.atoms,
-            data_id=-1,
-            model=apax_model_shallow_32,
-            config='md_config.yaml',
-            name="md_normal"
-        )
-        
-project.run()
+project.build()

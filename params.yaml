@@ -19,7 +19,7 @@ md_1920_md_full_2:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_1920_md_full_2+thermostat:
@@ -37,7 +37,7 @@ md_1920_md_full_4:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_1920_md_full_4+thermostat:
@@ -55,7 +55,7 @@ md_1920_md_full_8:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_1920_md_full_8+thermostat:
@@ -73,7 +73,7 @@ md_1920_md_normal:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_1920_md_normal+thermostat:
@@ -91,7 +91,7 @@ md_1920_md_shallow_16:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_1920_md_shallow_16+thermostat:
@@ -109,7 +109,7 @@ md_1920_md_shallow_32:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_1920_md_shallow_32+thermostat:
@@ -127,7 +127,7 @@ md_1920_md_shallow_8:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_1920_md_shallow_8+thermostat:
@@ -147,7 +147,7 @@ md_3840_md_full_2:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_3840_md_full_2+thermostat:
@@ -165,7 +165,7 @@ md_3840_md_full_4:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_3840_md_full_4+thermostat:
@@ -183,7 +183,7 @@ md_3840_md_full_8:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_3840_md_full_8+thermostat:
@@ -201,7 +201,7 @@ md_3840_md_normal:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_3840_md_normal+thermostat:
@@ -219,7 +219,7 @@ md_3840_md_shallow_16:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_3840_md_shallow_16+thermostat:
@@ -237,7 +237,7 @@ md_3840_md_shallow_32:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_3840_md_shallow_32+thermostat:
@@ -255,7 +255,7 @@ md_3840_md_shallow_8:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_3840_md_shallow_8+thermostat:
@@ -275,7 +275,7 @@ md_480_md_full_2:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_480_md_full_2+thermostat:
@@ -293,7 +293,7 @@ md_480_md_full_4:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_480_md_full_4+thermostat:
@@ -311,7 +311,7 @@ md_480_md_full_8:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_480_md_full_8+thermostat:
@@ -329,7 +329,7 @@ md_480_md_normal:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_480_md_normal+thermostat:
@@ -347,7 +347,7 @@ md_480_md_shallow_16:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_480_md_shallow_16+thermostat:
@@ -365,7 +365,7 @@ md_480_md_shallow_32:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_480_md_shallow_32+thermostat:
@@ -383,7 +383,7 @@ md_480_md_shallow_8:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_480_md_shallow_8+thermostat:
@@ -403,7 +403,7 @@ md_7680_md_full_2:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_7680_md_full_2+thermostat:
@@ -421,7 +421,7 @@ md_7680_md_full_4:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_7680_md_full_4+thermostat:
@@ -439,7 +439,7 @@ md_7680_md_full_8:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_7680_md_full_8+thermostat:
@@ -457,7 +457,7 @@ md_7680_md_normal:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_7680_md_normal+thermostat:
@@ -475,7 +475,7 @@ md_7680_md_shallow_16:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_7680_md_shallow_16+thermostat:
@@ -493,7 +493,7 @@ md_7680_md_shallow_32:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_7680_md_shallow_32+thermostat:
@@ -511,7 +511,7 @@ md_7680_md_shallow_8:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_7680_md_shallow_8+thermostat:
@@ -531,7 +531,7 @@ md_960_md_full_2:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_960_md_full_2+thermostat:
@@ -549,7 +549,7 @@ md_960_md_full_4:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_960_md_full_4+thermostat:
@@ -567,7 +567,7 @@ md_960_md_full_8:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_960_md_full_8+thermostat:
@@ -585,7 +585,7 @@ md_960_md_normal:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_960_md_normal+thermostat:
@@ -603,7 +603,7 @@ md_960_md_shallow_16:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_960_md_shallow_16+thermostat:
@@ -621,7 +621,7 @@ md_960_md_shallow_32:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_960_md_shallow_32+thermostat:
@@ -639,7 +639,7 @@ md_960_md_shallow_8:
     - 1
     sampling_rate: 1000
     seed: 42
-    steps: 100000
+    steps: 25000
     use_momenta: false
     wrap: false
 md_960_md_shallow_8+thermostat:

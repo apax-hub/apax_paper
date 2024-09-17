@@ -1041,7 +1041,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_480_md_normal+thermostat:
@@ -1051,8 +1051,8 @@ stages:
     outs:
     - path: nodes/md_480/md_normal/metrics_dict.csv
       hash: md5
-      md5: 7188b40f00541dc92bb28a83290a8f4c
-      size: 4362
+      md5: 63712607a77e92f1b1550b9d261532fa
+      size: 1094
     - path: nodes/md_480/md_normal/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1060,7 +1060,7 @@ stages:
       nfiles: 1
     - path: nodes/md_480/md_normal/node-meta.json
       hash: md5
-      md5: 0c52770323af1fa408c99bce5161068e
+      md5: 66d2f81c1dd59bc0187d0dfd194eabd0
       size: 64
     - path: nodes/md_480/md_normal/steps_before_stopping.json
       hash: md5
@@ -1068,8 +1068,8 @@ stages:
       size: 2
     - path: nodes/md_480/md_normal/structures.h5
       hash: md5
-      md5: a182c8907d78f10126096a6350c2fe0e
-      size: 4495172
+      md5: 3780f24552032a96133ffe698f30308e
+      size: 1204622
     - path: nodes/md_480/md_normal/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1119,7 +1119,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_480_md_full_2+thermostat:
@@ -1129,8 +1129,8 @@ stages:
     outs:
     - path: nodes/md_480/md_full_2/metrics_dict.csv
       hash: md5
-      md5: 2db1816643f06961abbda125bc2e1be8
-      size: 4334
+      md5: 59f579ac838d431308d8b8ff2037f13b
+      size: 1093
     - path: nodes/md_480/md_full_2/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1138,7 +1138,7 @@ stages:
       nfiles: 1
     - path: nodes/md_480/md_full_2/node-meta.json
       hash: md5
-      md5: da3c7441ca337cafac73e7ac29775ba9
+      md5: 5bbd9592e7d5698d5b2263a9ca77d625
       size: 64
     - path: nodes/md_480/md_full_2/steps_before_stopping.json
       hash: md5
@@ -1146,8 +1146,8 @@ stages:
       size: 2
     - path: nodes/md_480/md_full_2/structures.h5
       hash: md5
-      md5: 6aebb83ffa3d1dfc8cc29aa09adb6304
-      size: 5578369
+      md5: 3f8c9cef2937ee3389181c1d0114026c
+      size: 2658272
     - path: nodes/md_480/md_full_2/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1197,7 +1197,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_480_md_full_4+thermostat:
@@ -1207,8 +1207,8 @@ stages:
     outs:
     - path: nodes/md_480/md_full_4/metrics_dict.csv
       hash: md5
-      md5: 16e1dd6ed5fc9664c024b24084cd6fd8
-      size: 4346
+      md5: 80d358a75e2d5736c5ee45dcc79c1038
+      size: 1095
     - path: nodes/md_480/md_full_4/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1216,7 +1216,7 @@ stages:
       nfiles: 1
     - path: nodes/md_480/md_full_4/node-meta.json
       hash: md5
-      md5: 74540e3c06a4b7002d0ba6068230ef8c
+      md5: 1aa75690b7087c93eea4f46008551798
       size: 64
     - path: nodes/md_480/md_full_4/steps_before_stopping.json
       hash: md5
@@ -1224,8 +1224,8 @@ stages:
       size: 2
     - path: nodes/md_480/md_full_4/structures.h5
       hash: md5
-      md5: 47dfa16937b5b2eeae79a7d8b37e4dcc
-      size: 5603319
+      md5: 0a1627cb84614cc765e574ce2925e8e0
+      size: 3797739
     - path: nodes/md_480/md_full_4/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1275,7 +1275,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_480_md_full_8+thermostat:
@@ -1285,8 +1285,8 @@ stages:
     outs:
     - path: nodes/md_480/md_full_8/metrics_dict.csv
       hash: md5
-      md5: 88a03d6fbe203281fe1848317a60c1ed
-      size: 4361
+      md5: 8b56befc96b2bcfeb3e79095945600ea
+      size: 1084
     - path: nodes/md_480/md_full_8/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1294,7 +1294,7 @@ stages:
       nfiles: 1
     - path: nodes/md_480/md_full_8/node-meta.json
       hash: md5
-      md5: a24aa94aeb62b86e1b75d94b35860b1a
+      md5: cb1e60d6e97fa657c316e16aec3369fb
       size: 64
     - path: nodes/md_480/md_full_8/steps_before_stopping.json
       hash: md5
@@ -1302,8 +1302,8 @@ stages:
       size: 2
     - path: nodes/md_480/md_full_8/structures.h5
       hash: md5
-      md5: c0ad33e163956d89c0990224b5c9cc44
-      size: 5601766
+      md5: 3ff6569557186d98c41d1981b032ea5c
+      size: 6022143
     - path: nodes/md_480/md_full_8/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1353,7 +1353,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_480_md_shallow_8+thermostat:
@@ -1363,8 +1363,8 @@ stages:
     outs:
     - path: nodes/md_480/md_shallow_8/metrics_dict.csv
       hash: md5
-      md5: 492de8de14f7cc3fb1e4f2f319221047
-      size: 4343
+      md5: 7560186e01edbacd2ab49aec5ebf05c8
+      size: 1086
     - path: nodes/md_480/md_shallow_8/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1372,7 +1372,7 @@ stages:
       nfiles: 1
     - path: nodes/md_480/md_shallow_8/node-meta.json
       hash: md5
-      md5: 12b48dc118aa9f3152c987dee965f38a
+      md5: 4ce2db2d36b9dcb2a33b1896fda94a64
       size: 64
     - path: nodes/md_480/md_shallow_8/steps_before_stopping.json
       hash: md5
@@ -1380,8 +1380,8 @@ stages:
       size: 2
     - path: nodes/md_480/md_shallow_8/structures.h5
       hash: md5
-      md5: 4db4f5c64e7b76817ebd0d0674368be7
-      size: 14493026
+      md5: 4037241b4746378e1a561cc2914f961d
+      size: 3725158
     - path: nodes/md_480/md_shallow_8/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1431,7 +1431,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_480_md_shallow_16+thermostat:
@@ -1441,8 +1441,8 @@ stages:
     outs:
     - path: nodes/md_480/md_shallow_16/metrics_dict.csv
       hash: md5
-      md5: ba46a81832fb1344d5a4d16562656ea8
-      size: 4348
+      md5: 81c8c98c048bfb79bc75f6bf065acd96
+      size: 1098
     - path: nodes/md_480/md_shallow_16/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1450,7 +1450,7 @@ stages:
       nfiles: 1
     - path: nodes/md_480/md_shallow_16/node-meta.json
       hash: md5
-      md5: f48c7e9c4801a1948d42ec439730bb72
+      md5: 0da53c7572368910c783ccec93ac3bec
       size: 64
     - path: nodes/md_480/md_shallow_16/steps_before_stopping.json
       hash: md5
@@ -1458,8 +1458,8 @@ stages:
       size: 2
     - path: nodes/md_480/md_shallow_16/structures.h5
       hash: md5
-      md5: fde2093093ff85ceac6197ceed0916fb
-      size: 23347018
+      md5: 23cd5aae6bcecf61f70bb4f2c495d0e3
+      size: 5948058
     - path: nodes/md_480/md_shallow_16/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1509,7 +1509,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_480_md_shallow_32+thermostat:
@@ -1519,8 +1519,8 @@ stages:
     outs:
     - path: nodes/md_480/md_shallow_32/metrics_dict.csv
       hash: md5
-      md5: 333d29b447c4fd7825322e9170cba894
-      size: 4341
+      md5: c7f5573fc5cd2be1889f639cc7b7fbd3
+      size: 1093
     - path: nodes/md_480/md_shallow_32/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1528,7 +1528,7 @@ stages:
       nfiles: 1
     - path: nodes/md_480/md_shallow_32/node-meta.json
       hash: md5
-      md5: fe65be1195d80563d3812d3562aff247
+      md5: 26a46c6da06ea61e0128391b911a79d2
       size: 64
     - path: nodes/md_480/md_shallow_32/steps_before_stopping.json
       hash: md5
@@ -1536,8 +1536,8 @@ stages:
       size: 2
     - path: nodes/md_480/md_shallow_32/structures.h5
       hash: md5
-      md5: 4be0b58816bf861c21f2707d25f09b10
-      size: 41088375
+      md5: 943da608d8ae508512fea86f95cb4f22
+      size: 10378694
     - path: nodes/md_480/md_shallow_32/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1607,7 +1607,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_960_md_normal+thermostat:
@@ -1617,8 +1617,8 @@ stages:
     outs:
     - path: nodes/md_960/md_normal/metrics_dict.csv
       hash: md5
-      md5: 5bf7871f4bab3b934642e540ceb168b8
-      size: 4344
+      md5: 505111c907a9c26244340cbb8c0241fb
+      size: 1087
     - path: nodes/md_960/md_normal/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1626,7 +1626,7 @@ stages:
       nfiles: 1
     - path: nodes/md_960/md_normal/node-meta.json
       hash: md5
-      md5: d74c2d5ad1172cb67a28b9822d48e334
+      md5: 0493a1639a54b6a7a226352a7fd9e513
       size: 64
     - path: nodes/md_960/md_normal/steps_before_stopping.json
       hash: md5
@@ -1634,8 +1634,8 @@ stages:
       size: 2
     - path: nodes/md_960/md_normal/structures.h5
       hash: md5
-      md5: faa04614dd6b158be9204c426104e6e0
-      size: 8944781
+      md5: ea62415f2e474b56e7c59fb98e4f1901
+      size: 2288778
     - path: nodes/md_960/md_normal/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1685,7 +1685,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_960_md_full_2+thermostat:
@@ -1695,8 +1695,8 @@ stages:
     outs:
     - path: nodes/md_960/md_full_2/metrics_dict.csv
       hash: md5
-      md5: 2102d7f657727e67e4a755e435456344
-      size: 4340
+      md5: cff0b74e6c3cbc498a8e0033b3424f7c
+      size: 1091
     - path: nodes/md_960/md_full_2/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1704,7 +1704,7 @@ stages:
       nfiles: 1
     - path: nodes/md_960/md_full_2/node-meta.json
       hash: md5
-      md5: 595497457e8116bab89227b46345cad8
+      md5: 71ba1cfa192e07cf3e2f20005e930578
       size: 64
     - path: nodes/md_960/md_full_2/steps_before_stopping.json
       hash: md5
@@ -1712,8 +1712,8 @@ stages:
       size: 2
     - path: nodes/md_960/md_full_2/structures.h5
       hash: md5
-      md5: 9eff733103202faaaa9a219f08be5c9b
-      size: 11099057
+      md5: f63bbef4515bcb16b3e6b1f89a8ec1d6
+      size: 5085824
     - path: nodes/md_960/md_full_2/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1763,7 +1763,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_960_md_full_4+thermostat:
@@ -1773,8 +1773,8 @@ stages:
     outs:
     - path: nodes/md_960/md_full_4/metrics_dict.csv
       hash: md5
-      md5: a8506cae33ddd9300bd963ae931b0217
-      size: 4354
+      md5: a2523c68fe151b1539bfb3ee81aed757
+      size: 1087
     - path: nodes/md_960/md_full_4/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1782,7 +1782,7 @@ stages:
       nfiles: 1
     - path: nodes/md_960/md_full_4/node-meta.json
       hash: md5
-      md5: b39a77245199e34b58e6f7a6118eb854
+      md5: c1b2185001467e617cb747e9697cb03a
       size: 64
     - path: nodes/md_960/md_full_4/steps_before_stopping.json
       hash: md5
@@ -1790,8 +1790,8 @@ stages:
       size: 2
     - path: nodes/md_960/md_full_4/structures.h5
       hash: md5
-      md5: 787cfb489bda8fb912cb756b3b36a136
-      size: 11148810
+      md5: 05690b4890328b496ca45258852ad6bf
+      size: 7392469
     - path: nodes/md_960/md_full_4/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1841,7 +1841,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_960_md_full_8+thermostat:
@@ -1851,8 +1851,8 @@ stages:
     outs:
     - path: nodes/md_960/md_full_8/metrics_dict.csv
       hash: md5
-      md5: d2fa923ea44717b6c694f4f5cbf8c574
-      size: 4331
+      md5: 22725c633d22a0d4115995d81d134d60
+      size: 1082
     - path: nodes/md_960/md_full_8/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1860,7 +1860,7 @@ stages:
       nfiles: 1
     - path: nodes/md_960/md_full_8/node-meta.json
       hash: md5
-      md5: 334617d0a7b2fdfb03004bbb9a4b900f
+      md5: 9e37038293bdcfad7b1ee7d4f86633d9
       size: 64
     - path: nodes/md_960/md_full_8/steps_before_stopping.json
       hash: md5
@@ -1868,8 +1868,8 @@ stages:
       size: 2
     - path: nodes/md_960/md_full_8/structures.h5
       hash: md5
-      md5: 4eea86680180ba80e065f82166c21091
-      size: 11146597
+      md5: 0ccfcf4be32851ce12a6a62d41b00690
+      size: 11795010
     - path: nodes/md_960/md_full_8/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1919,7 +1919,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_960_md_shallow_8+thermostat:
@@ -1929,8 +1929,8 @@ stages:
     outs:
     - path: nodes/md_960/md_shallow_8/metrics_dict.csv
       hash: md5
-      md5: a656114fae9d0adf0441ee692515d27d
-      size: 4334
+      md5: 41c903765f8d88c6919813ec64dbcf4d
+      size: 1091
     - path: nodes/md_960/md_shallow_8/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -1938,7 +1938,7 @@ stages:
       nfiles: 1
     - path: nodes/md_960/md_shallow_8/node-meta.json
       hash: md5
-      md5: 3cc24e1cca80878ce55e50afbedd3992
+      md5: 4aa00daae0d8cfc36b5922204af9470d
       size: 64
     - path: nodes/md_960/md_shallow_8/steps_before_stopping.json
       hash: md5
@@ -1946,8 +1946,8 @@ stages:
       size: 2
     - path: nodes/md_960/md_shallow_8/structures.h5
       hash: md5
-      md5: dd7667636ec5a868fee116ff6e7bcb92
-      size: 28888322
+      md5: 82d1df3d666aec6d8d0dc2deea0b746c
+      size: 7287747
     - path: nodes/md_960/md_shallow_8/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -1997,7 +1997,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_960_md_shallow_16+thermostat:
@@ -2007,8 +2007,8 @@ stages:
     outs:
     - path: nodes/md_960/md_shallow_16/metrics_dict.csv
       hash: md5
-      md5: 0ac3ab7714f6e1e5a2e0b531c53fbbc4
-      size: 4336
+      md5: b7536a691035ebfab5d723440de7d8b3
+      size: 1090
     - path: nodes/md_960/md_shallow_16/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2016,7 +2016,7 @@ stages:
       nfiles: 1
     - path: nodes/md_960/md_shallow_16/node-meta.json
       hash: md5
-      md5: 71e59f6f481b57ad299c43cb725d7bdb
+      md5: 172642f1233d2c4551e7735f9158f2c7
       size: 64
     - path: nodes/md_960/md_shallow_16/steps_before_stopping.json
       hash: md5
@@ -2024,8 +2024,8 @@ stages:
       size: 2
     - path: nodes/md_960/md_shallow_16/structures.h5
       hash: md5
-      md5: ab0ae23d31d4f6b583565e3f20a8b9b7
-      size: 46630692
+      md5: 4d09635d63130ab9f2f6aa3987e1548a
+      size: 11721659
     - path: nodes/md_960/md_shallow_16/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2075,7 +2075,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_960_md_shallow_32+thermostat:
@@ -2085,8 +2085,8 @@ stages:
     outs:
     - path: nodes/md_960/md_shallow_32/metrics_dict.csv
       hash: md5
-      md5: b1e2c23b78a402f04931448d9826ab96
-      size: 4340
+      md5: a02593f1c67721477e4e64cde618492d
+      size: 1087
     - path: nodes/md_960/md_shallow_32/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2094,7 +2094,7 @@ stages:
       nfiles: 1
     - path: nodes/md_960/md_shallow_32/node-meta.json
       hash: md5
-      md5: a942c52d7ecb9eff8f5513e62893ae15
+      md5: a96a5488081f5bb2937352dc0bd4ae16
       size: 64
     - path: nodes/md_960/md_shallow_32/steps_before_stopping.json
       hash: md5
@@ -2102,8 +2102,8 @@ stages:
       size: 2
     - path: nodes/md_960/md_shallow_32/structures.h5
       hash: md5
-      md5: c730fdda165c90de95446853a05a81e5
-      size: 82106672
+      md5: 1723ab78fef2c8724dc71a4912bfc206
+      size: 20597174
     - path: nodes/md_960/md_shallow_32/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2173,7 +2173,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_1920_md_normal+thermostat:
@@ -2183,8 +2183,8 @@ stages:
     outs:
     - path: nodes/md_1920/md_normal/metrics_dict.csv
       hash: md5
-      md5: 5f35b66918f70d0b04c6ffaddaf8d574
-      size: 4344
+      md5: a94d65962a4aa7d39c5ac4f06200f69c
+      size: 1089
     - path: nodes/md_1920/md_normal/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2192,7 +2192,7 @@ stages:
       nfiles: 1
     - path: nodes/md_1920/md_normal/node-meta.json
       hash: md5
-      md5: 5a5bf4c1a3e713e6f5ae90be3a9461c5
+      md5: dcb5b4e0cc67e1786a9ff8c156462342
       size: 64
     - path: nodes/md_1920/md_normal/steps_before_stopping.json
       hash: md5
@@ -2200,8 +2200,8 @@ stages:
       size: 2
     - path: nodes/md_1920/md_normal/structures.h5
       hash: md5
-      md5: 5be3daffbba84564d305862fa1d455b8
-      size: 17853218
+      md5: 17e065c886667c7e31ad695292378e2b
+      size: 4510403
     - path: nodes/md_1920/md_normal/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2251,7 +2251,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_1920_md_full_2+thermostat:
@@ -2261,8 +2261,8 @@ stages:
     outs:
     - path: nodes/md_1920/md_full_2/metrics_dict.csv
       hash: md5
-      md5: 71c424a5fae6621e4e722433207740c6
-      size: 4336
+      md5: 44c51dda3699c01f907af5e94e1da915
+      size: 1091
     - path: nodes/md_1920/md_full_2/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2270,7 +2270,7 @@ stages:
       nfiles: 1
     - path: nodes/md_1920/md_full_2/node-meta.json
       hash: md5
-      md5: 090154533cb7685de2cd7aa8b0748cee
+      md5: 1831a207d4849c487b59f1da7860b122
       size: 64
     - path: nodes/md_1920/md_full_2/steps_before_stopping.json
       hash: md5
@@ -2278,8 +2278,8 @@ stages:
       size: 2
     - path: nodes/md_1920/md_full_2/structures.h5
       hash: md5
-      md5: 6df2206b35b738525a060952a7f4a7b3
-      size: 22088038
+      md5: 2d7845323ca52e5f1a8484450fde664f
+      size: 10083305
     - path: nodes/md_1920/md_full_2/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2329,7 +2329,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_1920_md_full_4+thermostat:
@@ -2339,8 +2339,8 @@ stages:
     outs:
     - path: nodes/md_1920/md_full_4/metrics_dict.csv
       hash: md5
-      md5: ac04dff9c63607a05cecb87798ce1796
-      size: 4348
+      md5: b60da86f13343acaeff6844756ee5e2f
+      size: 1098
     - path: nodes/md_1920/md_full_4/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2348,7 +2348,7 @@ stages:
       nfiles: 1
     - path: nodes/md_1920/md_full_4/node-meta.json
       hash: md5
-      md5: cc32952038c5466f69866df952324d29
+      md5: fc0f6194632aa811b19ec5116614afe4
       size: 64
     - path: nodes/md_1920/md_full_4/steps_before_stopping.json
       hash: md5
@@ -2356,8 +2356,8 @@ stages:
       size: 2
     - path: nodes/md_1920/md_full_4/structures.h5
       hash: md5
-      md5: 30bf2c9458f1ce0a42f40c31d2c4eb7a
-      size: 22187202
+      md5: 9eba3c9502a9ca971b132c80189ccf4a
+      size: 14581311
     - path: nodes/md_1920/md_full_4/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2407,7 +2407,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_1920_md_full_8+thermostat:
@@ -2417,8 +2417,8 @@ stages:
     outs:
     - path: nodes/md_1920/md_full_8/metrics_dict.csv
       hash: md5
-      md5: 6aa06d52070af16a47e4cb6ab31d1274
-      size: 4347
+      md5: 4c2e84228c40d7927d781b2d74fb4b91
+      size: 1094
     - path: nodes/md_1920/md_full_8/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2426,7 +2426,7 @@ stages:
       nfiles: 1
     - path: nodes/md_1920/md_full_8/node-meta.json
       hash: md5
-      md5: 2083d025966af65587059b32d0ee7ba2
+      md5: 8939b2327d63d81d16cfb7d07124a2fa
       size: 64
     - path: nodes/md_1920/md_full_8/steps_before_stopping.json
       hash: md5
@@ -2434,8 +2434,8 @@ stages:
       size: 2
     - path: nodes/md_1920/md_full_8/structures.h5
       hash: md5
-      md5: ac1b35083959e6b6431e26fda7fed14d
-      size: 22183024
+      md5: 4d0f96ee759995895a774559d8369331
+      size: 23495394
     - path: nodes/md_1920/md_full_8/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2485,7 +2485,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_1920_md_shallow_8+thermostat:
@@ -2495,8 +2495,8 @@ stages:
     outs:
     - path: nodes/md_1920/md_shallow_8/metrics_dict.csv
       hash: md5
-      md5: 24a92a2058b5a49f4b3afb7790e919d6
-      size: 4338
+      md5: 6492fb18477732d95297816643f592bb
+      size: 1085
     - path: nodes/md_1920/md_shallow_8/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2504,7 +2504,7 @@ stages:
       nfiles: 1
     - path: nodes/md_1920/md_shallow_8/node-meta.json
       hash: md5
-      md5: c1f07f8045ebefcff3eb05876600638a
+      md5: c9858eb5057455bac280d3e3583bcc25
       size: 64
     - path: nodes/md_1920/md_shallow_8/steps_before_stopping.json
       hash: md5
@@ -2512,8 +2512,8 @@ stages:
       size: 2
     - path: nodes/md_1920/md_shallow_8/structures.h5
       hash: md5
-      md5: 35a7ea996ef7675ca026fa727e4b5ac1
-      size: 58007916
+      md5: 80b801bfde82708227990092e37d2de7
+      size: 14531521
     - path: nodes/md_1920/md_shallow_8/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2563,7 +2563,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_1920_md_shallow_16+thermostat:
@@ -2573,8 +2573,8 @@ stages:
     outs:
     - path: nodes/md_1920/md_shallow_16/metrics_dict.csv
       hash: md5
-      md5: df49d7ab8b49cd5a97c7f545ed6ea915
-      size: 4318
+      md5: 3f3cf4e63ad725844e1eba8e32858320
+      size: 1086
     - path: nodes/md_1920/md_shallow_16/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2582,7 +2582,7 @@ stages:
       nfiles: 1
     - path: nodes/md_1920/md_shallow_16/node-meta.json
       hash: md5
-      md5: baa91aed455c229904ad8a99332fb5f0
+      md5: d761b0b12ce307b43d2b70706dfa25f9
       size: 64
     - path: nodes/md_1920/md_shallow_16/steps_before_stopping.json
       hash: md5
@@ -2590,8 +2590,8 @@ stages:
       size: 2
     - path: nodes/md_1920/md_shallow_16/structures.h5
       hash: md5
-      md5: 34a94a84f9202ca07109bbbf82019233
-      size: 93391892
+      md5: a15a603cf4c74b9a00175b20a0820e14
+      size: 23382576
     - path: nodes/md_1920/md_shallow_16/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2641,7 +2641,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_1920_md_shallow_32+thermostat:
@@ -2651,8 +2651,8 @@ stages:
     outs:
     - path: nodes/md_1920/md_shallow_32/metrics_dict.csv
       hash: md5
-      md5: f1c0eb771e549ea05523fe5e425e7024
-      size: 4346
+      md5: 2290a8f8154709e7ea19341d0f59ab83
+      size: 1094
     - path: nodes/md_1920/md_shallow_32/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2660,7 +2660,7 @@ stages:
       nfiles: 1
     - path: nodes/md_1920/md_shallow_32/node-meta.json
       hash: md5
-      md5: cba5f7b5873b5db21970482a123fbd7e
+      md5: 3edbe8cfd317dfc505b003d4f5f6433a
       size: 64
     - path: nodes/md_1920/md_shallow_32/steps_before_stopping.json
       hash: md5
@@ -2668,8 +2668,8 @@ stages:
       size: 2
     - path: nodes/md_1920/md_shallow_32/structures.h5
       hash: md5
-      md5: 489ea52c674e16f15f5202bec92373fc
-      size: 163980339
+      md5: ee91b9dd6e954389d6a5a91822379f77
+      size: 41079354
     - path: nodes/md_1920/md_shallow_32/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2739,7 +2739,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_3840_md_normal+thermostat:
@@ -2749,8 +2749,8 @@ stages:
     outs:
     - path: nodes/md_3840/md_normal/metrics_dict.csv
       hash: md5
-      md5: 926fef25f718ee3541292bce800c2381
-      size: 4342
+      md5: f4127344eb1d3b03d59507036ef50fd9
+      size: 1095
     - path: nodes/md_3840/md_normal/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2758,7 +2758,7 @@ stages:
       nfiles: 1
     - path: nodes/md_3840/md_normal/node-meta.json
       hash: md5
-      md5: fc20ca6d4b0cd29cdaa52e8278aab103
+      md5: d8013c92f87c4ad9a4fe2e7675b2a127
       size: 64
     - path: nodes/md_3840/md_normal/steps_before_stopping.json
       hash: md5
@@ -2766,8 +2766,8 @@ stages:
       size: 2
     - path: nodes/md_3840/md_normal/structures.h5
       hash: md5
-      md5: 138d18157edc338d6ad9c29d6fd5e8af
-      size: 35648149
+      md5: 53f7d3eec5894867afad4e537789580c
+      size: 8921960
     - path: nodes/md_3840/md_normal/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2817,7 +2817,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_3840_md_full_2+thermostat:
@@ -2827,8 +2827,8 @@ stages:
     outs:
     - path: nodes/md_3840/md_full_2/metrics_dict.csv
       hash: md5
-      md5: c05cea46f96ff27a300d0a23cfa0cedf
-      size: 4330
+      md5: ea4d2bdd17bea4d89be22bdd880e1602
+      size: 1094
     - path: nodes/md_3840/md_full_2/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2836,7 +2836,7 @@ stages:
       nfiles: 1
     - path: nodes/md_3840/md_full_2/node-meta.json
       hash: md5
-      md5: a4bccbc397bfc334d675f8cbf18e2fb1
+      md5: de677409201e22c52fbe0914f0db3961
       size: 64
     - path: nodes/md_3840/md_full_2/steps_before_stopping.json
       hash: md5
@@ -2844,8 +2844,8 @@ stages:
       size: 2
     - path: nodes/md_3840/md_full_2/structures.h5
       hash: md5
-      md5: 5bbdfa600f478aa5c4fe33259e4b4a44
-      size: 44032660
+      md5: 78194c82ce5c7bcf9ad7efca44c4f12b
+      size: 19992780
     - path: nodes/md_3840/md_full_2/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2895,7 +2895,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_3840_md_full_4+thermostat:
@@ -2905,8 +2905,8 @@ stages:
     outs:
     - path: nodes/md_3840/md_full_4/metrics_dict.csv
       hash: md5
-      md5: 2cf4ff5371dc0137871b639b31838aae
-      size: 4339
+      md5: b022f7401f8f51952ad4275f2819677a
+      size: 1094
     - path: nodes/md_3840/md_full_4/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2914,7 +2914,7 @@ stages:
       nfiles: 1
     - path: nodes/md_3840/md_full_4/node-meta.json
       hash: md5
-      md5: 926d9c86f5bef2eda31f7218ae47d041
+      md5: 1052ff2d56c0806884f92fe65193fc45
       size: 64
     - path: nodes/md_3840/md_full_4/steps_before_stopping.json
       hash: md5
@@ -2922,8 +2922,8 @@ stages:
       size: 2
     - path: nodes/md_3840/md_full_4/structures.h5
       hash: md5
-      md5: 7aaafe4ead9877a98ad6a8561e770707
-      size: 44231218
+      md5: 0a283335788954877e32183734e048d1
+      size: 28951656
     - path: nodes/md_3840/md_full_4/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -2973,7 +2973,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_3840_md_full_8+thermostat:
@@ -2983,8 +2983,8 @@ stages:
     outs:
     - path: nodes/md_3840/md_full_8/metrics_dict.csv
       hash: md5
-      md5: f8129026e1866ea018f9768c87c9f063
-      size: 4342
+      md5: 62c44886ca5636c4772d110b2a6d990b
+      size: 1083
     - path: nodes/md_3840/md_full_8/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -2992,7 +2992,7 @@ stages:
       nfiles: 1
     - path: nodes/md_3840/md_full_8/node-meta.json
       hash: md5
-      md5: 089192d945390eeaf3c3171e8a0ebfed
+      md5: bd6508988e4b282861d6a8ad2be67cdd
       size: 64
     - path: nodes/md_3840/md_full_8/steps_before_stopping.json
       hash: md5
@@ -3000,8 +3000,8 @@ stages:
       size: 2
     - path: nodes/md_3840/md_full_8/structures.h5
       hash: md5
-      md5: 7a3b49735a453bf055b2ccd68507c5cd
-      size: 44219882
+      md5: ba59259b66939b3297a7aebe1ba3cfb4
+      size: 46754321
     - path: nodes/md_3840/md_full_8/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -3051,7 +3051,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_3840_md_shallow_8+thermostat:
@@ -3061,8 +3061,8 @@ stages:
     outs:
     - path: nodes/md_3840/md_shallow_8/metrics_dict.csv
       hash: md5
-      md5: 73b5f20f02d88553dc28bc647c13ab34
-      size: 4354
+      md5: 54bfec5cc7bc9a371038a53ac86a4eed
+      size: 1086
     - path: nodes/md_3840/md_shallow_8/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -3070,7 +3070,7 @@ stages:
       nfiles: 1
     - path: nodes/md_3840/md_shallow_8/node-meta.json
       hash: md5
-      md5: 5a7d1c5aa94772aaf8daedb799b302dc
+      md5: 29d902acc1d26ed543852c27b0494896
       size: 64
     - path: nodes/md_3840/md_shallow_8/steps_before_stopping.json
       hash: md5
@@ -3078,8 +3078,8 @@ stages:
       size: 2
     - path: nodes/md_3840/md_shallow_8/structures.h5
       hash: md5
-      md5: 91e95c1b67dfa8b9c7a2d7703fc7feb0
-      size: 115938673
+      md5: 0b468ea228103f52f233b421e2ae9ded
+      size: 28882155
     - path: nodes/md_3840/md_shallow_8/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
@@ -3129,7 +3129,7 @@ stages:
           - 1
           sampling_rate: 1000
           seed: 42
-          steps: 100000
+          steps: 25000
           use_momenta: false
           wrap: false
         md_3840_md_shallow_16+thermostat:
@@ -3139,8 +3139,8 @@ stages:
     outs:
     - path: nodes/md_3840/md_shallow_16/metrics_dict.csv
       hash: md5
-      md5: 1d24b7a6e66b511cb4d616efefc7ca04
-      size: 4347
+      md5: 78a99f399b2f5566d8fb57369f1958c4
+      size: 1090
     - path: nodes/md_3840/md_shallow_16/model
       hash: md5
       md5: 64586897446153f477c052dd0e2579ad.dir
@@ -3148,7 +3148,7 @@ stages:
       nfiles: 1
     - path: nodes/md_3840/md_shallow_16/node-meta.json
       hash: md5
-      md5: 3edd73c1c3ff2d78a1bb99e323d43206
+      md5: a59b62b545961f1957bcd0fedfa78989
       size: 64
     - path: nodes/md_3840/md_shallow_16/steps_before_stopping.json
       hash: md5
@@ -3156,9 +3156,653 @@ stages:
       size: 2
     - path: nodes/md_3840/md_shallow_16/structures.h5
       hash: md5
-      md5: 5b1052a3ba0819abfc0caf179ee741ac
-      size: 186006761
+      md5: 25bbd896fff5422696f7924ebdcbb27b
+      size: 46588079
     - path: nodes/md_3840/md_shallow_16/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+  md_3840_md_shallow_32:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_3840_md_shallow_32
+    deps:
+    - path: nodes/md_3840/AddData/atoms.h5
+      hash: md5
+      md5: 8609425fc877e41feceaeed763381a06
+      size: 252416
+    - path: nodes/md_3840/AddData/node-meta.json
+      hash: md5
+      md5: 2bccac83b8146ad78b1d66eee64afbd3
+      size: 64
+    - path: nodes/models/Apax_6/apax_model
+      hash: md5
+      md5: 79258f9cbbece04a9520b76b26404f03.dir
+      size: 57154627
+      nfiles: 15
+    - path: nodes/models/Apax_6/metrics.json
+      hash: md5
+      md5: 064a56a64b8dbd1171be907e0373e489
+      size: 356
+    - path: nodes/models/Apax_6/node-meta.json
+      hash: md5
+      md5: 3600c6b5bbec493d1f6175d1b90c5183
+      size: 64
+    - path: nodes/models/Apax_6/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/models/Apax_6/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    params:
+      params.yaml:
+        md_3840_md_shallow_32:
+          data_id: -1
+          data_ids:
+          dump_rate: 1000
+          pop_last: false
+          repeat:
+          - 1
+          - 1
+          - 1
+          sampling_rate: 1000
+          seed: 42
+          steps: 25000
+          use_momenta: false
+          wrap: false
+        md_3840_md_shallow_32+thermostat:
+          friction: 0.01
+          temperature: 400
+          time_step: 0.5
+    outs:
+    - path: nodes/md_3840/md_shallow_32/metrics_dict.csv
+      hash: md5
+      md5: dbfd3b400cf2880160810a84c90fa27a
+      size: 1089
+    - path: nodes/md_3840/md_shallow_32/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md_3840/md_shallow_32/node-meta.json
+      hash: md5
+      md5: 9c333a20c04198b9710b01edb6364391
+      size: 64
+    - path: nodes/md_3840/md_shallow_32/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md_3840/md_shallow_32/structures.h5
+      hash: md5
+      md5: 18eafa4eb288b5709236912edfffb74f
+      size: 82054183
+    - path: nodes/md_3840/md_shallow_32/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+  md_7680_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name md_7680_AddData
+    deps:
+    - path: emim_bf4/init_struc_7680.extxyz
+      hash: md5
+      md5: 43f19dc3243663af575261d5f28a9ce3
+      size: 1198261
+    params:
+      params.yaml:
+        md_7680_AddData:
+          lines_to_read:
+    outs:
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 89aa892f22bd168fc5b4c9950dd2e244
+      size: 64
+  md_7680_md_normal:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_normal
+    deps:
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 89aa892f22bd168fc5b4c9950dd2e244
+      size: 64
+    - path: nodes/models/Apax/apax_model
+      hash: md5
+      md5: 31636897fb26559dc6a486d2e14ccc82.dir
+      size: 56771051
+      nfiles: 15
+    - path: nodes/models/Apax/metrics.json
+      hash: md5
+      md5: a2e515a364f680a0eeb37f8fc415bddb
+      size: 357
+    - path: nodes/models/Apax/node-meta.json
+      hash: md5
+      md5: f71fe8ff3c2b112da83d6c27177893c8
+      size: 64
+    - path: nodes/models/Apax/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/models/Apax/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    params:
+      params.yaml:
+        md_7680_md_normal:
+          data_id: -1
+          data_ids:
+          dump_rate: 1000
+          pop_last: false
+          repeat:
+          - 1
+          - 1
+          - 1
+          sampling_rate: 1000
+          seed: 42
+          steps: 25000
+          use_momenta: false
+          wrap: false
+        md_7680_md_normal+thermostat:
+          friction: 0.01
+          temperature: 400
+          time_step: 0.5
+    outs:
+    - path: nodes/md_7680/md_normal/metrics_dict.csv
+      hash: md5
+      md5: d9eb652875ed08eda33e576195058db1
+      size: 1094
+    - path: nodes/md_7680/md_normal/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md_7680/md_normal/node-meta.json
+      hash: md5
+      md5: ad522eff117b493faa7c04ba547dba53
+      size: 64
+    - path: nodes/md_7680/md_normal/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md_7680/md_normal/structures.h5
+      hash: md5
+      md5: 36a173410f9ea51e1e08a243b6f7a90f
+      size: 17760659
+    - path: nodes/md_7680/md_normal/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+  md_7680_md_full_2:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_full_2
+    deps:
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 89aa892f22bd168fc5b4c9950dd2e244
+      size: 64
+    - path: nodes/models/Apax_1/apax_model
+      hash: md5
+      md5: 4105f0dffeb73a303f7906ec94f31fd7.dir
+      size: 111970422
+      nfiles: 15
+    - path: nodes/models/Apax_1/metrics.json
+      hash: md5
+      md5: bf09ffcbd5c2bd68a9febde442f01b57
+      size: 356
+    - path: nodes/models/Apax_1/node-meta.json
+      hash: md5
+      md5: 70d2e154888a71ae761da47d9347d3c6
+      size: 64
+    - path: nodes/models/Apax_1/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/models/Apax_1/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    params:
+      params.yaml:
+        md_7680_md_full_2:
+          data_id: -1
+          data_ids:
+          dump_rate: 1000
+          pop_last: false
+          repeat:
+          - 1
+          - 1
+          - 1
+          sampling_rate: 1000
+          seed: 42
+          steps: 25000
+          use_momenta: false
+          wrap: false
+        md_7680_md_full_2+thermostat:
+          friction: 0.01
+          temperature: 400
+          time_step: 0.5
+    outs:
+    - path: nodes/md_7680/md_full_2/metrics_dict.csv
+      hash: md5
+      md5: 69a2652959848520c087a00058ef8186
+      size: 1093
+    - path: nodes/md_7680/md_full_2/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md_7680/md_full_2/node-meta.json
+      hash: md5
+      md5: 23cdf21c8d5e1bf2fd46fdd6f09f34a7
+      size: 64
+    - path: nodes/md_7680/md_full_2/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md_7680/md_full_2/structures.h5
+      hash: md5
+      md5: 50bc164e4575992ed71b5b42374ce3db
+      size: 39808619
+    - path: nodes/md_7680/md_full_2/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+  md_7680_md_full_4:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_full_4
+    deps:
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 89aa892f22bd168fc5b4c9950dd2e244
+      size: 64
+    - path: nodes/models/Apax_2/apax_model
+      hash: md5
+      md5: 9027193e5daf3c7e6a3357f991cf6ba1.dir
+      size: 222369014
+      nfiles: 15
+    - path: nodes/models/Apax_2/metrics.json
+      hash: md5
+      md5: 1bc70606fb6199e753ba124b1fa50d29
+      size: 355
+    - path: nodes/models/Apax_2/node-meta.json
+      hash: md5
+      md5: 6ef1d3d08fe555f11b12663cb9ad1b4f
+      size: 64
+    - path: nodes/models/Apax_2/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/models/Apax_2/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    params:
+      params.yaml:
+        md_7680_md_full_4:
+          data_id: -1
+          data_ids:
+          dump_rate: 1000
+          pop_last: false
+          repeat:
+          - 1
+          - 1
+          - 1
+          sampling_rate: 1000
+          seed: 42
+          steps: 25000
+          use_momenta: false
+          wrap: false
+        md_7680_md_full_4+thermostat:
+          friction: 0.01
+          temperature: 400
+          time_step: 0.5
+    outs:
+    - path: nodes/md_7680/md_full_4/metrics_dict.csv
+      hash: md5
+      md5: 3b35aad440ff016c3a68923df79d1174
+      size: 1097
+    - path: nodes/md_7680/md_full_4/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md_7680/md_full_4/node-meta.json
+      hash: md5
+      md5: 5defc0355e1cd77d330edc68df9d4b7d
+      size: 64
+    - path: nodes/md_7680/md_full_4/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md_7680/md_full_4/structures.h5
+      hash: md5
+      md5: 154eab567b7d5c994a8dd8a3b77cd7e7
+      size: 57665712
+    - path: nodes/md_7680/md_full_4/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+  md_7680_md_full_8:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_full_8
+    deps:
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 89aa892f22bd168fc5b4c9950dd2e244
+      size: 64
+    - path: nodes/models/Apax_3/apax_model
+      hash: md5
+      md5: f75076647a6774fce11e367ebe82340c.dir
+      size: 443166222
+      nfiles: 15
+    - path: nodes/models/Apax_3/metrics.json
+      hash: md5
+      md5: 4bbf6e8bc25e310a01a6b5aef29c5e37
+      size: 353
+    - path: nodes/models/Apax_3/node-meta.json
+      hash: md5
+      md5: 055eab23b1f5365aa819b0a43dcb9772
+      size: 64
+    - path: nodes/models/Apax_3/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/models/Apax_3/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    params:
+      params.yaml:
+        md_7680_md_full_8:
+          data_id: -1
+          data_ids:
+          dump_rate: 1000
+          pop_last: false
+          repeat:
+          - 1
+          - 1
+          - 1
+          sampling_rate: 1000
+          seed: 42
+          steps: 25000
+          use_momenta: false
+          wrap: false
+        md_7680_md_full_8+thermostat:
+          friction: 0.01
+          temperature: 400
+          time_step: 0.5
+    outs:
+    - path: nodes/md_7680/md_full_8/metrics_dict.csv
+      hash: md5
+      md5: 338b71c9173546caccc7ab382a35337f
+      size: 1091
+    - path: nodes/md_7680/md_full_8/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md_7680/md_full_8/node-meta.json
+      hash: md5
+      md5: 337134fc61ea9a1d52233dfcedd93d3b
+      size: 64
+    - path: nodes/md_7680/md_full_8/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md_7680/md_full_8/structures.h5
+      hash: md5
+      md5: ca5f36af13699ad1a5c9801748444dd5
+      size: 93055198
+    - path: nodes/md_7680/md_full_8/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+  md_7680_md_shallow_8:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_shallow_8
+    deps:
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 89aa892f22bd168fc5b4c9950dd2e244
+      size: 64
+    - path: nodes/models/Apax_4/apax_model
+      hash: md5
+      md5: 3f9a18f4b77e14dae9811cc84892e13a.dir
+      size: 56857645
+      nfiles: 15
+    - path: nodes/models/Apax_4/metrics.json
+      hash: md5
+      md5: 0e29532063eb2605b4d65f50d29d875b
+      size: 357
+    - path: nodes/models/Apax_4/node-meta.json
+      hash: md5
+      md5: 1adf739e1b68584441a371e7499e323b
+      size: 64
+    - path: nodes/models/Apax_4/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/models/Apax_4/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    params:
+      params.yaml:
+        md_7680_md_shallow_8:
+          data_id: -1
+          data_ids:
+          dump_rate: 1000
+          pop_last: false
+          repeat:
+          - 1
+          - 1
+          - 1
+          sampling_rate: 1000
+          seed: 42
+          steps: 25000
+          use_momenta: false
+          wrap: false
+        md_7680_md_shallow_8+thermostat:
+          friction: 0.01
+          temperature: 400
+          time_step: 0.5
+    outs:
+    - path: nodes/md_7680/md_shallow_8/metrics_dict.csv
+      hash: md5
+      md5: d4164764344c6a1a691f0fdb15533b08
+      size: 1081
+    - path: nodes/md_7680/md_shallow_8/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md_7680/md_shallow_8/node-meta.json
+      hash: md5
+      md5: 7014c4c130620c1f7ef53425bbd19e6a
+      size: 64
+    - path: nodes/md_7680/md_shallow_8/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md_7680/md_shallow_8/structures.h5
+      hash: md5
+      md5: 925ba4c58c6780eddd7f84a352446225
+      size: 57843388
+    - path: nodes/md_7680/md_shallow_8/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+  md_7680_md_shallow_16:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_shallow_16
+    deps:
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 89aa892f22bd168fc5b4c9950dd2e244
+      size: 64
+    - path: nodes/models/Apax_5/apax_model
+      hash: md5
+      md5: 08e75d3144f685eb9b151c0d152ebd3b.dir
+      size: 56957272
+      nfiles: 15
+    - path: nodes/models/Apax_5/metrics.json
+      hash: md5
+      md5: e67e2555db11784be6d017a7d8f0dc0c
+      size: 358
+    - path: nodes/models/Apax_5/node-meta.json
+      hash: md5
+      md5: 69d111e8fa38edc7929607bc41a055b4
+      size: 64
+    - path: nodes/models/Apax_5/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/models/Apax_5/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    params:
+      params.yaml:
+        md_7680_md_shallow_16:
+          data_id: -1
+          data_ids:
+          dump_rate: 1000
+          pop_last: false
+          repeat:
+          - 1
+          - 1
+          - 1
+          sampling_rate: 1000
+          seed: 42
+          steps: 25000
+          use_momenta: false
+          wrap: false
+        md_7680_md_shallow_16+thermostat:
+          friction: 0.01
+          temperature: 400
+          time_step: 0.5
+    outs:
+    - path: nodes/md_7680/md_shallow_16/metrics_dict.csv
+      hash: md5
+      md5: d81ea1e1fb484306a5bab84a53660a08
+      size: 1087
+    - path: nodes/md_7680/md_shallow_16/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md_7680/md_shallow_16/node-meta.json
+      hash: md5
+      md5: 8ba07d6418dacdb6748d4b8b8557e014
+      size: 64
+    - path: nodes/md_7680/md_shallow_16/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md_7680/md_shallow_16/structures.h5
+      hash: md5
+      md5: ac7eb177cafbcef5bcc8c7c958825f78
+      size: 93304600
+    - path: nodes/md_7680/md_shallow_16/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+  md_7680_md_shallow_32:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_shallow_32
+    deps:
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 89aa892f22bd168fc5b4c9950dd2e244
+      size: 64
+    - path: nodes/models/Apax_6/apax_model
+      hash: md5
+      md5: 79258f9cbbece04a9520b76b26404f03.dir
+      size: 57154627
+      nfiles: 15
+    - path: nodes/models/Apax_6/metrics.json
+      hash: md5
+      md5: 064a56a64b8dbd1171be907e0373e489
+      size: 356
+    - path: nodes/models/Apax_6/node-meta.json
+      hash: md5
+      md5: 3600c6b5bbec493d1f6175d1b90c5183
+      size: 64
+    - path: nodes/models/Apax_6/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/models/Apax_6/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    params:
+      params.yaml:
+        md_7680_md_shallow_32:
+          data_id: -1
+          data_ids:
+          dump_rate: 1000
+          pop_last: false
+          repeat:
+          - 1
+          - 1
+          - 1
+          sampling_rate: 1000
+          seed: 42
+          steps: 25000
+          use_momenta: false
+          wrap: false
+        md_7680_md_shallow_32+thermostat:
+          friction: 0.01
+          temperature: 400
+          time_step: 0.5
+    outs:
+    - path: nodes/md_7680/md_shallow_32/metrics_dict.csv
+      hash: md5
+      md5: cc459fe833f24781143acac975105e11
+      size: 1093
+    - path: nodes/md_7680/md_shallow_32/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md_7680/md_shallow_32/node-meta.json
+      hash: md5
+      md5: 0457169da06ef8d21076f2a01c5818a6
+      size: 64
+    - path: nodes/md_7680/md_shallow_32/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md_7680/md_shallow_32/structures.h5
+      hash: md5
+      md5: c222983946510e733e2955e8d7fec9af
+      size: 163933540
+    - path: nodes/md_7680/md_shallow_32/structures.json
       hash: md5
       md5: 37a6259cc0c1dae299a7866489dff0bd
       size: 4
