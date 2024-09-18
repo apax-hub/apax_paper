@@ -1,10 +1,9 @@
 import ipsuite as ips
-import mace_models
 from ase import units
 import apax.nodes
 
 
-project = ips.Project(automatic_node_names=True, remove_existing_graph=True)
+project = ips.Project(automatic_node_names=True, remove_existing_graph=False)
 
 with project.group("load_model"):
     train_atoms = ips.data_loading.AddData('train_atoms.extxyz')
@@ -116,21 +115,4 @@ for _ in range(5):
 
     x *= 2
 
-with project.group("chuncked_training"):
-        apax_model_shallow_256 = apax.nodes.Apax(
-            config=f"configs/config_shallow_256.yaml",
-            data=train_atoms.atoms,
-            validation_data=val_atoms.atoms,
-        )
-        
-        init_struc = ips.data_loading.AddData(f'emim_bf4/init_struc_7680.extxyz')
-
-        md_shallow_256 = apax.nodes.ApaxJaxMD(
-            data=init_struc.atoms,
-            data_id=-1,
-            model=apax_model_shallow_256,
-            config='md_config.yaml',
-            name="md_normal"
-        )
-        
-project.run()
+project.build()

@@ -787,6 +787,7 @@ stages:
           ensemble:
             kind: shallow
             n_members: 16
+            chunk_size: 4
           n_radial: 5
           n_contr: 8
           nn:
@@ -823,16 +824,16 @@ stages:
     outs:
     - path: nodes/load_model/Apax_5/apax_model
       hash: md5
-      md5: abc7873d83bfb4789ea9cc5c5553a7a7.dir
-      size: 56957242
+      md5: 31153fe981325b50e9b00a95bcae2c19.dir
+      size: 56956269
       nfiles: 15
     - path: nodes/load_model/Apax_5/metrics.json
       hash: md5
-      md5: 8068e388fe6c6c261a21eed1a4c94f6a
+      md5: cb8ce647a9915686cc08d9492681e31b
       size: 356
     - path: nodes/load_model/Apax_5/node-meta.json
       hash: md5
-      md5: 832add6d82cc2807e6f3792d0b891027
+      md5: c5df92548bd5798087330dfa14e4ba0b
       size: 64
     - path: nodes/load_model/Apax_5/train_atoms.extxyz
       hash: md5
@@ -921,6 +922,7 @@ stages:
           ensemble:
             kind: shallow
             n_members: 32
+            chunk_size: 8
           n_radial: 5
           n_contr: 8
           nn:
@@ -957,16 +959,16 @@ stages:
     outs:
     - path: nodes/load_model/Apax_6/apax_model
       hash: md5
-      md5: 44f8ce1a61ebec2c7d3910f61c5d47c1.dir
-      size: 57154619
+      md5: df54440af644754bb789246a5504cabb.dir
+      size: 57153614
       nfiles: 15
     - path: nodes/load_model/Apax_6/metrics.json
       hash: md5
-      md5: 6b7244e93db52a648772a9d87853ad0d
+      md5: a70a635549cb6361e5fd7f47d0c69b69
       size: 357
     - path: nodes/load_model/Apax_6/node-meta.json
       hash: md5
-      md5: bee961f4926f6e923066136955b1b3dd
+      md5: 862cd142c946a021d8916d0ce0738074
       size: 64
     - path: nodes/load_model/Apax_6/train_atoms.extxyz
       hash: md5
@@ -1038,7 +1040,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1065,12 +1067,12 @@ stages:
       size: 75092
     - path: nodes/md_480/md_1_model/md
       hash: md5
-      md5: 9b19cbfb8ed51cb99c4653b2096f719b.dir
-      size: 4566967
+      md5: 48acad1107adbd1948fe3fe312011282.dir
+      size: 2356440
       nfiles: 5
     - path: nodes/md_480/md_1_model/node-meta.json
       hash: md5
-      md5: abc294b21cfef21df6ac0121fc4a0afb
+      md5: 85cd8b37d404dc5cf0fdb70ff29e6a55
       size: 64
   md_480_md_full_2:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_full_2
@@ -1114,7 +1116,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1141,12 +1143,12 @@ stages:
       size: 75092
     - path: nodes/md_480/md_full_2/md
       hash: md5
-      md5: 60312339b6d20f233ae034e73f506f24.dir
-      size: 5664210
+      md5: 795766e9abe025b2ae369416ea37372b.dir
+      size: 5191309
       nfiles: 5
     - path: nodes/md_480/md_full_2/node-meta.json
       hash: md5
-      md5: 9f4814475c62e554ae4798344513d6da
+      md5: c72a69119922ddd8f74206e91c9d9b55
       size: 64
   md_480_md_full_4:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_full_4
@@ -1190,7 +1192,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1217,12 +1219,12 @@ stages:
       size: 75092
     - path: nodes/md_480/md_full_4/md
       hash: md5
-      md5: 9764966a935844919424542d3e5e993f.dir
-      size: 5689269
+      md5: 05cc3065416edab3e51906d50f612460.dir
+      size: 7398067
       nfiles: 5
     - path: nodes/md_480/md_full_4/node-meta.json
       hash: md5
-      md5: 474c35e8da14747515c07ed09ebcb25d
+      md5: 2e90bd5382a87f35567869198705e1d8
       size: 64
   md_480_md_full_8:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_full_8
@@ -1266,7 +1268,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1293,12 +1295,12 @@ stages:
       size: 75092
     - path: nodes/md_480/md_full_8/md
       hash: md5
-      md5: b577c3c5b5d7afccd32bb15348744fae.dir
-      size: 5687860
+      md5: d88eb0499221265ad0116eb0ef671248.dir
+      size: 11833207
       nfiles: 5
     - path: nodes/md_480/md_full_8/node-meta.json
       hash: md5
-      md5: d13896a1363cc02ab54a52229d703209
+      md5: 142f984fb841c614991d378390fc99c0
       size: 64
   md_480_md_shallow_8:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_shallow_8
@@ -1342,7 +1344,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1369,28 +1371,28 @@ stages:
       size: 75092
     - path: nodes/md_480/md_shallow_8/md
       hash: md5
-      md5: dc4658a47916fa09d80fbe04c5237f69.dir
-      size: 14564191
+      md5: 60715717b0e943c88b2c2faecc5afa36.dir
+      size: 7375400
       nfiles: 5
     - path: nodes/md_480/md_shallow_8/node-meta.json
       hash: md5
-      md5: 44b7b2a00e3c23b57b6e854e5b502935
+      md5: 8d93496a778ffd028819fb88e413c7c5
       size: 64
   md_480_md_shallow_16:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_shallow_16
     deps:
     - path: nodes/load_model/Apax_5/apax_model
       hash: md5
-      md5: abc7873d83bfb4789ea9cc5c5553a7a7.dir
-      size: 56957242
+      md5: 31153fe981325b50e9b00a95bcae2c19.dir
+      size: 56956269
       nfiles: 15
     - path: nodes/load_model/Apax_5/metrics.json
       hash: md5
-      md5: 8068e388fe6c6c261a21eed1a4c94f6a
+      md5: cb8ce647a9915686cc08d9492681e31b
       size: 356
     - path: nodes/load_model/Apax_5/node-meta.json
       hash: md5
-      md5: 832add6d82cc2807e6f3792d0b891027
+      md5: c5df92548bd5798087330dfa14e4ba0b
       size: 64
     - path: nodes/load_model/Apax_5/train_atoms.extxyz
       hash: md5
@@ -1418,7 +1420,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1445,28 +1447,28 @@ stages:
       size: 75092
     - path: nodes/md_480/md_shallow_16/md
       hash: md5
-      md5: 43215073e0cd352c260fac8cc54a679e.dir
-      size: 23396461
+      md5: 8ef77503928640d05391205ce382424f.dir
+      size: 11806661
       nfiles: 5
     - path: nodes/md_480/md_shallow_16/node-meta.json
       hash: md5
-      md5: e4191e8bc7891cd3bd3a5380f55e4f5f
+      md5: a20bdf9e8278184a74834a0404d1101a
       size: 64
   md_480_md_shallow_32:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_480_md_shallow_32
     deps:
     - path: nodes/load_model/Apax_6/apax_model
       hash: md5
-      md5: 44f8ce1a61ebec2c7d3910f61c5d47c1.dir
-      size: 57154619
+      md5: df54440af644754bb789246a5504cabb.dir
+      size: 57153614
       nfiles: 15
     - path: nodes/load_model/Apax_6/metrics.json
       hash: md5
-      md5: 6b7244e93db52a648772a9d87853ad0d
+      md5: a70a635549cb6361e5fd7f47d0c69b69
       size: 357
     - path: nodes/load_model/Apax_6/node-meta.json
       hash: md5
-      md5: bee961f4926f6e923066136955b1b3dd
+      md5: 862cd142c946a021d8916d0ce0738074
       size: 64
     - path: nodes/load_model/Apax_6/train_atoms.extxyz
       hash: md5
@@ -1494,7 +1496,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1521,12 +1523,12 @@ stages:
       size: 75092
     - path: nodes/md_480/md_shallow_32/md
       hash: md5
-      md5: f29ca9b0f099b176c5caf022585a8943.dir
-      size: 41102384
+      md5: 81006ad8b196a150fdfa956fbe9f4365.dir
+      size: 20646834
       nfiles: 5
     - path: nodes/md_480/md_shallow_32/node-meta.json
       hash: md5
-      md5: 13ed1404eb38bba82700004e7409dfb5
+      md5: 83fe9391fe7c6a4982999f7ea9b57ce4
       size: 64
   md_960_AddData:
     cmd: zntrack run ipsuite.nodes.AddData --name md_960_AddData
@@ -1590,7 +1592,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1617,12 +1619,12 @@ stages:
       size: 149970
     - path: nodes/md_960/md_1_model/md
       hash: md5
-      md5: 1017662651d01754f9ee6caf1bafe0dc.dir
-      size: 9046192
+      md5: eb848b2e82be1f049de78b8ce3c47637.dir
+      size: 4601764
       nfiles: 5
     - path: nodes/md_960/md_1_model/node-meta.json
       hash: md5
-      md5: 7997389cdb26105d4960447a9095a019
+      md5: 080e29651edc45f5bbaeeb84f58343b4
       size: 64
   md_960_md_full_2:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_full_2
@@ -1666,7 +1668,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1693,12 +1695,12 @@ stages:
       size: 149970
     - path: nodes/md_960/md_full_2/md
       hash: md5
-      md5: bb54c90cfe9715988b7965b9c86f09b1.dir
-      size: 11215570
+      md5: 95fde5c485725086bc8d8783e524bd5f.dir
+      size: 10163404
       nfiles: 5
     - path: nodes/md_960/md_full_2/node-meta.json
       hash: md5
-      md5: 5b0d747924e9e3d8f42b442094b44d21
+      md5: 14c0f83a6203fc875dda0ed532779138
       size: 64
   md_960_md_full_4:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_full_4
@@ -1742,7 +1744,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1769,12 +1771,12 @@ stages:
       size: 149970
     - path: nodes/md_960/md_full_4/md
       hash: md5
-      md5: 2bcb1f808c66d7c1fa2b0f7921644685.dir
-      size: 11263448
+      md5: e0adf4f2f25940ff10ab2f661200b7bb.dir
+      size: 14624269
       nfiles: 5
     - path: nodes/md_960/md_full_4/node-meta.json
       hash: md5
-      md5: c7f168ecac02dc5527af2a5b95bc879d
+      md5: c0fe28beb2ab15af4980d842cc9d8a65
       size: 64
   md_960_md_full_8:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_full_8
@@ -1818,7 +1820,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1845,12 +1847,12 @@ stages:
       size: 149970
     - path: nodes/md_960/md_full_8/md
       hash: md5
-      md5: 891214745f841c699c6649e59b28be2e.dir
-      size: 11261010
+      md5: d4c1c590f7f76dfb810994d4999b365a.dir
+      size: 23488214
       nfiles: 5
     - path: nodes/md_960/md_full_8/node-meta.json
       hash: md5
-      md5: 9b5e7b93bf029ef8192c85402ce4f1d5
+      md5: 67a4c482e3c3a12c69452f8bbbe6a0b0
       size: 64
   md_960_md_shallow_8:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_shallow_8
@@ -1894,7 +1896,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1921,28 +1923,28 @@ stages:
       size: 149970
     - path: nodes/md_960/md_shallow_8/md
       hash: md5
-      md5: 0b687a6a25745173f8c9349738369413.dir
-      size: 28971168
+      md5: 9d14dda711b0c7dbef2339233e899abe.dir
+      size: 14597082
       nfiles: 5
     - path: nodes/md_960/md_shallow_8/node-meta.json
       hash: md5
-      md5: 8c403605086ed935306a5c2615949c60
+      md5: a80c74a13500a0e92b18d62c3aa121b7
       size: 64
   md_960_md_shallow_16:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_shallow_16
     deps:
     - path: nodes/load_model/Apax_5/apax_model
       hash: md5
-      md5: abc7873d83bfb4789ea9cc5c5553a7a7.dir
-      size: 56957242
+      md5: 31153fe981325b50e9b00a95bcae2c19.dir
+      size: 56956269
       nfiles: 15
     - path: nodes/load_model/Apax_5/metrics.json
       hash: md5
-      md5: 8068e388fe6c6c261a21eed1a4c94f6a
+      md5: cb8ce647a9915686cc08d9492681e31b
       size: 356
     - path: nodes/load_model/Apax_5/node-meta.json
       hash: md5
-      md5: 832add6d82cc2807e6f3792d0b891027
+      md5: c5df92548bd5798087330dfa14e4ba0b
       size: 64
     - path: nodes/load_model/Apax_5/train_atoms.extxyz
       hash: md5
@@ -1970,7 +1972,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -1997,28 +1999,28 @@ stages:
       size: 149970
     - path: nodes/md_960/md_shallow_16/md
       hash: md5
-      md5: 08dfd6a590ecda0b6fda456879a556b2.dir
-      size: 46670650
+      md5: 4493376e111a94a013d437e8a2a97a5c.dir
+      size: 23435541
       nfiles: 5
     - path: nodes/md_960/md_shallow_16/node-meta.json
       hash: md5
-      md5: a2965b99c8236ba139342c106b8c0391
+      md5: e4f4dd9fc6219939b43e052e0e5a519e
       size: 64
   md_960_md_shallow_32:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_960_md_shallow_32
     deps:
     - path: nodes/load_model/Apax_6/apax_model
       hash: md5
-      md5: 44f8ce1a61ebec2c7d3910f61c5d47c1.dir
-      size: 57154619
+      md5: df54440af644754bb789246a5504cabb.dir
+      size: 57153614
       nfiles: 15
     - path: nodes/load_model/Apax_6/metrics.json
       hash: md5
-      md5: 6b7244e93db52a648772a9d87853ad0d
+      md5: a70a635549cb6361e5fd7f47d0c69b69
       size: 357
     - path: nodes/load_model/Apax_6/node-meta.json
       hash: md5
-      md5: bee961f4926f6e923066136955b1b3dd
+      md5: 862cd142c946a021d8916d0ce0738074
       size: 64
     - path: nodes/load_model/Apax_6/train_atoms.extxyz
       hash: md5
@@ -2046,7 +2048,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -2073,12 +2075,12 @@ stages:
       size: 149970
     - path: nodes/md_960/md_shallow_32/md
       hash: md5
-      md5: 249328949324592a3603c745e3231d5c.dir
-      size: 82074586
+      md5: b4749b2e18aa682349a262d3caed3680.dir
+      size: 41140991
       nfiles: 5
     - path: nodes/md_960/md_shallow_32/node-meta.json
       hash: md5
-      md5: 6df7d73ea6c3b1a6e04c3d0968661586
+      md5: 713020b3b7cb144e660eac7c825343e6
       size: 64
   md_1920_AddData:
     cmd: zntrack run ipsuite.nodes.AddData --name md_1920_AddData
@@ -2142,7 +2144,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -2169,12 +2171,12 @@ stages:
       size: 299730
     - path: nodes/md_1920/md_1_model/md
       hash: md5
-      md5: 2037909ec4835941699c91dbfa00b8f5.dir
-      size: 17962660
+      md5: e912e52d49a3f27312f736372832bdf4.dir
+      size: 9113983
       nfiles: 5
     - path: nodes/md_1920/md_1_model/node-meta.json
       hash: md5
-      md5: 1c79a385db38eb1397687daaf335620f
+      md5: e38847369e6ef550af3f600267c16f0d
       size: 64
   md_1920_md_full_2:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_full_2
@@ -2218,7 +2220,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -2245,12 +2247,12 @@ stages:
       size: 299730
     - path: nodes/md_1920/md_full_2/md
       hash: md5
-      md5: d554f78f03f394265b188454dc8c82b4.dir
-      size: 22267275
+      md5: 1773e1982d3739f95b9cd3c4b879b59b.dir
+      size: 20183217
       nfiles: 5
     - path: nodes/md_1920/md_full_2/node-meta.json
       hash: md5
-      md5: 0a76d530938c323cfb652587b55a1b1e
+      md5: a1eb39e5117423070cb095b5b3779c37
       size: 64
   md_1920_md_full_4:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_full_4
@@ -2294,7 +2296,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -2321,12 +2323,12 @@ stages:
       size: 299730
     - path: nodes/md_1920/md_full_4/md
       hash: md5
-      md5: 2a7213b76556c24ebc473ca012bd153f.dir
-      size: 22364117
+      md5: 77569d703898e6dad454a1729723b2ef.dir
+      size: 29097943
       nfiles: 5
     - path: nodes/md_1920/md_full_4/node-meta.json
       hash: md5
-      md5: 2f420f086bc96c4962bd47f8897e64b8
+      md5: b02e13eeb58be632ca70212112c5ee28
       size: 64
   md_1920_md_full_8:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_full_8
@@ -2370,7 +2372,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -2397,12 +2399,12 @@ stages:
       size: 299730
     - path: nodes/md_1920/md_full_8/md
       hash: md5
-      md5: 0ec20b5e581a86dda0c55ed920e26e06.dir
-      size: 22357173
+      md5: dc3a4139e4c0ace1fc7cdf871cc89f52.dir
+      size: 46779189
       nfiles: 5
     - path: nodes/md_1920/md_full_8/node-meta.json
       hash: md5
-      md5: ca040e4f599ec211cfa29f7991e23a11
+      md5: 8e7afc6d70e2d136171ea4978567f040
       size: 64
   md_1920_md_shallow_8:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_shallow_8
@@ -2446,7 +2448,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -2473,28 +2475,28 @@ stages:
       size: 299730
     - path: nodes/md_1920/md_shallow_8/md
       hash: md5
-      md5: 9ad4b74bdcddeb516004cf977391bf42.dir
-      size: 57770416
+      md5: 408a8c313cfdbb88075bf064064d2f9c.dir
+      size: 29043738
       nfiles: 5
     - path: nodes/md_1920/md_shallow_8/node-meta.json
       hash: md5
-      md5: 934bc6044dbd04dec0d2ead052f361d1
+      md5: 5c4ad295ce44eb6f8497e8775c845c06
       size: 64
   md_1920_md_shallow_16:
     cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_shallow_16
     deps:
     - path: nodes/load_model/Apax_5/apax_model
       hash: md5
-      md5: abc7873d83bfb4789ea9cc5c5553a7a7.dir
-      size: 56957242
+      md5: 31153fe981325b50e9b00a95bcae2c19.dir
+      size: 56956269
       nfiles: 15
     - path: nodes/load_model/Apax_5/metrics.json
       hash: md5
-      md5: 8068e388fe6c6c261a21eed1a4c94f6a
+      md5: cb8ce647a9915686cc08d9492681e31b
       size: 356
     - path: nodes/load_model/Apax_5/node-meta.json
       hash: md5
-      md5: 832add6d82cc2807e6f3792d0b891027
+      md5: c5df92548bd5798087330dfa14e4ba0b
       size: 64
     - path: nodes/load_model/Apax_5/train_atoms.extxyz
       hash: md5
@@ -2522,7 +2524,7 @@ stages:
         checkpoint_interval: 50000
         disable_pbar: false
         dr_threshold: 0.5
-        duration: 50000
+        duration: 25000
         ensemble:
           name: nvt
           dt: 0.5
@@ -2549,10 +2551,1190 @@ stages:
       size: 299730
     - path: nodes/md_1920/md_shallow_16/md
       hash: md5
-      md5: 07876250f1ac10e2ad1ee37997398c50.dir
-      size: 93166095
+      md5: c14a5163d9839a56a5914b0afa5d2036.dir
+      size: 46748288
       nfiles: 5
     - path: nodes/md_1920/md_shallow_16/node-meta.json
       hash: md5
-      md5: d23107645dc4a0131d1241fc552c4381
+      md5: 73cd3b96ad210870876cd4bcca6dc71c
+      size: 64
+  md_1920_md_shallow_32:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_1920_md_shallow_32
+    deps:
+    - path: nodes/load_model/Apax_6/apax_model
+      hash: md5
+      md5: df54440af644754bb789246a5504cabb.dir
+      size: 57153614
+      nfiles: 15
+    - path: nodes/load_model/Apax_6/metrics.json
+      hash: md5
+      md5: a70a635549cb6361e5fd7f47d0c69b69
+      size: 357
+    - path: nodes/load_model/Apax_6/node-meta.json
+      hash: md5
+      md5: 862cd142c946a021d8916d0ce0738074
+      size: 64
+    - path: nodes/load_model/Apax_6/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_6/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_1920/AddData/atoms.h5
+      hash: md5
+      md5: b3d174f884d6e48cd0bc83e663ba6165
+      size: 240055
+    - path: nodes/md_1920/AddData/node-meta.json
+      hash: md5
+      md5: a5197df1f9dddbc6206b62ad38758321
+      size: 64
+    params:
+      params.yaml:
+        md_1920_md_shallow_32:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_1920/md_shallow_32/initial_structure.extxyz
+      hash: md5
+      md5: 0379a1c591a8dbe02c5a8817e90c69a7
+      size: 299730
+    - path: nodes/md_1920/md_shallow_32/md
+      hash: md5
+      md5: 4a3d9d594eec1ba3dd87d271cbf189b1.dir
+      size: 82170525
+      nfiles: 5
+    - path: nodes/md_1920/md_shallow_32/node-meta.json
+      hash: md5
+      md5: b9e88e7fe7754b09d52a4e0d310f3262
+      size: 64
+  md_3840_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name md_3840_AddData
+    deps:
+    - path: emim_bf4/init_struc_3840.extxyz
+      hash: md5
+      md5: b5050379a4b24d9e16ecf688b5f462dd
+      size: 599222
+    params:
+      params.yaml:
+        md_3840_AddData:
+          lines_to_read:
+    outs:
+    - path: nodes/md_3840/AddData/atoms.h5
+      hash: md5
+      md5: d3f43bfa1b4ff2765157e18935177fbd
+      size: 252416
+    - path: nodes/md_3840/AddData/node-meta.json
+      hash: md5
+      md5: 508a51c49e7d6b354e11b4304b6689e1
+      size: 64
+  md_3840_md_1_model:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_1_model
+    deps:
+    - path: nodes/load_model/Apax/apax_model
+      hash: md5
+      md5: c5e33e07827a1690248b8050d81ea555.dir
+      size: 56770962
+      nfiles: 15
+    - path: nodes/load_model/Apax/metrics.json
+      hash: md5
+      md5: c8925e356497e9f7535a1d897b34ae1b
+      size: 356
+    - path: nodes/load_model/Apax/node-meta.json
+      hash: md5
+      md5: b59f3bd1f937d591842df6d2fa58d75d
+      size: 64
+    - path: nodes/load_model/Apax/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_3840/AddData/atoms.h5
+      hash: md5
+      md5: d3f43bfa1b4ff2765157e18935177fbd
+      size: 252416
+    - path: nodes/md_3840/AddData/node-meta.json
+      hash: md5
+      md5: 508a51c49e7d6b354e11b4304b6689e1
+      size: 64
+    params:
+      params.yaml:
+        md_3840_md_1_model:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_3840/md_1_model/initial_structure.extxyz
+      hash: md5
+      md5: f865fa82429fe8d2128f081ece08b0b6
+      size: 599248
+    - path: nodes/md_3840/md_1_model/md
+      hash: md5
+      md5: 4dc7e1ad874556b58685aa20a820f6cc.dir
+      size: 18101279
+      nfiles: 5
+    - path: nodes/md_3840/md_1_model/node-meta.json
+      hash: md5
+      md5: 9fed7ad4d068f6fd735d335714a0a4ed
+      size: 64
+  md_3840_md_full_2:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_full_2
+    deps:
+    - path: nodes/load_model/Apax_1/apax_model
+      hash: md5
+      md5: 3c515d7d73fc367331bf351dc5f601f2.dir
+      size: 111970448
+      nfiles: 15
+    - path: nodes/load_model/Apax_1/metrics.json
+      hash: md5
+      md5: 6933d8317dc522b28e5ddace1dc176f2
+      size: 356
+    - path: nodes/load_model/Apax_1/node-meta.json
+      hash: md5
+      md5: d9e575eb98180290300985ba273f3f39
+      size: 64
+    - path: nodes/load_model/Apax_1/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_1/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_3840/AddData/atoms.h5
+      hash: md5
+      md5: d3f43bfa1b4ff2765157e18935177fbd
+      size: 252416
+    - path: nodes/md_3840/AddData/node-meta.json
+      hash: md5
+      md5: 508a51c49e7d6b354e11b4304b6689e1
+      size: 64
+    params:
+      params.yaml:
+        md_3840_md_full_2:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_3840/md_full_2/initial_structure.extxyz
+      hash: md5
+      md5: f865fa82429fe8d2128f081ece08b0b6
+      size: 599248
+    - path: nodes/md_3840/md_full_2/md
+      hash: md5
+      md5: 30b68d748199fc8f75f7791e291fd309.dir
+      size: 40175338
+      nfiles: 5
+    - path: nodes/md_3840/md_full_2/node-meta.json
+      hash: md5
+      md5: 289f8dcbdce9de33a7222b91c219b211
+      size: 64
+  md_3840_md_full_4:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_full_4
+    deps:
+    - path: nodes/load_model/Apax_2/apax_model
+      hash: md5
+      md5: d1c9e6bc6b7873ddaae495751a8cdd64.dir
+      size: 222369021
+      nfiles: 15
+    - path: nodes/load_model/Apax_2/metrics.json
+      hash: md5
+      md5: 3e084b3d38f4ac651dc061f99ac1fe03
+      size: 354
+    - path: nodes/load_model/Apax_2/node-meta.json
+      hash: md5
+      md5: 3bccf82eba60caf7fd7002ea427f3315
+      size: 64
+    - path: nodes/load_model/Apax_2/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_2/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_3840/AddData/atoms.h5
+      hash: md5
+      md5: d3f43bfa1b4ff2765157e18935177fbd
+      size: 252416
+    - path: nodes/md_3840/AddData/node-meta.json
+      hash: md5
+      md5: 508a51c49e7d6b354e11b4304b6689e1
+      size: 64
+    params:
+      params.yaml:
+        md_3840_md_full_4:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_3840/md_full_4/initial_structure.extxyz
+      hash: md5
+      md5: f865fa82429fe8d2128f081ece08b0b6
+      size: 599248
+    - path: nodes/md_3840/md_full_4/md
+      hash: md5
+      md5: 3b2ccc95919cd7e202e2a44f3ad9dad4.dir
+      size: 57954703
+      nfiles: 5
+    - path: nodes/md_3840/md_full_4/node-meta.json
+      hash: md5
+      md5: eecc763824f38e6eba1c9d34ede1df2b
+      size: 64
+  md_3840_md_full_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_full_8
+    deps:
+    - path: nodes/load_model/Apax_3/apax_model
+      hash: md5
+      md5: 01e566c32e8fa00390f1e662884522e1.dir
+      size: 443166267
+      nfiles: 15
+    - path: nodes/load_model/Apax_3/metrics.json
+      hash: md5
+      md5: b434ce77f34a8e206426223bef3570f3
+      size: 356
+    - path: nodes/load_model/Apax_3/node-meta.json
+      hash: md5
+      md5: e89362627029dcf1d7504de35b118685
+      size: 64
+    - path: nodes/load_model/Apax_3/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_3/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_3840/AddData/atoms.h5
+      hash: md5
+      md5: d3f43bfa1b4ff2765157e18935177fbd
+      size: 252416
+    - path: nodes/md_3840/AddData/node-meta.json
+      hash: md5
+      md5: 508a51c49e7d6b354e11b4304b6689e1
+      size: 64
+    params:
+      params.yaml:
+        md_3840_md_full_8:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_3840/md_full_8/initial_structure.extxyz
+      hash: md5
+      md5: f865fa82429fe8d2128f081ece08b0b6
+      size: 599248
+    - path: nodes/md_3840/md_full_8/md
+      hash: md5
+      md5: 305af8bc0c1bad76bd65ccad785d0a0b.dir
+      size: 93366472
+      nfiles: 5
+    - path: nodes/md_3840/md_full_8/node-meta.json
+      hash: md5
+      md5: 3b07df3a943e5d7bfe554646e1d1632d
+      size: 64
+  md_3840_md_shallow_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_shallow_8
+    deps:
+    - path: nodes/load_model/Apax_4/apax_model
+      hash: md5
+      md5: 2fa292577c6a3387213e3a0b1a59115b.dir
+      size: 56857676
+      nfiles: 15
+    - path: nodes/load_model/Apax_4/metrics.json
+      hash: md5
+      md5: 70118ba5c768cee1ae2ca7cec41e0a64
+      size: 357
+    - path: nodes/load_model/Apax_4/node-meta.json
+      hash: md5
+      md5: 6ae4be1c313e8f15e3b28d86f63aa0e7
+      size: 64
+    - path: nodes/load_model/Apax_4/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_4/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_3840/AddData/atoms.h5
+      hash: md5
+      md5: d3f43bfa1b4ff2765157e18935177fbd
+      size: 252416
+    - path: nodes/md_3840/AddData/node-meta.json
+      hash: md5
+      md5: 508a51c49e7d6b354e11b4304b6689e1
+      size: 64
+    params:
+      params.yaml:
+        md_3840_md_shallow_8:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_3840/md_shallow_8/initial_structure.extxyz
+      hash: md5
+      md5: f865fa82429fe8d2128f081ece08b0b6
+      size: 599248
+    - path: nodes/md_3840/md_shallow_8/md
+      hash: md5
+      md5: 2db8370ef224290ccdbb65dd88e2537c.dir
+      size: 57920575
+      nfiles: 5
+    - path: nodes/md_3840/md_shallow_8/node-meta.json
+      hash: md5
+      md5: e6d0b0f60fc2a7dc8b36fac6b1f28004
+      size: 64
+  md_3840_md_shallow_16:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_shallow_16
+    deps:
+    - path: nodes/load_model/Apax_5/apax_model
+      hash: md5
+      md5: 31153fe981325b50e9b00a95bcae2c19.dir
+      size: 56956269
+      nfiles: 15
+    - path: nodes/load_model/Apax_5/metrics.json
+      hash: md5
+      md5: cb8ce647a9915686cc08d9492681e31b
+      size: 356
+    - path: nodes/load_model/Apax_5/node-meta.json
+      hash: md5
+      md5: c5df92548bd5798087330dfa14e4ba0b
+      size: 64
+    - path: nodes/load_model/Apax_5/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_5/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_3840/AddData/atoms.h5
+      hash: md5
+      md5: d3f43bfa1b4ff2765157e18935177fbd
+      size: 252416
+    - path: nodes/md_3840/AddData/node-meta.json
+      hash: md5
+      md5: 508a51c49e7d6b354e11b4304b6689e1
+      size: 64
+    params:
+      params.yaml:
+        md_3840_md_shallow_16:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_3840/md_shallow_16/initial_structure.extxyz
+      hash: md5
+      md5: f865fa82429fe8d2128f081ece08b0b6
+      size: 599248
+    - path: nodes/md_3840/md_shallow_16/md
+      hash: md5
+      md5: 16b8927eaa06337d5251cb3211432287.dir
+      size: 93330672
+      nfiles: 5
+    - path: nodes/md_3840/md_shallow_16/node-meta.json
+      hash: md5
+      md5: cee396c23e770a73eafa581cf9b6ab12
+      size: 64
+  md_3840_md_shallow_32:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_3840_md_shallow_32
+    deps:
+    - path: nodes/load_model/Apax_6/apax_model
+      hash: md5
+      md5: df54440af644754bb789246a5504cabb.dir
+      size: 57153614
+      nfiles: 15
+    - path: nodes/load_model/Apax_6/metrics.json
+      hash: md5
+      md5: a70a635549cb6361e5fd7f47d0c69b69
+      size: 357
+    - path: nodes/load_model/Apax_6/node-meta.json
+      hash: md5
+      md5: 862cd142c946a021d8916d0ce0738074
+      size: 64
+    - path: nodes/load_model/Apax_6/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_6/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_3840/AddData/atoms.h5
+      hash: md5
+      md5: d3f43bfa1b4ff2765157e18935177fbd
+      size: 252416
+    - path: nodes/md_3840/AddData/node-meta.json
+      hash: md5
+      md5: 508a51c49e7d6b354e11b4304b6689e1
+      size: 64
+    params:
+      params.yaml:
+        md_3840_md_shallow_32:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_3840/md_shallow_32/initial_structure.extxyz
+      hash: md5
+      md5: f865fa82429fe8d2128f081ece08b0b6
+      size: 599248
+    - path: nodes/md_3840/md_shallow_32/md
+      hash: md5
+      md5: 870e5125773abcb3e0602344a15d5829.dir
+      size: 163992642
+      nfiles: 5
+    - path: nodes/md_3840/md_shallow_32/node-meta.json
+      hash: md5
+      md5: 887cf026d0c2b4bac15672144cf7521d
+      size: 64
+  md_7680_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name md_7680_AddData
+    deps:
+    - path: emim_bf4/init_struc_7680.extxyz
+      hash: md5
+      md5: 43f19dc3243663af575261d5f28a9ce3
+      size: 1198261
+    params:
+      params.yaml:
+        md_7680_AddData:
+          lines_to_read:
+    outs:
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 799ad9f960017f9bc2c1aaf413ab7bfc
+      size: 64
+  md_7680_md_1_model:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_1_model
+    deps:
+    - path: nodes/load_model/Apax/apax_model
+      hash: md5
+      md5: c5e33e07827a1690248b8050d81ea555.dir
+      size: 56770962
+      nfiles: 15
+    - path: nodes/load_model/Apax/metrics.json
+      hash: md5
+      md5: c8925e356497e9f7535a1d897b34ae1b
+      size: 356
+    - path: nodes/load_model/Apax/node-meta.json
+      hash: md5
+      md5: b59f3bd1f937d591842df6d2fa58d75d
+      size: 64
+    - path: nodes/load_model/Apax/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 799ad9f960017f9bc2c1aaf413ab7bfc
+      size: 64
+    params:
+      params.yaml:
+        md_7680_md_1_model:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_7680/md_1_model/initial_structure.extxyz
+      hash: md5
+      md5: 820bc52f4646c3a04e60dd58e6feb537
+      size: 1198287
+    - path: nodes/md_7680/md_1_model/md
+      hash: md5
+      md5: 7f10ee2ca074d01fab60a795aa852339.dir
+      size: 36036649
+      nfiles: 5
+    - path: nodes/md_7680/md_1_model/node-meta.json
+      hash: md5
+      md5: f97b5020b77742324d394a921ff7d50d
+      size: 64
+  md_7680_md_full_2:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_full_2
+    deps:
+    - path: nodes/load_model/Apax_1/apax_model
+      hash: md5
+      md5: 3c515d7d73fc367331bf351dc5f601f2.dir
+      size: 111970448
+      nfiles: 15
+    - path: nodes/load_model/Apax_1/metrics.json
+      hash: md5
+      md5: 6933d8317dc522b28e5ddace1dc176f2
+      size: 356
+    - path: nodes/load_model/Apax_1/node-meta.json
+      hash: md5
+      md5: d9e575eb98180290300985ba273f3f39
+      size: 64
+    - path: nodes/load_model/Apax_1/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_1/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 799ad9f960017f9bc2c1aaf413ab7bfc
+      size: 64
+    params:
+      params.yaml:
+        md_7680_md_full_2:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_7680/md_full_2/initial_structure.extxyz
+      hash: md5
+      md5: 820bc52f4646c3a04e60dd58e6feb537
+      size: 1198287
+    - path: nodes/md_7680/md_full_2/md
+      hash: md5
+      md5: 11fda5c54b582f8666e285fae9d4c08c.dir
+      size: 80054083
+      nfiles: 5
+    - path: nodes/md_7680/md_full_2/node-meta.json
+      hash: md5
+      md5: df4d45dc0b9bdfccba51d89617ae04c7
+      size: 64
+  md_7680_md_full_4:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_full_4
+    deps:
+    - path: nodes/load_model/Apax_2/apax_model
+      hash: md5
+      md5: d1c9e6bc6b7873ddaae495751a8cdd64.dir
+      size: 222369021
+      nfiles: 15
+    - path: nodes/load_model/Apax_2/metrics.json
+      hash: md5
+      md5: 3e084b3d38f4ac651dc061f99ac1fe03
+      size: 354
+    - path: nodes/load_model/Apax_2/node-meta.json
+      hash: md5
+      md5: 3bccf82eba60caf7fd7002ea427f3315
+      size: 64
+    - path: nodes/load_model/Apax_2/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_2/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 799ad9f960017f9bc2c1aaf413ab7bfc
+      size: 64
+    params:
+      params.yaml:
+        md_7680_md_full_4:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_7680/md_full_4/initial_structure.extxyz
+      hash: md5
+      md5: 820bc52f4646c3a04e60dd58e6feb537
+      size: 1198287
+    - path: nodes/md_7680/md_full_4/md
+      hash: md5
+      md5: 15ce809b8e016aba633b02ee27f4c8a4.dir
+      size: 115672649
+      nfiles: 5
+    - path: nodes/md_7680/md_full_4/node-meta.json
+      hash: md5
+      md5: 19c449e1990b9c77b23dff1772f52eee
+      size: 64
+  md_7680_md_full_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_full_8
+    deps:
+    - path: nodes/load_model/Apax_3/apax_model
+      hash: md5
+      md5: 01e566c32e8fa00390f1e662884522e1.dir
+      size: 443166267
+      nfiles: 15
+    - path: nodes/load_model/Apax_3/metrics.json
+      hash: md5
+      md5: b434ce77f34a8e206426223bef3570f3
+      size: 356
+    - path: nodes/load_model/Apax_3/node-meta.json
+      hash: md5
+      md5: e89362627029dcf1d7504de35b118685
+      size: 64
+    - path: nodes/load_model/Apax_3/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_3/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 799ad9f960017f9bc2c1aaf413ab7bfc
+      size: 64
+    params:
+      params.yaml:
+        md_7680_md_full_8:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_7680/md_full_8/initial_structure.extxyz
+      hash: md5
+      md5: 820bc52f4646c3a04e60dd58e6feb537
+      size: 1198287
+    - path: nodes/md_7680/md_full_8/md
+      hash: md5
+      md5: 833cfa3ac72f85db133c94b4463b4fc3.dir
+      size: 186499801
+      nfiles: 5
+    - path: nodes/md_7680/md_full_8/node-meta.json
+      hash: md5
+      md5: b67f41902010f3cfba1e36a76c12a523
+      size: 64
+  md_7680_md_shallow_8:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_shallow_8
+    deps:
+    - path: nodes/load_model/Apax_4/apax_model
+      hash: md5
+      md5: 2fa292577c6a3387213e3a0b1a59115b.dir
+      size: 56857676
+      nfiles: 15
+    - path: nodes/load_model/Apax_4/metrics.json
+      hash: md5
+      md5: 70118ba5c768cee1ae2ca7cec41e0a64
+      size: 357
+    - path: nodes/load_model/Apax_4/node-meta.json
+      hash: md5
+      md5: 6ae4be1c313e8f15e3b28d86f63aa0e7
+      size: 64
+    - path: nodes/load_model/Apax_4/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_4/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 799ad9f960017f9bc2c1aaf413ab7bfc
+      size: 64
+    params:
+      params.yaml:
+        md_7680_md_shallow_8:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_7680/md_shallow_8/initial_structure.extxyz
+      hash: md5
+      md5: 820bc52f4646c3a04e60dd58e6feb537
+      size: 1198287
+    - path: nodes/md_7680/md_shallow_8/md
+      hash: md5
+      md5: 67ddeb8e6c369a4b74bf9e39d32915b7.dir
+      size: 115622877
+      nfiles: 5
+    - path: nodes/md_7680/md_shallow_8/node-meta.json
+      hash: md5
+      md5: e3d3395d0a9c6d42d4fb026be95be2eb
+      size: 64
+  md_7680_md_shallow_16:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_shallow_16
+    deps:
+    - path: nodes/load_model/Apax_5/apax_model
+      hash: md5
+      md5: 31153fe981325b50e9b00a95bcae2c19.dir
+      size: 56956269
+      nfiles: 15
+    - path: nodes/load_model/Apax_5/metrics.json
+      hash: md5
+      md5: cb8ce647a9915686cc08d9492681e31b
+      size: 356
+    - path: nodes/load_model/Apax_5/node-meta.json
+      hash: md5
+      md5: c5df92548bd5798087330dfa14e4ba0b
+      size: 64
+    - path: nodes/load_model/Apax_5/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_5/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 799ad9f960017f9bc2c1aaf413ab7bfc
+      size: 64
+    params:
+      params.yaml:
+        md_7680_md_shallow_16:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_7680/md_shallow_16/initial_structure.extxyz
+      hash: md5
+      md5: 820bc52f4646c3a04e60dd58e6feb537
+      size: 1198287
+    - path: nodes/md_7680/md_shallow_16/md
+      hash: md5
+      md5: fa1b19ca1240e8e944ba316a2cdf6463.dir
+      size: 186272813
+      nfiles: 5
+    - path: nodes/md_7680/md_shallow_16/node-meta.json
+      hash: md5
+      md5: 5c345893e37129776eaaf3926f718390
+      size: 64
+  md_7680_md_shallow_32:
+    cmd: zntrack run apax.nodes.md.ApaxJaxMD --name md_7680_md_shallow_32
+    deps:
+    - path: nodes/load_model/Apax_6/apax_model
+      hash: md5
+      md5: df54440af644754bb789246a5504cabb.dir
+      size: 57153614
+      nfiles: 15
+    - path: nodes/load_model/Apax_6/metrics.json
+      hash: md5
+      md5: a70a635549cb6361e5fd7f47d0c69b69
+      size: 357
+    - path: nodes/load_model/Apax_6/node-meta.json
+      hash: md5
+      md5: 862cd142c946a021d8916d0ce0738074
+      size: 64
+    - path: nodes/load_model/Apax_6/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/load_model/Apax_6/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533
+    - path: nodes/md_7680/AddData/atoms.h5
+      hash: md5
+      md5: f94b5346eda1ababf5800debdd74f9ce
+      size: 446320
+    - path: nodes/md_7680/AddData/node-meta.json
+      hash: md5
+      md5: 799ad9f960017f9bc2c1aaf413ab7bfc
+      size: 64
+    params:
+      params.yaml:
+        md_7680_md_shallow_32:
+          data_id: -1
+          repeat:
+      md_config.yaml:
+        buffer_size: 100
+        checkpoint_interval: 50000
+        disable_pbar: false
+        dr_threshold: 0.5
+        duration: 25000
+        ensemble:
+          name: nvt
+          dt: 0.5
+          temperature_schedule:
+            name: constant
+            T0: 200
+          thermostat_chain:
+            chain_length: 3
+            chain_steps: 2
+            sy_steps: 3
+            tau: 200
+        extra_capacity: 0
+        initial_structure: emim_bf4/init_struc_480.extxyz
+        load_momenta: false
+        n_inner: 100
+        restart: true
+        sampling_rate: 1000
+        sim_dir: md
+        traj_name: md.h5
+    outs:
+    - path: nodes/md_7680/md_shallow_32/initial_structure.extxyz
+      hash: md5
+      md5: 820bc52f4646c3a04e60dd58e6feb537
+      size: 1198287
+    - path: nodes/md_7680/md_shallow_32/md
+      hash: md5
+      md5: 8fbbccf968b9556d09b45cc55919d9d8.dir
+      size: 327632647
+      nfiles: 5
+    - path: nodes/md_7680/md_shallow_32/node-meta.json
+      hash: md5
+      md5: c41f8b451336ba4796a3dcecb3ec4d5f
       size: 64

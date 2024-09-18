@@ -10,7 +10,7 @@ ensemble:
     sy_steps: 3
     tau: 200 # steps that termostat uses to adaped to temp
 
-duration: 50_000 # fs
+duration: 25_000 # fs
 n_inner: 100 # compiled innner steps
 sampling_rate: 1000  # dump interval
 buffer_size: 100

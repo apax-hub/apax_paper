@@ -1,14 +1,14 @@
 {
-    "epoch": 999.0,
-    "epoch_time": 10.42656,
-    "train_energy_mae": 0.13122,
-    "train_energy_mse": 0.0246,
-    "train_forces_mae": 0.02032,
-    "train_forces_mse": 0.00077,
-    "train_loss": 0.17235,
-    "val_energy_mae": 0.1264,
-    "val_energy_mse": 0.02317,
-    "val_forces_mae": 0.02208,
+    "epoch": 998.0,
+    "epoch_time": 5.71121,
+    "train_energy_mae": 0.13351,
+    "train_energy_mse": 0.02585,
+    "train_forces_mae": 0.02009,
+    "train_forces_mse": 0.00076,
+    "train_loss": 0.17032,
+    "val_energy_mae": 0.13471,
+    "val_energy_mse": 0.02695,
+    "val_forces_mae": 0.02205,
     "val_forces_mse": 0.00096,
-    "val_loss": 0.18975
+    "val_loss": 0.1895
 }

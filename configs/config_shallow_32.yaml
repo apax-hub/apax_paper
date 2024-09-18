@@ -51,6 +51,7 @@ model:
   ensemble:
     kind: shallow
     n_members: 32
+    chunk_size: 8
 
   n_radial: 5
   n_contr: 8
