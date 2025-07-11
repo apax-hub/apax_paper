@@ -1,0 +1,629 @@
+schema: '2.0'
+stages:
+  data_Ac-Ala3-NHMe_data:
+    cmd: zntrack run ipsuite.nodes.MD22Dataset --name data_Ac-Ala3-NHMe_data
+    params:
+      params.yaml:
+        data_Ac-Ala3-NHMe_data:
+          dataset: Ac-Ala3-NHMe
+    outs:
+    - path: nodes/data/Ac-Ala3-NHMe_data/atoms.h5
+      hash: md5
+      md5: 0ff0cd9639b5c242ee831804ce0fbc96
+      size: 145771623
+    - path: nodes/data/Ac-Ala3-NHMe_data/node-meta.json
+      hash: md5
+      md5: 2a8a77dde677872960b4f6a0fc8aea9b
+      size: 48
+  data_Ac-Ala3-NHMe_test:
+    cmd: zntrack run ipsuite.nodes.RandomSelection --name data_Ac-Ala3-NHMe_test
+    deps:
+    - path: nodes/data/Ac-Ala3-NHMe_data/atoms.h5
+      hash: md5
+      md5: 0ff0cd9639b5c242ee831804ce0fbc96
+      size: 145771623
+    - path: nodes/data/Ac-Ala3-NHMe_data/node-meta.json
+      hash: md5
+      md5: 2a8a77dde677872960b4f6a0fc8aea9b
+      size: 48
+    params:
+      params.yaml:
+        data_Ac-Ala3-NHMe_test:
+          n_configurations: 1000
+          seed: 1234
+    outs:
+    - path: nodes/data/Ac-Ala3-NHMe_test/node-meta.json
+      hash: md5
+      md5: 511c538fa2fbb6b6c66f1b902f7e1e25
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_test/selected_configurations.json
+      hash: md5
+      md5: 7f851b08b930caa300fcd9719bd45644
+      size: 14918
+    - path: nodes/data/Ac-Ala3-NHMe_test/selection.png
+      hash: md5
+      md5: 8b1e4acc7eb5953eef6abb8ea97875ce
+      size: 26951
+  data_Ac-Ala3-NHMe_val:
+    cmd: zntrack run ipsuite.nodes.RandomSelection --name data_Ac-Ala3-NHMe_val
+    deps:
+    - path: nodes/data/Ac-Ala3-NHMe_test/node-meta.json
+      hash: md5
+      md5: 511c538fa2fbb6b6c66f1b902f7e1e25
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_test/selected_configurations.json
+      hash: md5
+      md5: 7f851b08b930caa300fcd9719bd45644
+      size: 14918
+    - path: nodes/data/Ac-Ala3-NHMe_test/selection.png
+      hash: md5
+      md5: 8b1e4acc7eb5953eef6abb8ea97875ce
+      size: 26951
+    params:
+      params.yaml:
+        data_Ac-Ala3-NHMe_val:
+          n_configurations: 100
+          seed: 1234
+    outs:
+    - path: nodes/data/Ac-Ala3-NHMe_val/node-meta.json
+      hash: md5
+      md5: 1b22f2ee241d31dd6209738e20190d52
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_val/selected_configurations.json
+      hash: md5
+      md5: e3f520ee402f56e0dfd780c2afed0caa
+      size: 1531
+    - path: nodes/data/Ac-Ala3-NHMe_val/selection.png
+      hash: md5
+      md5: c8516bd17caa752a5561554494924b63
+      size: 25058
+  data_Ac-Ala3-NHMe_train:
+    cmd: zntrack run ipsuite.nodes.RandomSelection --name data_Ac-Ala3-NHMe_train
+    deps:
+    - path: nodes/data/Ac-Ala3-NHMe_val/node-meta.json
+      hash: md5
+      md5: 1b22f2ee241d31dd6209738e20190d52
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_val/selected_configurations.json
+      hash: md5
+      md5: e3f520ee402f56e0dfd780c2afed0caa
+      size: 1531
+    - path: nodes/data/Ac-Ala3-NHMe_val/selection.png
+      hash: md5
+      md5: c8516bd17caa752a5561554494924b63
+      size: 25058
+    params:
+      params.yaml:
+        data_Ac-Ala3-NHMe_train:
+          n_configurations: 1000
+          seed: 1234
+    outs:
+    - path: nodes/data/Ac-Ala3-NHMe_train/node-meta.json
+      hash: md5
+      md5: ddddcab931227930d3a14afc1c136a3d
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_train/selected_configurations.json
+      hash: md5
+      md5: f21af2d7d2ea30eb486d074f287095a8
+      size: 14917
+    - path: nodes/data/Ac-Ala3-NHMe_train/selection.png
+      hash: md5
+      md5: 2a458a8ca7ea44553ad6438c287f0d53
+      size: 27039
+  train_Ac-Ala3-NHMe_model:
+    cmd: zntrack run apax.nodes.model.Apax --name train_Ac-Ala3-NHMe_model
+    deps:
+    - path: nodes/data/Ac-Ala3-NHMe_train/node-meta.json
+      hash: md5
+      md5: ddddcab931227930d3a14afc1c136a3d
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_train/selected_configurations.json
+      hash: md5
+      md5: f21af2d7d2ea30eb486d074f287095a8
+      size: 14917
+    - path: nodes/data/Ac-Ala3-NHMe_train/selection.png
+      hash: md5
+      md5: 2a458a8ca7ea44553ad6438c287f0d53
+      size: 27039
+    - path: nodes/data/Ac-Ala3-NHMe_val/node-meta.json
+      hash: md5
+      md5: 1b22f2ee241d31dd6209738e20190d52
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_val/selected_configurations.json
+      hash: md5
+      md5: e3f520ee402f56e0dfd780c2afed0caa
+      size: 1531
+    - path: nodes/data/Ac-Ala3-NHMe_val/selection.png
+      hash: md5
+      md5: c8516bd17caa752a5561554494924b63
+      size: 25058
+    params:
+      params.yaml:
+        train_Ac-Ala3-NHMe_model:
+          nl_skin: 0.5
+          transformations:
+      configs/train.yaml:
+        callbacks:
+        - name: csv
+        checkpoints:
+          ckpt_interval: 100
+        data:
+          shift_method: per_element_regression_shift
+          shift_options:
+            energy_regularisation: 1.0
+          batch_size: 4
+          valid_batch_size: 100
+        loss:
+        - name: energy
+          loss_type: mse
+          atoms_exponent: 1
+        - name: forces
+          loss_type: mse
+        metrics:
+        - name: energy
+          reductions:
+          - mae
+        - name: forces
+          reductions:
+          - mae
+        model:
+          name: gmnn
+          n_radial: 5
+          basis:
+            name: bessel
+            n_basis: 8
+            r_max: 5.0
+          nn:
+          - 128
+          - 128
+          w_init: lecun
+          b_init: zeros
+          use_ntk: false
+          calc_stress: false
+          descriptor_dtype: fp32
+          readout_dtype: fp32
+          scale_shift_dtype: fp64
+        n_epochs: 1000
+        n_jitted_steps: 1
+        optimizer:
+          name: adam
+          emb_lr: 0.001
+          nn_lr: 0.005
+          scale_lr: 0.001
+          shift_lr: 0.001
+          schedule:
+            name: cyclic_cosine
+            period: 100
+            decay_factor: 0.92
+        progress_bar:
+          disable_epoch_pbar: false
+          disable_batch_pbar: true
+        seed: 0
+    outs:
+    - path: nodes/train/Ac-Ala3-NHMe_model/apax_model
+      hash: md5
+      md5: c895881b4e3ca9279c95cc0a07803e74.dir
+      size: 31882382
+      nfiles: 15
+    - path: nodes/train/Ac-Ala3-NHMe_model/metrics.json
+      hash: md5
+      md5: 054d109528c07bad9b5f29d8eeb62624
+      size: 229
+    - path: nodes/train/Ac-Ala3-NHMe_model/node-meta.json
+      hash: md5
+      md5: d1d315618fe8387b69d72f4d4cd9a9f4
+      size: 64
+    - path: nodes/train/Ac-Ala3-NHMe_model/train_atoms.extxyz
+      hash: md5
+      md5: 5c24199762ea05b373d720770a90a0df
+      size: 4527357
+    - path: nodes/train/Ac-Ala3-NHMe_model/val_atoms.extxyz
+      hash: md5
+      md5: 43eb2af364e07b5fc00d343d5a190743
+      size: 452739
+  train_Ac-Ala3-NHMe_pred:
+    cmd: zntrack run apax.nodes.ApaxBatchPrediction --name train_Ac-Ala3-NHMe_pred
+    deps:
+    - path: nodes/data/Ac-Ala3-NHMe_test/node-meta.json
+      hash: md5
+      md5: 511c538fa2fbb6b6c66f1b902f7e1e25
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_test/selected_configurations.json
+      hash: md5
+      md5: 7f851b08b930caa300fcd9719bd45644
+      size: 14918
+    - path: nodes/data/Ac-Ala3-NHMe_test/selection.png
+      hash: md5
+      md5: 8b1e4acc7eb5953eef6abb8ea97875ce
+      size: 26951
+    - path: nodes/train/Ac-Ala3-NHMe_model/apax_model
+      hash: md5
+      md5: c895881b4e3ca9279c95cc0a07803e74.dir
+      size: 31882382
+      nfiles: 15
+    - path: nodes/train/Ac-Ala3-NHMe_model/metrics.json
+      hash: md5
+      md5: 054d109528c07bad9b5f29d8eeb62624
+      size: 229
+    - path: nodes/train/Ac-Ala3-NHMe_model/node-meta.json
+      hash: md5
+      md5: d1d315618fe8387b69d72f4d4cd9a9f4
+      size: 64
+    - path: nodes/train/Ac-Ala3-NHMe_model/train_atoms.extxyz
+      hash: md5
+      md5: 5c24199762ea05b373d720770a90a0df
+      size: 4527357
+    - path: nodes/train/Ac-Ala3-NHMe_model/val_atoms.extxyz
+      hash: md5
+      md5: 43eb2af364e07b5fc00d343d5a190743
+      size: 452739
+    params:
+      params.yaml:
+        train_Ac-Ala3-NHMe_pred:
+          batch_size: 1
+    outs:
+    - path: nodes/train/Ac-Ala3-NHMe_pred/atoms.h5
+      hash: md5
+      md5: 2a5355d8ca1afc6969f0d918734152e2
+      size: 1854484
+    - path: nodes/train/Ac-Ala3-NHMe_pred/node-meta.json
+      hash: md5
+      md5: 80afeb6906fe021ca044a263ab6b1dc7
+      size: 64
+  train_metrics_Ac-Ala3-NHMe:
+    cmd: zntrack run ipsuite.nodes.PredictionMetrics --name train_metrics_Ac-Ala3-NHMe
+    deps:
+    - path: nodes/data/Ac-Ala3-NHMe_test/node-meta.json
+      hash: md5
+      md5: 511c538fa2fbb6b6c66f1b902f7e1e25
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_test/selected_configurations.json
+      hash: md5
+      md5: 7f851b08b930caa300fcd9719bd45644
+      size: 14918
+    - path: nodes/data/Ac-Ala3-NHMe_test/selection.png
+      hash: md5
+      md5: 8b1e4acc7eb5953eef6abb8ea97875ce
+      size: 26951
+    - path: nodes/train/Ac-Ala3-NHMe_pred/atoms.h5
+      hash: md5
+      md5: 2a5355d8ca1afc6969f0d918734152e2
+      size: 1854484
+    - path: nodes/train/Ac-Ala3-NHMe_pred/node-meta.json
+      hash: md5
+      md5: 80afeb6906fe021ca044a263ab6b1dc7
+      size: 64
+    params:
+      params.yaml:
+        train_metrics_Ac-Ala3-NHMe:
+          figure_ymax: {}
+    outs:
+    - path: nodes/train/metrics_Ac-Ala3-NHMe/data.npz
+      hash: md5
+      md5: e5295e9fe713db42479fb1d1f2cc20ef
+      size: 3049550
+    - path: nodes/train/metrics_Ac-Ala3-NHMe/energy.json
+      hash: md5
+      md5: 029c5df0a4ac296a5b525326c7241a5c
+      size: 195
+    - path: nodes/train/metrics_Ac-Ala3-NHMe/forces.json
+      hash: md5
+      md5: af00cc9952442af4616dc30a9a1601a6
+      size: 194
+    - path: nodes/train/metrics_Ac-Ala3-NHMe/node-meta.json
+      hash: md5
+      md5: 9baa971bc9817d3f9c29595c4b837208
+      size: 64
+    - path: nodes/train/metrics_Ac-Ala3-NHMe/plots
+      hash: md5
+      md5: 70a2f6d992df21d17148ad17757b9d78.dir
+      size: 274408
+      nfiles: 2
+    - path: nodes/train/metrics_Ac-Ala3-NHMe/stress.json
+      hash: md5
+      md5: 99914b932bd37a50b983c5e7c90ae93b
+      size: 2
+    - path: nodes/train/metrics_Ac-Ala3-NHMe/stress_deviat.json
+      hash: md5
+      md5: 99914b932bd37a50b983c5e7c90ae93b
+      size: 2
+    - path: nodes/train/metrics_Ac-Ala3-NHMe/stress_hydro.json
+      hash: md5
+      md5: 99914b932bd37a50b983c5e7c90ae93b
+      size: 2
+  md_ASEMD:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_ASEMD
+    deps:
+    - path: nodes/data/Ac-Ala3-NHMe_train/node-meta.json
+      hash: md5
+      md5: ddddcab931227930d3a14afc1c136a3d
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_train/selected_configurations.json
+      hash: md5
+      md5: f21af2d7d2ea30eb486d074f287095a8
+      size: 14917
+    - path: nodes/data/Ac-Ala3-NHMe_train/selection.png
+      hash: md5
+      md5: 2a458a8ca7ea44553ad6438c287f0d53
+      size: 27039
+    - path: nodes/train/Ac-Ala3-NHMe_model/apax_model
+      hash: md5
+      md5: c895881b4e3ca9279c95cc0a07803e74.dir
+      size: 31882382
+      nfiles: 15
+    - path: nodes/train/Ac-Ala3-NHMe_model/metrics.json
+      hash: md5
+      md5: 054d109528c07bad9b5f29d8eeb62624
+      size: 229
+    - path: nodes/train/Ac-Ala3-NHMe_model/node-meta.json
+      hash: md5
+      md5: d1d315618fe8387b69d72f4d4cd9a9f4
+      size: 64
+    - path: nodes/train/Ac-Ala3-NHMe_model/train_atoms.extxyz
+      hash: md5
+      md5: 5c24199762ea05b373d720770a90a0df
+      size: 4527357
+    - path: nodes/train/Ac-Ala3-NHMe_model/val_atoms.extxyz
+      hash: md5
+      md5: 43eb2af364e07b5fc00d343d5a190743
+      size: 452739
+    params:
+      params.yaml:
+        md_ASEMD:
+          data_id: 0
+          data_ids:
+          dump_rate: 1000
+          pop_last: false
+          repeat:
+          - 1
+          - 1
+          - 1
+          sampling_rate: 20
+          seed: 42
+          steps: 20000
+          use_momenta: false
+          wrap: false
+        md_ASEMD+thermostat:
+          friction: 0.005
+          temperature: 300
+          time_step: 0.5
+    outs:
+    - path: nodes/md/ASEMD/metrics_dict.csv
+      hash: md5
+      md5: 93839daa2bdbc8ab17f6fb8103d0ac7d
+      size: 45086
+    - path: nodes/md/ASEMD/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md/ASEMD/node-meta.json
+      hash: md5
+      md5: a42b34a6c7d70a43f6cb90272ad2779e
+      size: 64
+    - path: nodes/md/ASEMD/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md/ASEMD/structures.h5
+      hash: md5
+      md5: 0cd3168116bee20ab6ab5b2a26f4b9e8
+      size: 3924776
+    - path: nodes/md/ASEMD/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+  md_ASEGeoOpt:
+    cmd: zntrack run ipsuite.nodes.ASEGeoOpt --name md_ASEGeoOpt
+    deps:
+    - path: nodes/md/ASEMD/metrics_dict.csv
+      hash: md5
+      md5: 93839daa2bdbc8ab17f6fb8103d0ac7d
+      size: 45086
+    - path: nodes/md/ASEMD/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md/ASEMD/node-meta.json
+      hash: md5
+      md5: a42b34a6c7d70a43f6cb90272ad2779e
+      size: 64
+    - path: nodes/md/ASEMD/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md/ASEMD/structures.h5
+      hash: md5
+      md5: 0cd3168116bee20ab6ab5b2a26f4b9e8
+      size: 3924776
+    - path: nodes/md/ASEMD/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+    - path: nodes/train/Ac-Ala3-NHMe_model/apax_model
+      hash: md5
+      md5: c895881b4e3ca9279c95cc0a07803e74.dir
+      size: 31882382
+      nfiles: 15
+    - path: nodes/train/Ac-Ala3-NHMe_model/metrics.json
+      hash: md5
+      md5: 054d109528c07bad9b5f29d8eeb62624
+      size: 229
+    - path: nodes/train/Ac-Ala3-NHMe_model/node-meta.json
+      hash: md5
+      md5: d1d315618fe8387b69d72f4d4cd9a9f4
+      size: 64
+    - path: nodes/train/Ac-Ala3-NHMe_model/train_atoms.extxyz
+      hash: md5
+      md5: 5c24199762ea05b373d720770a90a0df
+      size: 4527357
+    - path: nodes/train/Ac-Ala3-NHMe_model/val_atoms.extxyz
+      hash: md5
+      md5: 43eb2af364e07b5fc00d343d5a190743
+      size: 452739
+    params:
+      params.yaml:
+        md_ASEGeoOpt:
+          data_id: -1
+          dump_rate: 1000
+          init_kwargs: {}
+          maxstep:
+          optimizer: FIRE
+          repeat:
+          - 1
+          - 1
+          - 1
+          run_kwargs:
+            fmax: 0.05
+    outs:
+    - path: nodes/md/ASEGeoOpt/model_outs
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md/ASEGeoOpt/node-meta.json
+      hash: md5
+      md5: c3bb6b85ac6cbf1663538188c19af110
+      size: 64
+    - path: nodes/md/ASEGeoOpt/structures.h5
+      hash: md5
+      md5: a6350c681d90efbffec8bbdbe91445ba
+      size: 218911
+  bal_ConfigurationSelection:
+    cmd: zntrack run apax.nodes.BatchKernelSelection --name bal_ConfigurationSelection
+    deps:
+    - path: nodes/data/Ac-Ala3-NHMe_train/node-meta.json
+      hash: md5
+      md5: ddddcab931227930d3a14afc1c136a3d
+      size: 48
+    - path: nodes/data/Ac-Ala3-NHMe_train/selected_configurations.json
+      hash: md5
+      md5: f21af2d7d2ea30eb486d074f287095a8
+      size: 14917
+    - path: nodes/data/Ac-Ala3-NHMe_train/selection.png
+      hash: md5
+      md5: 2a458a8ca7ea44553ad6438c287f0d53
+      size: 27039
+    - path: nodes/md/ASEGeoOpt/model_outs
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md/ASEGeoOpt/node-meta.json
+      hash: md5
+      md5: c3bb6b85ac6cbf1663538188c19af110
+      size: 64
+    - path: nodes/md/ASEGeoOpt/structures.h5
+      hash: md5
+      md5: a6350c681d90efbffec8bbdbe91445ba
+      size: 218911
+    - path: nodes/md/ConfigurationSelection/node-meta.json
+      hash: md5
+      md5: 8c89f1a941fdb3cec8cc27ed4cf057cb
+      size: 64
+    - path: nodes/md/ConfigurationSelection/selected_configurations.json
+      hash: md5
+      md5: 9f93c3e4f61e287cb749412b847169f3
+      size: 1315
+    - path: nodes/md/ConfigurationSelection/selection.png
+      hash: md5
+      md5: 1e7ae2747d061ad4ecfe9469ae5e8cf5
+      size: 48016
+    - path: nodes/train/Ac-Ala3-NHMe_model/apax_model
+      hash: md5
+      md5: c895881b4e3ca9279c95cc0a07803e74.dir
+      size: 31882382
+      nfiles: 15
+    - path: nodes/train/Ac-Ala3-NHMe_model/metrics.json
+      hash: md5
+      md5: 054d109528c07bad9b5f29d8eeb62624
+      size: 229
+    - path: nodes/train/Ac-Ala3-NHMe_model/node-meta.json
+      hash: md5
+      md5: d1d315618fe8387b69d72f4d4cd9a9f4
+      size: 64
+    - path: nodes/train/Ac-Ala3-NHMe_model/train_atoms.extxyz
+      hash: md5
+      md5: 5c24199762ea05b373d720770a90a0df
+      size: 4527357
+    - path: nodes/train/Ac-Ala3-NHMe_model/val_atoms.extxyz
+      hash: md5
+      md5: 43eb2af364e07b5fc00d343d5a190743
+      size: 452739
+    params:
+      params.yaml:
+        bal_ConfigurationSelection:
+          base_feature_map:
+            layer_name: dense_2
+            name: ll_grad
+          min_distance_threshold: 20.0
+          n_configurations: 20
+          rank_all: true
+          selection_method: max_dist
+    outs:
+    - path: nodes/bal/ConfigurationSelection/distances.png
+      hash: md5
+      md5: 899a0a24e56dcb7e9e841090a9097552
+      size: 74911
+    - path: nodes/bal/ConfigurationSelection/features.png
+      hash: md5
+      md5: af6ff31e6c38e5639502815fe0a68516
+      size: 150396
+    - path: nodes/bal/ConfigurationSelection/node-meta.json
+      hash: md5
+      md5: 71b22ebb49de7e21e2d315d41a8a8d9f
+      size: 64
+    - path: nodes/bal/ConfigurationSelection/selected_configurations.json
+      hash: md5
+      md5: da2eb341f8229dc28a95543dad5dcbf7
+      size: 200
+    - path: nodes/bal/ConfigurationSelection/selection.png
+      hash: md5
+      md5: 53a2bcb7ad07cc9a2c8e325becef0d58
+      size: 32958
+  md_ConfigurationSelection:
+    cmd: zntrack run ipsuite.nodes.UniformArangeSelection --name md_ConfigurationSelection
+    deps:
+    - path: nodes/md/ASEMD/metrics_dict.csv
+      hash: md5
+      md5: 93839daa2bdbc8ab17f6fb8103d0ac7d
+      size: 45086
+    - path: nodes/md/ASEMD/model
+      hash: md5
+      md5: 64586897446153f477c052dd0e2579ad.dir
+      size: 11
+      nfiles: 1
+    - path: nodes/md/ASEMD/node-meta.json
+      hash: md5
+      md5: a42b34a6c7d70a43f6cb90272ad2779e
+      size: 64
+    - path: nodes/md/ASEMD/steps_before_stopping.json
+      hash: md5
+      md5: 6bb61e3b7bce0931da574d19d1d82c88
+      size: 2
+    - path: nodes/md/ASEMD/structures.h5
+      hash: md5
+      md5: 0cd3168116bee20ab6ab5b2a26f4b9e8
+      size: 3924776
+    - path: nodes/md/ASEMD/structures.json
+      hash: md5
+      md5: 37a6259cc0c1dae299a7866489dff0bd
+      size: 4
+    params:
+      params.yaml:
+        md_ConfigurationSelection:
+          step: 10
+    outs:
+    - path: nodes/md/ConfigurationSelection/node-meta.json
+      hash: md5
+      md5: 8c89f1a941fdb3cec8cc27ed4cf057cb
+      size: 64
+    - path: nodes/md/ConfigurationSelection/selected_configurations.json
+      hash: md5
+      md5: 9f93c3e4f61e287cb749412b847169f3
+      size: 1315
+    - path: nodes/md/ConfigurationSelection/selection.png
+      hash: md5
+      md5: 1e7ae2747d061ad4ecfe9469ae5e8cf5
+      size: 48016

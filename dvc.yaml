@@ -1,0 +1,206 @@
+stages:
+  data_Ac-Ala3-NHMe_data:
+    cmd: zntrack run ipsuite.nodes.MD22Dataset --name data_Ac-Ala3-NHMe_data
+    params:
+    - data_Ac-Ala3-NHMe_data
+    outs:
+    - nodes/data/Ac-Ala3-NHMe_data/atoms.h5
+    metrics:
+    - nodes/data/Ac-Ala3-NHMe_data/node-meta.json:
+        cache: false
+  data_Ac-Ala3-NHMe_test:
+    cmd: zntrack run ipsuite.nodes.RandomSelection --name data_Ac-Ala3-NHMe_test
+    deps:
+    - nodes/data/Ac-Ala3-NHMe_data/atoms.h5
+    - nodes/data/Ac-Ala3-NHMe_data/node-meta.json
+    params:
+    - data_Ac-Ala3-NHMe_test
+    outs:
+    - nodes/data/Ac-Ala3-NHMe_test/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_test/selection.png
+    metrics:
+    - nodes/data/Ac-Ala3-NHMe_test/node-meta.json:
+        cache: false
+  data_Ac-Ala3-NHMe_val:
+    cmd: zntrack run ipsuite.nodes.RandomSelection --name data_Ac-Ala3-NHMe_val
+    deps:
+    - nodes/data/Ac-Ala3-NHMe_test/node-meta.json
+    - nodes/data/Ac-Ala3-NHMe_test/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_test/selection.png
+    params:
+    - data_Ac-Ala3-NHMe_val
+    outs:
+    - nodes/data/Ac-Ala3-NHMe_val/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_val/selection.png
+    metrics:
+    - nodes/data/Ac-Ala3-NHMe_val/node-meta.json:
+        cache: false
+  data_Ac-Ala3-NHMe_train:
+    cmd: zntrack run ipsuite.nodes.RandomSelection --name data_Ac-Ala3-NHMe_train
+    deps:
+    - nodes/data/Ac-Ala3-NHMe_val/node-meta.json
+    - nodes/data/Ac-Ala3-NHMe_val/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_val/selection.png
+    params:
+    - data_Ac-Ala3-NHMe_train
+    outs:
+    - nodes/data/Ac-Ala3-NHMe_train/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_train/selection.png
+    metrics:
+    - nodes/data/Ac-Ala3-NHMe_train/node-meta.json:
+        cache: false
+  train_Ac-Ala3-NHMe_model:
+    cmd: zntrack run apax.nodes.model.Apax --name train_Ac-Ala3-NHMe_model
+    deps:
+    - nodes/data/Ac-Ala3-NHMe_train/node-meta.json
+    - nodes/data/Ac-Ala3-NHMe_train/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_train/selection.png
+    - nodes/data/Ac-Ala3-NHMe_val/node-meta.json
+    - nodes/data/Ac-Ala3-NHMe_val/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_val/selection.png
+    params:
+    - train_Ac-Ala3-NHMe_model
+    - configs/train.yaml:
+    outs:
+    - nodes/train/Ac-Ala3-NHMe_model/apax_model
+    - nodes/train/Ac-Ala3-NHMe_model/train_atoms.extxyz
+    - nodes/train/Ac-Ala3-NHMe_model/val_atoms.extxyz
+    metrics:
+    - nodes/train/Ac-Ala3-NHMe_model/metrics.json:
+        cache: false
+    - nodes/train/Ac-Ala3-NHMe_model/node-meta.json:
+        cache: false
+  train_Ac-Ala3-NHMe_pred:
+    cmd: zntrack run apax.nodes.ApaxBatchPrediction --name train_Ac-Ala3-NHMe_pred
+    deps:
+    - nodes/data/Ac-Ala3-NHMe_test/node-meta.json
+    - nodes/data/Ac-Ala3-NHMe_test/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_test/selection.png
+    - nodes/train/Ac-Ala3-NHMe_model/apax_model
+    - nodes/train/Ac-Ala3-NHMe_model/metrics.json
+    - nodes/train/Ac-Ala3-NHMe_model/node-meta.json
+    - nodes/train/Ac-Ala3-NHMe_model/train_atoms.extxyz
+    - nodes/train/Ac-Ala3-NHMe_model/val_atoms.extxyz
+    params:
+    - train_Ac-Ala3-NHMe_pred
+    outs:
+    - nodes/train/Ac-Ala3-NHMe_pred/atoms.h5
+    metrics:
+    - nodes/train/Ac-Ala3-NHMe_pred/node-meta.json:
+        cache: false
+  train_metrics_Ac-Ala3-NHMe:
+    cmd: zntrack run ipsuite.nodes.PredictionMetrics --name train_metrics_Ac-Ala3-NHMe
+    deps:
+    - nodes/data/Ac-Ala3-NHMe_test/node-meta.json
+    - nodes/data/Ac-Ala3-NHMe_test/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_test/selection.png
+    - nodes/train/Ac-Ala3-NHMe_pred/atoms.h5
+    - nodes/train/Ac-Ala3-NHMe_pred/node-meta.json
+    params:
+    - train_metrics_Ac-Ala3-NHMe
+    outs:
+    - nodes/train/metrics_Ac-Ala3-NHMe/data.npz
+    - nodes/train/metrics_Ac-Ala3-NHMe/plots
+    metrics:
+    - nodes/train/metrics_Ac-Ala3-NHMe/energy.json:
+        cache: false
+    - nodes/train/metrics_Ac-Ala3-NHMe/forces.json:
+        cache: false
+    - nodes/train/metrics_Ac-Ala3-NHMe/node-meta.json:
+        cache: false
+    - nodes/train/metrics_Ac-Ala3-NHMe/stress.json:
+        cache: false
+    - nodes/train/metrics_Ac-Ala3-NHMe/stress_deviat.json:
+        cache: false
+    - nodes/train/metrics_Ac-Ala3-NHMe/stress_hydro.json:
+        cache: false
+  md_ASEMD:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_ASEMD
+    deps:
+    - nodes/data/Ac-Ala3-NHMe_train/node-meta.json
+    - nodes/data/Ac-Ala3-NHMe_train/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_train/selection.png
+    - nodes/train/Ac-Ala3-NHMe_model/apax_model
+    - nodes/train/Ac-Ala3-NHMe_model/metrics.json
+    - nodes/train/Ac-Ala3-NHMe_model/node-meta.json
+    - nodes/train/Ac-Ala3-NHMe_model/train_atoms.extxyz
+    - nodes/train/Ac-Ala3-NHMe_model/val_atoms.extxyz
+    params:
+    - md_ASEMD
+    - md_ASEMD+thermostat
+    outs:
+    - nodes/md/ASEMD/metrics_dict.csv
+    - nodes/md/ASEMD/model
+    - nodes/md/ASEMD/structures.h5
+    - nodes/md/ASEMD/structures.json
+    metrics:
+    - nodes/md/ASEMD/node-meta.json:
+        cache: false
+    - nodes/md/ASEMD/steps_before_stopping.json:
+        cache: false
+  md_ASEGeoOpt:
+    cmd: zntrack run ipsuite.nodes.ASEGeoOpt --name md_ASEGeoOpt
+    deps:
+    - nodes/md/ASEMD/metrics_dict.csv
+    - nodes/md/ASEMD/model
+    - nodes/md/ASEMD/node-meta.json
+    - nodes/md/ASEMD/steps_before_stopping.json
+    - nodes/md/ASEMD/structures.h5
+    - nodes/md/ASEMD/structures.json
+    - nodes/train/Ac-Ala3-NHMe_model/apax_model
+    - nodes/train/Ac-Ala3-NHMe_model/metrics.json
+    - nodes/train/Ac-Ala3-NHMe_model/node-meta.json
+    - nodes/train/Ac-Ala3-NHMe_model/train_atoms.extxyz
+    - nodes/train/Ac-Ala3-NHMe_model/val_atoms.extxyz
+    params:
+    - md_ASEGeoOpt
+    outs:
+    - nodes/md/ASEGeoOpt/model_outs
+    - nodes/md/ASEGeoOpt/structures.h5
+    metrics:
+    - nodes/md/ASEGeoOpt/node-meta.json:
+        cache: false
+  md_ConfigurationSelection:
+    cmd: zntrack run ipsuite.nodes.UniformArangeSelection --name md_ConfigurationSelection
+    deps:
+    - nodes/md/ASEMD/metrics_dict.csv
+    - nodes/md/ASEMD/model
+    - nodes/md/ASEMD/node-meta.json
+    - nodes/md/ASEMD/steps_before_stopping.json
+    - nodes/md/ASEMD/structures.h5
+    - nodes/md/ASEMD/structures.json
+    params:
+    - md_ConfigurationSelection
+    outs:
+    - nodes/md/ConfigurationSelection/selected_configurations.json
+    - nodes/md/ConfigurationSelection/selection.png
+    metrics:
+    - nodes/md/ConfigurationSelection/node-meta.json:
+        cache: false
+  bal_ConfigurationSelection:
+    cmd: zntrack run apax.nodes.BatchKernelSelection --name bal_ConfigurationSelection
+    deps:
+    - nodes/data/Ac-Ala3-NHMe_train/node-meta.json
+    - nodes/data/Ac-Ala3-NHMe_train/selected_configurations.json
+    - nodes/data/Ac-Ala3-NHMe_train/selection.png
+    - nodes/md/ASEGeoOpt/model_outs
+    - nodes/md/ASEGeoOpt/node-meta.json
+    - nodes/md/ASEGeoOpt/structures.h5
+    - nodes/md/ConfigurationSelection/node-meta.json
+    - nodes/md/ConfigurationSelection/selected_configurations.json
+    - nodes/md/ConfigurationSelection/selection.png
+    - nodes/train/Ac-Ala3-NHMe_model/apax_model
+    - nodes/train/Ac-Ala3-NHMe_model/metrics.json
+    - nodes/train/Ac-Ala3-NHMe_model/node-meta.json
+    - nodes/train/Ac-Ala3-NHMe_model/train_atoms.extxyz
+    - nodes/train/Ac-Ala3-NHMe_model/val_atoms.extxyz
+    params:
+    - bal_ConfigurationSelection
+    outs:
+    - nodes/bal/ConfigurationSelection/distances.png
+    - nodes/bal/ConfigurationSelection/features.png
+    - nodes/bal/ConfigurationSelection/selected_configurations.json
+    - nodes/bal/ConfigurationSelection/selection.png
+    metrics:
+    - nodes/bal/ConfigurationSelection/node-meta.json:
+        cache: false

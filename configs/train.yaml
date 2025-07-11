@@ -1,0 +1,68 @@
+n_epochs: 1000
+seed: 0
+n_jitted_steps: 1
+
+data:
+
+  shift_method: per_element_regression_shift
+  shift_options:
+    energy_regularisation: 1.0
+  batch_size: 4
+  valid_batch_size: 100
+
+model:
+  name: gmnn
+  n_radial: 5
+
+  basis: 
+    name: bessel
+    n_basis: 8
+    r_max: 5.0
+
+  nn: [128, 128]
+
+  w_init: lecun
+  b_init: zeros
+  use_ntk: false
+
+  calc_stress: false
+
+  descriptor_dtype: fp32
+  readout_dtype: fp32
+  scale_shift_dtype: fp64
+
+metrics:
+  - name: energy
+    reductions: [mae]
+  - name: forces
+    reductions: [mae]
+
+loss:
+  - name: energy
+    loss_type: mse
+    atoms_exponent: 1
+  - name: forces
+    loss_type: mse
+
+
+callbacks:
+- name: csv
+
+optimizer:
+  name: adam
+  emb_lr:   0.001
+  nn_lr:    0.005
+  scale_lr: 0.001
+  shift_lr: 0.001
+
+  schedule:
+    name: cyclic_cosine
+    period: 100
+    decay_factor: 0.92
+
+checkpoints:
+  ckpt_interval: 100
+
+progress_bar: 
+  disable_epoch_pbar: false
+  disable_batch_pbar: true
