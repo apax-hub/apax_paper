@@ -4428,3 +4428,134 @@ stages:
       hash: md5
       md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
       size: 12053533
+  models_ngpus_1_equiv_bs8:
+    cmd: zntrack run apax.nodes.model.Apax --name models_ngpus_1_equiv_bs8
+    deps:
+    - path: nodes/data/AddData/atoms.h5
+      hash: md5
+      md5: 2358483bad6765734ca016736ccbf39b
+      size: 14278902
+    - path: nodes/data/AddData/node-meta.json
+      hash: md5
+      md5: f964c7bef35fa30b822cd22df969ea96
+      size: 64
+    - path: nodes/data/AddData_1/atoms.h5
+      hash: md5
+      md5: 9c23728e7d0d3ec5c19f0befa989790b
+      size: 7165373
+    - path: nodes/data/AddData_1/node-meta.json
+      hash: md5
+      md5: 787ebd942950d3a92135c597118ac749
+      size: 64
+    params:
+      params.yaml:
+        models_ngpus_1_equiv_bs8:
+          nl_skin: 0.5
+          transformations:
+      configs/equiv_bs8.yaml:
+        callbacks:
+        - name: csv
+        checkpoints:
+          ckpt_interval: 1000
+          base_model_checkpoint:
+          reset_layers: []
+        data:
+          dataset:
+            processing: cached
+            shuffle_buffer_size: 500
+          additional_properties_info: {}
+          n_train: 1000
+          n_valid: 100
+          batch_size: 8
+          valid_batch_size: 128
+          shift_method: per_element_regression_shift
+          shift_options:
+            energy_regularisation: 1.0
+          scale_method: per_element_force_rms_scale
+          scale_options: {}
+          pos_unit: Ang
+          energy_unit: eV
+        data_parallel: true
+        loss:
+        - name: energy
+          loss_type: mse
+          weight: 1.0
+          atoms_exponent: 1
+        - name: forces
+          loss_type: mse
+          weight: 4.0
+          atoms_exponent: 1
+        - name: stress
+          loss_type: mse
+          weight: 4.0
+          atoms_exponent: 1
+        metrics:
+        - name: energy
+          reductions:
+          - mae
+        - name: forces
+          reductions:
+          - mae
+        model:
+          name: equiv-mp
+          features: 32
+          max_degree: 2
+          num_iterations: 2
+          basis:
+            name: gaussian
+            n_basis: 7
+            r_max: 6.0
+            r_min: 0.5
+          nn:
+          - 128
+          - 128
+          use_ntk: true
+          calc_stress: true
+          use_zbl: false
+          b_init: normal
+          w_init: normal
+          descriptor_dtype: fp64
+          readout_dtype: fp32
+          scale_shift_dtype: fp32
+        n_epochs: 20
+        n_jitted_steps: 1
+        optimizer:
+          name: adam
+          kwargs: {}
+          emb_lr: 0.03
+          nn_lr: 0.03
+          scale_lr: 0.001
+          shift_lr: 0.05
+          zbl_lr: 0.001
+          schedule:
+            end_value: 1e-06
+            name: linear
+            transition_begin: 0
+        patience:
+        progress_bar:
+          disable_epoch_pbar: false
+          disable_batch_pbar: true
+        seed: 1
+        weight_average:
+    outs:
+    - path: nodes/models/ngpus_1/equiv_bs8/apax_model
+      hash: md5
+      md5: 780e8b75a46ec956881f137fceb0f9b9.dir
+      size: 4899201
+      nfiles: 12
+    - path: nodes/models/ngpus_1/equiv_bs8/metrics.json
+      hash: md5
+      md5: 290c538e1e5c31dcfacde1a0a0779363
+      size: 229
+    - path: nodes/models/ngpus_1/equiv_bs8/node-meta.json
+      hash: md5
+      md5: 9edf2209eee94a789051863c39540add
+      size: 64
+    - path: nodes/models/ngpus_1/equiv_bs8/train_atoms.extxyz
+      hash: md5
+      md5: be03d064dec9bb1b830526cfedab5b5e
+      size: 24107163
+    - path: nodes/models/ngpus_1/equiv_bs8/val_atoms.extxyz
+      hash: md5
+      md5: fcfcf1d3f22e8a52a1c52fcdc72ac4e0
+      size: 12053533

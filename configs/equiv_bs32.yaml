@@ -17,7 +17,7 @@ data:
   n_valid: 100
 
   batch_size: 32
-  valid_batch_size: 128
+  valid_batch_size: 8
 
   shift_method: "per_element_regression_shift"
   shift_options: {"energy_regularisation": 1.0}
