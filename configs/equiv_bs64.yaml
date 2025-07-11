@@ -1,4 +1,4 @@
-n_epochs: 1000
+n_epochs: 20
 seed: 1
 patience: null
 n_jitted_steps: 1
@@ -6,15 +6,7 @@ data_parallel: True
 weight_average: null
 
 data:
-  directory: models/
-  experiment: apax
 
-  # Use either data_path for a single dataset file
-  # or the lines below to specify separate files
-  # data_path: <PATH>
-  #train_data_path: <PATH>
-  #val_data_path: <PATH>
-  #test_data_path: <PATH>
   dataset:
     processing: cached
     shuffle_buffer_size: 500
@@ -24,8 +16,8 @@ data:
   n_train: 1000
   n_valid: 100
 
-  batch_size: 4
-  valid_batch_size: 8
+  batch_size: 64
+  valid_batch_size: 16
 
   shift_method: "per_element_regression_shift"
   shift_options: {"energy_regularisation": 1.0}
@@ -37,25 +29,20 @@ data:
   energy_unit: eV
 
 model:
-  use_ntk: true
-  name: gmnn
+  name: equiv-mp
+  features: 32
+  max_degree: 2
+  num_iterations: 2
+
   basis:
     name: gaussian
     n_basis: 7
     r_max: 6.0
     r_min: 0.5
 
-  # ensemble: null
-  # if you would like to train model ensembles, this can be achieved with
-  # the following example.
-  ensemble:
-    kind: shallow
-    n_members: 16
+  nn: [128, 128]
 
-  n_radial: 5
-  n_contr: 8
-  nn: [256, 256]
-
+  use_ntk: true
   calc_stress: true
   use_zbl: false
 
@@ -64,15 +51,18 @@ model:
   descriptor_dtype: fp64
   readout_dtype: fp32
   scale_shift_dtype: fp32
-  emb_init: uniform
 
 loss:
 - name: energy
-  loss_type: crps
+  loss_type: mse
   weight: 1.0
   atoms_exponent: 1
 - name: forces
-  loss_type: crps
+  loss_type: mse
+  weight: 4.0
+  atoms_exponent: 1
+- name: stress
+  loss_type: mse
   weight: 4.0
   atoms_exponent: 1
 
@@ -80,11 +70,9 @@ metrics:
 - name: energy
   reductions:
   - mae
-  - mse
 - name: forces
   reductions:
   - mae
-  - mse
 
 optimizer:
   name: adam
@@ -103,7 +91,7 @@ callbacks:
 - name: csv
 
 checkpoints:
-  ckpt_interval: 1
+  ckpt_interval: 1000
   # The options below are used for transfer learning
   base_model_checkpoint: null
   reset_layers: []

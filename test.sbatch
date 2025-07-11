@@ -1,9 +1,9 @@
 #!/bin/bash
 #
-#SBATCH --job-name=ase_perf
+#SBATCH --job-name=gpus2
 #SBATCH -t 24:00:00
 #SBATCH -p dgx
-#SBATCH --gres=gpu:1
+#SBATCH --gres=gpu:2
 #SBATCH --ntasks-per-node=1
 #SBATCH -n 1
 #SBATCH --signal=B:USR1@600
@@ -17,7 +17,7 @@
 #   -N for the number of ranks/tasks per node
 
 
-TMPDIR=/data/scratch/ac140677/$SLURM_JOBID
+# TMPDIR=/data/scratch/ac140677/$SLURM_JOBID
 
 ########################################################################
 # Define functions of the SLURM script                                 #

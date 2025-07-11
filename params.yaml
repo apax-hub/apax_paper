@@ -6,6 +6,16 @@ chuncked_training_Apax:
 chuncked_training_md_normal:
     data_id: -1
     repeat: null
+data_AddData:
+    lines_to_read: null
+data_AddData_1:
+    lines_to_read: null
+data_ConfigurationSelection:
+    n_configurations: 256
+    seed: 1234
+data_ConfigurationSelection_1:
+    n_configurations: 128
+    seed: 1234
 md_1920_AddData:
     lines_to_read: null
 md_1920_md_full_2:
@@ -669,5 +679,47 @@ models_Apax_5:
     nl_skin: 0.5
     transformations: null
 models_Apax_6:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_1_equiv_bs32:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_1_equiv_bs64:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_1_equiv_bs8:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_1_gm_bs32:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_1_gm_bs64:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_1_gm_bs8:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_2_equiv_bs16:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_2_equiv_bs32:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_2_equiv_bs64:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_2_equiv_bs8:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_2_gm_bs16:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_2_gm_bs32:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_2_gm_bs64:
+    nl_skin: 0.5
+    transformations: null
+models_ngpus_2_gm_bs8:
     nl_skin: 0.5
     transformations: null

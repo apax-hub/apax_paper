@@ -1,1052 +1,201 @@
-plots:
-- nodes/md_480/md_normal/metrics_dict.csv: {}
-- nodes/md_480/md_full_2/metrics_dict.csv: {}
-- nodes/md_480/md_full_4/metrics_dict.csv: {}
-- nodes/md_480/md_full_8/metrics_dict.csv: {}
-- nodes/md_480/md_shallow_8/metrics_dict.csv: {}
-- nodes/md_480/md_shallow_16/metrics_dict.csv: {}
-- nodes/md_480/md_shallow_32/metrics_dict.csv: {}
-- nodes/md_960/md_normal/metrics_dict.csv: {}
-- nodes/md_960/md_full_2/metrics_dict.csv: {}
-- nodes/md_960/md_full_4/metrics_dict.csv: {}
-- nodes/md_960/md_full_8/metrics_dict.csv: {}
-- nodes/md_960/md_shallow_8/metrics_dict.csv: {}
-- nodes/md_960/md_shallow_16/metrics_dict.csv: {}
-- nodes/md_960/md_shallow_32/metrics_dict.csv: {}
-- nodes/md_1920/md_normal/metrics_dict.csv: {}
-- nodes/md_1920/md_full_2/metrics_dict.csv: {}
-- nodes/md_1920/md_full_4/metrics_dict.csv: {}
-- nodes/md_1920/md_full_8/metrics_dict.csv: {}
-- nodes/md_1920/md_shallow_8/metrics_dict.csv: {}
-- nodes/md_1920/md_shallow_16/metrics_dict.csv: {}
-- nodes/md_1920/md_shallow_32/metrics_dict.csv: {}
-- nodes/md_3840/md_normal/metrics_dict.csv: {}
-- nodes/md_3840/md_full_2/metrics_dict.csv: {}
-- nodes/md_3840/md_full_4/metrics_dict.csv: {}
-- nodes/md_3840/md_full_8/metrics_dict.csv: {}
-- nodes/md_3840/md_shallow_8/metrics_dict.csv: {}
-- nodes/md_3840/md_shallow_16/metrics_dict.csv: {}
-- nodes/md_3840/md_shallow_32/metrics_dict.csv: {}
-- nodes/md_7680/md_normal/metrics_dict.csv: {}
-- nodes/md_7680/md_full_2/metrics_dict.csv: {}
-- nodes/md_7680/md_full_4/metrics_dict.csv: {}
-- nodes/md_7680/md_full_8/metrics_dict.csv: {}
-- nodes/md_7680/md_shallow_8/metrics_dict.csv: {}
-- nodes/md_7680/md_shallow_16/metrics_dict.csv: {}
-- nodes/md_7680/md_shallow_32/metrics_dict.csv: {}
 stages:
-  md_1920_AddData:
-    cmd: zntrack run ipsuite.nodes.AddData --name md_1920_AddData
-    deps:
-    - emim_bf4/init_struc_1920.extxyz
-    metrics:
-    - nodes/md_1920/AddData/node-meta.json:
-        cache: false
-    outs:
-    - nodes/md_1920/AddData/atoms.h5
-    params:
-    - md_1920_AddData
-  md_1920_md_full_2:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_1920_md_full_2
-    deps:
-    - nodes/md_1920/AddData/atoms.h5
-    - nodes/md_1920/AddData/node-meta.json
-    - nodes/models/Apax_1/apax_model
-    - nodes/models/Apax_1/metrics.json
-    - nodes/models/Apax_1/node-meta.json
-    - nodes/models/Apax_1/train_atoms.extxyz
-    - nodes/models/Apax_1/val_atoms.extxyz
-    metrics:
-    - nodes/md_1920/md_full_2/node-meta.json:
-        cache: false
-    - nodes/md_1920/md_full_2/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_1920/md_full_2/metrics_dict.csv
-    - nodes/md_1920/md_full_2/model
-    - nodes/md_1920/md_full_2/structures.h5
-    - nodes/md_1920/md_full_2/structures.json
-    params:
-    - md_1920_md_full_2
-    - md_1920_md_full_2+thermostat
-  md_1920_md_full_4:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_1920_md_full_4
-    deps:
-    - nodes/md_1920/AddData/atoms.h5
-    - nodes/md_1920/AddData/node-meta.json
-    - nodes/models/Apax_2/apax_model
-    - nodes/models/Apax_2/metrics.json
-    - nodes/models/Apax_2/node-meta.json
-    - nodes/models/Apax_2/train_atoms.extxyz
-    - nodes/models/Apax_2/val_atoms.extxyz
-    metrics:
-    - nodes/md_1920/md_full_4/node-meta.json:
-        cache: false
-    - nodes/md_1920/md_full_4/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_1920/md_full_4/metrics_dict.csv
-    - nodes/md_1920/md_full_4/model
-    - nodes/md_1920/md_full_4/structures.h5
-    - nodes/md_1920/md_full_4/structures.json
-    params:
-    - md_1920_md_full_4
-    - md_1920_md_full_4+thermostat
-  md_1920_md_full_8:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_1920_md_full_8
-    deps:
-    - nodes/md_1920/AddData/atoms.h5
-    - nodes/md_1920/AddData/node-meta.json
-    - nodes/models/Apax_3/apax_model
-    - nodes/models/Apax_3/metrics.json
-    - nodes/models/Apax_3/node-meta.json
-    - nodes/models/Apax_3/train_atoms.extxyz
-    - nodes/models/Apax_3/val_atoms.extxyz
-    metrics:
-    - nodes/md_1920/md_full_8/node-meta.json:
-        cache: false
-    - nodes/md_1920/md_full_8/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_1920/md_full_8/metrics_dict.csv
-    - nodes/md_1920/md_full_8/model
-    - nodes/md_1920/md_full_8/structures.h5
-    - nodes/md_1920/md_full_8/structures.json
-    params:
-    - md_1920_md_full_8
-    - md_1920_md_full_8+thermostat
-  md_1920_md_normal:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_1920_md_normal
-    deps:
-    - nodes/md_1920/AddData/atoms.h5
-    - nodes/md_1920/AddData/node-meta.json
-    - nodes/models/Apax/apax_model
-    - nodes/models/Apax/metrics.json
-    - nodes/models/Apax/node-meta.json
-    - nodes/models/Apax/train_atoms.extxyz
-    - nodes/models/Apax/val_atoms.extxyz
-    metrics:
-    - nodes/md_1920/md_normal/node-meta.json:
-        cache: false
-    - nodes/md_1920/md_normal/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_1920/md_normal/metrics_dict.csv
-    - nodes/md_1920/md_normal/model
-    - nodes/md_1920/md_normal/structures.h5
-    - nodes/md_1920/md_normal/structures.json
-    params:
-    - md_1920_md_normal
-    - md_1920_md_normal+thermostat
-  md_1920_md_shallow_16:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_1920_md_shallow_16
-    deps:
-    - nodes/md_1920/AddData/atoms.h5
-    - nodes/md_1920/AddData/node-meta.json
-    - nodes/models/Apax_5/apax_model
-    - nodes/models/Apax_5/metrics.json
-    - nodes/models/Apax_5/node-meta.json
-    - nodes/models/Apax_5/train_atoms.extxyz
-    - nodes/models/Apax_5/val_atoms.extxyz
-    metrics:
-    - nodes/md_1920/md_shallow_16/node-meta.json:
-        cache: false
-    - nodes/md_1920/md_shallow_16/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_1920/md_shallow_16/metrics_dict.csv
-    - nodes/md_1920/md_shallow_16/model
-    - nodes/md_1920/md_shallow_16/structures.h5
-    - nodes/md_1920/md_shallow_16/structures.json
-    params:
-    - md_1920_md_shallow_16
-    - md_1920_md_shallow_16+thermostat
-  md_1920_md_shallow_32:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_1920_md_shallow_32
-    deps:
-    - nodes/md_1920/AddData/atoms.h5
-    - nodes/md_1920/AddData/node-meta.json
-    - nodes/models/Apax_6/apax_model
-    - nodes/models/Apax_6/metrics.json
-    - nodes/models/Apax_6/node-meta.json
-    - nodes/models/Apax_6/train_atoms.extxyz
-    - nodes/models/Apax_6/val_atoms.extxyz
-    metrics:
-    - nodes/md_1920/md_shallow_32/node-meta.json:
-        cache: false
-    - nodes/md_1920/md_shallow_32/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_1920/md_shallow_32/metrics_dict.csv
-    - nodes/md_1920/md_shallow_32/model
-    - nodes/md_1920/md_shallow_32/structures.h5
-    - nodes/md_1920/md_shallow_32/structures.json
-    params:
-    - md_1920_md_shallow_32
-    - md_1920_md_shallow_32+thermostat
-  md_1920_md_shallow_8:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_1920_md_shallow_8
-    deps:
-    - nodes/md_1920/AddData/atoms.h5
-    - nodes/md_1920/AddData/node-meta.json
-    - nodes/models/Apax_4/apax_model
-    - nodes/models/Apax_4/metrics.json
-    - nodes/models/Apax_4/node-meta.json
-    - nodes/models/Apax_4/train_atoms.extxyz
-    - nodes/models/Apax_4/val_atoms.extxyz
-    metrics:
-    - nodes/md_1920/md_shallow_8/node-meta.json:
-        cache: false
-    - nodes/md_1920/md_shallow_8/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_1920/md_shallow_8/metrics_dict.csv
-    - nodes/md_1920/md_shallow_8/model
-    - nodes/md_1920/md_shallow_8/structures.h5
-    - nodes/md_1920/md_shallow_8/structures.json
-    params:
-    - md_1920_md_shallow_8
-    - md_1920_md_shallow_8+thermostat
-  md_3840_AddData:
-    cmd: zntrack run ipsuite.nodes.AddData --name md_3840_AddData
-    deps:
-    - emim_bf4/init_struc_3840.extxyz
-    metrics:
-    - nodes/md_3840/AddData/node-meta.json:
-        cache: false
-    outs:
-    - nodes/md_3840/AddData/atoms.h5
-    params:
-    - md_3840_AddData
-  md_3840_md_full_2:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_3840_md_full_2
-    deps:
-    - nodes/md_3840/AddData/atoms.h5
-    - nodes/md_3840/AddData/node-meta.json
-    - nodes/models/Apax_1/apax_model
-    - nodes/models/Apax_1/metrics.json
-    - nodes/models/Apax_1/node-meta.json
-    - nodes/models/Apax_1/train_atoms.extxyz
-    - nodes/models/Apax_1/val_atoms.extxyz
-    metrics:
-    - nodes/md_3840/md_full_2/node-meta.json:
-        cache: false
-    - nodes/md_3840/md_full_2/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_3840/md_full_2/metrics_dict.csv
-    - nodes/md_3840/md_full_2/model
-    - nodes/md_3840/md_full_2/structures.h5
-    - nodes/md_3840/md_full_2/structures.json
-    params:
-    - md_3840_md_full_2
-    - md_3840_md_full_2+thermostat
-  md_3840_md_full_4:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_3840_md_full_4
-    deps:
-    - nodes/md_3840/AddData/atoms.h5
-    - nodes/md_3840/AddData/node-meta.json
-    - nodes/models/Apax_2/apax_model
-    - nodes/models/Apax_2/metrics.json
-    - nodes/models/Apax_2/node-meta.json
-    - nodes/models/Apax_2/train_atoms.extxyz
-    - nodes/models/Apax_2/val_atoms.extxyz
-    metrics:
-    - nodes/md_3840/md_full_4/node-meta.json:
-        cache: false
-    - nodes/md_3840/md_full_4/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_3840/md_full_4/metrics_dict.csv
-    - nodes/md_3840/md_full_4/model
-    - nodes/md_3840/md_full_4/structures.h5
-    - nodes/md_3840/md_full_4/structures.json
-    params:
-    - md_3840_md_full_4
-    - md_3840_md_full_4+thermostat
-  md_3840_md_full_8:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_3840_md_full_8
-    deps:
-    - nodes/md_3840/AddData/atoms.h5
-    - nodes/md_3840/AddData/node-meta.json
-    - nodes/models/Apax_3/apax_model
-    - nodes/models/Apax_3/metrics.json
-    - nodes/models/Apax_3/node-meta.json
-    - nodes/models/Apax_3/train_atoms.extxyz
-    - nodes/models/Apax_3/val_atoms.extxyz
-    metrics:
-    - nodes/md_3840/md_full_8/node-meta.json:
-        cache: false
-    - nodes/md_3840/md_full_8/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_3840/md_full_8/metrics_dict.csv
-    - nodes/md_3840/md_full_8/model
-    - nodes/md_3840/md_full_8/structures.h5
-    - nodes/md_3840/md_full_8/structures.json
-    params:
-    - md_3840_md_full_8
-    - md_3840_md_full_8+thermostat
-  md_3840_md_normal:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_3840_md_normal
-    deps:
-    - nodes/md_3840/AddData/atoms.h5
-    - nodes/md_3840/AddData/node-meta.json
-    - nodes/models/Apax/apax_model
-    - nodes/models/Apax/metrics.json
-    - nodes/models/Apax/node-meta.json
-    - nodes/models/Apax/train_atoms.extxyz
-    - nodes/models/Apax/val_atoms.extxyz
-    metrics:
-    - nodes/md_3840/md_normal/node-meta.json:
-        cache: false
-    - nodes/md_3840/md_normal/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_3840/md_normal/metrics_dict.csv
-    - nodes/md_3840/md_normal/model
-    - nodes/md_3840/md_normal/structures.h5
-    - nodes/md_3840/md_normal/structures.json
-    params:
-    - md_3840_md_normal
-    - md_3840_md_normal+thermostat
-  md_3840_md_shallow_16:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_3840_md_shallow_16
-    deps:
-    - nodes/md_3840/AddData/atoms.h5
-    - nodes/md_3840/AddData/node-meta.json
-    - nodes/models/Apax_5/apax_model
-    - nodes/models/Apax_5/metrics.json
-    - nodes/models/Apax_5/node-meta.json
-    - nodes/models/Apax_5/train_atoms.extxyz
-    - nodes/models/Apax_5/val_atoms.extxyz
-    metrics:
-    - nodes/md_3840/md_shallow_16/node-meta.json:
-        cache: false
-    - nodes/md_3840/md_shallow_16/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_3840/md_shallow_16/metrics_dict.csv
-    - nodes/md_3840/md_shallow_16/model
-    - nodes/md_3840/md_shallow_16/structures.h5
-    - nodes/md_3840/md_shallow_16/structures.json
-    params:
-    - md_3840_md_shallow_16
-    - md_3840_md_shallow_16+thermostat
-  md_3840_md_shallow_32:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_3840_md_shallow_32
-    deps:
-    - nodes/md_3840/AddData/atoms.h5
-    - nodes/md_3840/AddData/node-meta.json
-    - nodes/models/Apax_6/apax_model
-    - nodes/models/Apax_6/metrics.json
-    - nodes/models/Apax_6/node-meta.json
-    - nodes/models/Apax_6/train_atoms.extxyz
-    - nodes/models/Apax_6/val_atoms.extxyz
-    metrics:
-    - nodes/md_3840/md_shallow_32/node-meta.json:
-        cache: false
-    - nodes/md_3840/md_shallow_32/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_3840/md_shallow_32/metrics_dict.csv
-    - nodes/md_3840/md_shallow_32/model
-    - nodes/md_3840/md_shallow_32/structures.h5
-    - nodes/md_3840/md_shallow_32/structures.json
-    params:
-    - md_3840_md_shallow_32
-    - md_3840_md_shallow_32+thermostat
-  md_3840_md_shallow_8:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_3840_md_shallow_8
-    deps:
-    - nodes/md_3840/AddData/atoms.h5
-    - nodes/md_3840/AddData/node-meta.json
-    - nodes/models/Apax_4/apax_model
-    - nodes/models/Apax_4/metrics.json
-    - nodes/models/Apax_4/node-meta.json
-    - nodes/models/Apax_4/train_atoms.extxyz
-    - nodes/models/Apax_4/val_atoms.extxyz
-    metrics:
-    - nodes/md_3840/md_shallow_8/node-meta.json:
-        cache: false
-    - nodes/md_3840/md_shallow_8/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_3840/md_shallow_8/metrics_dict.csv
-    - nodes/md_3840/md_shallow_8/model
-    - nodes/md_3840/md_shallow_8/structures.h5
-    - nodes/md_3840/md_shallow_8/structures.json
-    params:
-    - md_3840_md_shallow_8
-    - md_3840_md_shallow_8+thermostat
-  md_480_AddData:
-    cmd: zntrack run ipsuite.nodes.AddData --name md_480_AddData
-    deps:
-    - emim_bf4/init_struc_480.extxyz
-    metrics:
-    - nodes/md_480/AddData/node-meta.json:
-        cache: false
-    outs:
-    - nodes/md_480/AddData/atoms.h5
-    params:
-    - md_480_AddData
-  md_480_md_full_2:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_480_md_full_2
-    deps:
-    - nodes/md_480/AddData/atoms.h5
-    - nodes/md_480/AddData/node-meta.json
-    - nodes/models/Apax_1/apax_model
-    - nodes/models/Apax_1/metrics.json
-    - nodes/models/Apax_1/node-meta.json
-    - nodes/models/Apax_1/train_atoms.extxyz
-    - nodes/models/Apax_1/val_atoms.extxyz
-    metrics:
-    - nodes/md_480/md_full_2/node-meta.json:
-        cache: false
-    - nodes/md_480/md_full_2/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_480/md_full_2/metrics_dict.csv
-    - nodes/md_480/md_full_2/model
-    - nodes/md_480/md_full_2/structures.h5
-    - nodes/md_480/md_full_2/structures.json
-    params:
-    - md_480_md_full_2
-    - md_480_md_full_2+thermostat
-  md_480_md_full_4:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_480_md_full_4
-    deps:
-    - nodes/md_480/AddData/atoms.h5
-    - nodes/md_480/AddData/node-meta.json
-    - nodes/models/Apax_2/apax_model
-    - nodes/models/Apax_2/metrics.json
-    - nodes/models/Apax_2/node-meta.json
-    - nodes/models/Apax_2/train_atoms.extxyz
-    - nodes/models/Apax_2/val_atoms.extxyz
-    metrics:
-    - nodes/md_480/md_full_4/node-meta.json:
-        cache: false
-    - nodes/md_480/md_full_4/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_480/md_full_4/metrics_dict.csv
-    - nodes/md_480/md_full_4/model
-    - nodes/md_480/md_full_4/structures.h5
-    - nodes/md_480/md_full_4/structures.json
-    params:
-    - md_480_md_full_4
-    - md_480_md_full_4+thermostat
-  md_480_md_full_8:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_480_md_full_8
-    deps:
-    - nodes/md_480/AddData/atoms.h5
-    - nodes/md_480/AddData/node-meta.json
-    - nodes/models/Apax_3/apax_model
-    - nodes/models/Apax_3/metrics.json
-    - nodes/models/Apax_3/node-meta.json
-    - nodes/models/Apax_3/train_atoms.extxyz
-    - nodes/models/Apax_3/val_atoms.extxyz
-    metrics:
-    - nodes/md_480/md_full_8/node-meta.json:
-        cache: false
-    - nodes/md_480/md_full_8/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_480/md_full_8/metrics_dict.csv
-    - nodes/md_480/md_full_8/model
-    - nodes/md_480/md_full_8/structures.h5
-    - nodes/md_480/md_full_8/structures.json
-    params:
-    - md_480_md_full_8
-    - md_480_md_full_8+thermostat
-  md_480_md_normal:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_480_md_normal
-    deps:
-    - nodes/md_480/AddData/atoms.h5
-    - nodes/md_480/AddData/node-meta.json
-    - nodes/models/Apax/apax_model
-    - nodes/models/Apax/metrics.json
-    - nodes/models/Apax/node-meta.json
-    - nodes/models/Apax/train_atoms.extxyz
-    - nodes/models/Apax/val_atoms.extxyz
-    metrics:
-    - nodes/md_480/md_normal/node-meta.json:
-        cache: false
-    - nodes/md_480/md_normal/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_480/md_normal/metrics_dict.csv
-    - nodes/md_480/md_normal/model
-    - nodes/md_480/md_normal/structures.h5
-    - nodes/md_480/md_normal/structures.json
-    params:
-    - md_480_md_normal
-    - md_480_md_normal+thermostat
-  md_480_md_shallow_16:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_480_md_shallow_16
-    deps:
-    - nodes/md_480/AddData/atoms.h5
-    - nodes/md_480/AddData/node-meta.json
-    - nodes/models/Apax_5/apax_model
-    - nodes/models/Apax_5/metrics.json
-    - nodes/models/Apax_5/node-meta.json
-    - nodes/models/Apax_5/train_atoms.extxyz
-    - nodes/models/Apax_5/val_atoms.extxyz
-    metrics:
-    - nodes/md_480/md_shallow_16/node-meta.json:
-        cache: false
-    - nodes/md_480/md_shallow_16/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_480/md_shallow_16/metrics_dict.csv
-    - nodes/md_480/md_shallow_16/model
-    - nodes/md_480/md_shallow_16/structures.h5
-    - nodes/md_480/md_shallow_16/structures.json
-    params:
-    - md_480_md_shallow_16
-    - md_480_md_shallow_16+thermostat
-  md_480_md_shallow_32:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_480_md_shallow_32
-    deps:
-    - nodes/md_480/AddData/atoms.h5
-    - nodes/md_480/AddData/node-meta.json
-    - nodes/models/Apax_6/apax_model
-    - nodes/models/Apax_6/metrics.json
-    - nodes/models/Apax_6/node-meta.json
-    - nodes/models/Apax_6/train_atoms.extxyz
-    - nodes/models/Apax_6/val_atoms.extxyz
-    metrics:
-    - nodes/md_480/md_shallow_32/node-meta.json:
-        cache: false
-    - nodes/md_480/md_shallow_32/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_480/md_shallow_32/metrics_dict.csv
-    - nodes/md_480/md_shallow_32/model
-    - nodes/md_480/md_shallow_32/structures.h5
-    - nodes/md_480/md_shallow_32/structures.json
-    params:
-    - md_480_md_shallow_32
-    - md_480_md_shallow_32+thermostat
-  md_480_md_shallow_8:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_480_md_shallow_8
-    deps:
-    - nodes/md_480/AddData/atoms.h5
-    - nodes/md_480/AddData/node-meta.json
-    - nodes/models/Apax_4/apax_model
-    - nodes/models/Apax_4/metrics.json
-    - nodes/models/Apax_4/node-meta.json
-    - nodes/models/Apax_4/train_atoms.extxyz
-    - nodes/models/Apax_4/val_atoms.extxyz
-    metrics:
-    - nodes/md_480/md_shallow_8/node-meta.json:
-        cache: false
-    - nodes/md_480/md_shallow_8/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_480/md_shallow_8/metrics_dict.csv
-    - nodes/md_480/md_shallow_8/model
-    - nodes/md_480/md_shallow_8/structures.h5
-    - nodes/md_480/md_shallow_8/structures.json
-    params:
-    - md_480_md_shallow_8
-    - md_480_md_shallow_8+thermostat
-  md_7680_AddData:
-    cmd: zntrack run ipsuite.nodes.AddData --name md_7680_AddData
-    deps:
-    - emim_bf4/init_struc_7680.extxyz
-    metrics:
-    - nodes/md_7680/AddData/node-meta.json:
-        cache: false
-    outs:
-    - nodes/md_7680/AddData/atoms.h5
-    params:
-    - md_7680_AddData
-  md_7680_md_full_2:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_full_2
-    deps:
-    - nodes/md_7680/AddData/atoms.h5
-    - nodes/md_7680/AddData/node-meta.json
-    - nodes/models/Apax_1/apax_model
-    - nodes/models/Apax_1/metrics.json
-    - nodes/models/Apax_1/node-meta.json
-    - nodes/models/Apax_1/train_atoms.extxyz
-    - nodes/models/Apax_1/val_atoms.extxyz
-    metrics:
-    - nodes/md_7680/md_full_2/node-meta.json:
-        cache: false
-    - nodes/md_7680/md_full_2/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_7680/md_full_2/metrics_dict.csv
-    - nodes/md_7680/md_full_2/model
-    - nodes/md_7680/md_full_2/structures.h5
-    - nodes/md_7680/md_full_2/structures.json
-    params:
-    - md_7680_md_full_2
-    - md_7680_md_full_2+thermostat
-  md_7680_md_full_4:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_full_4
-    deps:
-    - nodes/md_7680/AddData/atoms.h5
-    - nodes/md_7680/AddData/node-meta.json
-    - nodes/models/Apax_2/apax_model
-    - nodes/models/Apax_2/metrics.json
-    - nodes/models/Apax_2/node-meta.json
-    - nodes/models/Apax_2/train_atoms.extxyz
-    - nodes/models/Apax_2/val_atoms.extxyz
-    metrics:
-    - nodes/md_7680/md_full_4/node-meta.json:
-        cache: false
-    - nodes/md_7680/md_full_4/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_7680/md_full_4/metrics_dict.csv
-    - nodes/md_7680/md_full_4/model
-    - nodes/md_7680/md_full_4/structures.h5
-    - nodes/md_7680/md_full_4/structures.json
-    params:
-    - md_7680_md_full_4
-    - md_7680_md_full_4+thermostat
-  md_7680_md_full_8:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_full_8
-    deps:
-    - nodes/md_7680/AddData/atoms.h5
-    - nodes/md_7680/AddData/node-meta.json
-    - nodes/models/Apax_3/apax_model
-    - nodes/models/Apax_3/metrics.json
-    - nodes/models/Apax_3/node-meta.json
-    - nodes/models/Apax_3/train_atoms.extxyz
-    - nodes/models/Apax_3/val_atoms.extxyz
-    metrics:
-    - nodes/md_7680/md_full_8/node-meta.json:
-        cache: false
-    - nodes/md_7680/md_full_8/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_7680/md_full_8/metrics_dict.csv
-    - nodes/md_7680/md_full_8/model
-    - nodes/md_7680/md_full_8/structures.h5
-    - nodes/md_7680/md_full_8/structures.json
-    params:
-    - md_7680_md_full_8
-    - md_7680_md_full_8+thermostat
-  md_7680_md_normal:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_normal
-    deps:
-    - nodes/md_7680/AddData/atoms.h5
-    - nodes/md_7680/AddData/node-meta.json
-    - nodes/models/Apax/apax_model
-    - nodes/models/Apax/metrics.json
-    - nodes/models/Apax/node-meta.json
-    - nodes/models/Apax/train_atoms.extxyz
-    - nodes/models/Apax/val_atoms.extxyz
-    metrics:
-    - nodes/md_7680/md_normal/node-meta.json:
-        cache: false
-    - nodes/md_7680/md_normal/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_7680/md_normal/metrics_dict.csv
-    - nodes/md_7680/md_normal/model
-    - nodes/md_7680/md_normal/structures.h5
-    - nodes/md_7680/md_normal/structures.json
-    params:
-    - md_7680_md_normal
-    - md_7680_md_normal+thermostat
-  md_7680_md_shallow_16:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_shallow_16
-    deps:
-    - nodes/md_7680/AddData/atoms.h5
-    - nodes/md_7680/AddData/node-meta.json
-    - nodes/models/Apax_5/apax_model
-    - nodes/models/Apax_5/metrics.json
-    - nodes/models/Apax_5/node-meta.json
-    - nodes/models/Apax_5/train_atoms.extxyz
-    - nodes/models/Apax_5/val_atoms.extxyz
-    metrics:
-    - nodes/md_7680/md_shallow_16/node-meta.json:
-        cache: false
-    - nodes/md_7680/md_shallow_16/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_7680/md_shallow_16/metrics_dict.csv
-    - nodes/md_7680/md_shallow_16/model
-    - nodes/md_7680/md_shallow_16/structures.h5
-    - nodes/md_7680/md_shallow_16/structures.json
-    params:
-    - md_7680_md_shallow_16
-    - md_7680_md_shallow_16+thermostat
-  md_7680_md_shallow_32:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_shallow_32
-    deps:
-    - nodes/md_7680/AddData/atoms.h5
-    - nodes/md_7680/AddData/node-meta.json
-    - nodes/models/Apax_6/apax_model
-    - nodes/models/Apax_6/metrics.json
-    - nodes/models/Apax_6/node-meta.json
-    - nodes/models/Apax_6/train_atoms.extxyz
-    - nodes/models/Apax_6/val_atoms.extxyz
-    metrics:
-    - nodes/md_7680/md_shallow_32/node-meta.json:
-        cache: false
-    - nodes/md_7680/md_shallow_32/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_7680/md_shallow_32/metrics_dict.csv
-    - nodes/md_7680/md_shallow_32/model
-    - nodes/md_7680/md_shallow_32/structures.h5
-    - nodes/md_7680/md_shallow_32/structures.json
-    params:
-    - md_7680_md_shallow_32
-    - md_7680_md_shallow_32+thermostat
-  md_7680_md_shallow_8:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_7680_md_shallow_8
-    deps:
-    - nodes/md_7680/AddData/atoms.h5
-    - nodes/md_7680/AddData/node-meta.json
-    - nodes/models/Apax_4/apax_model
-    - nodes/models/Apax_4/metrics.json
-    - nodes/models/Apax_4/node-meta.json
-    - nodes/models/Apax_4/train_atoms.extxyz
-    - nodes/models/Apax_4/val_atoms.extxyz
-    metrics:
-    - nodes/md_7680/md_shallow_8/node-meta.json:
-        cache: false
-    - nodes/md_7680/md_shallow_8/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_7680/md_shallow_8/metrics_dict.csv
-    - nodes/md_7680/md_shallow_8/model
-    - nodes/md_7680/md_shallow_8/structures.h5
-    - nodes/md_7680/md_shallow_8/structures.json
-    params:
-    - md_7680_md_shallow_8
-    - md_7680_md_shallow_8+thermostat
-  md_960_AddData:
-    cmd: zntrack run ipsuite.nodes.AddData --name md_960_AddData
-    deps:
-    - emim_bf4/init_struc_960.extxyz
-    metrics:
-    - nodes/md_960/AddData/node-meta.json:
-        cache: false
-    outs:
-    - nodes/md_960/AddData/atoms.h5
-    params:
-    - md_960_AddData
-  md_960_md_full_2:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_960_md_full_2
-    deps:
-    - nodes/md_960/AddData/atoms.h5
-    - nodes/md_960/AddData/node-meta.json
-    - nodes/models/Apax_1/apax_model
-    - nodes/models/Apax_1/metrics.json
-    - nodes/models/Apax_1/node-meta.json
-    - nodes/models/Apax_1/train_atoms.extxyz
-    - nodes/models/Apax_1/val_atoms.extxyz
-    metrics:
-    - nodes/md_960/md_full_2/node-meta.json:
-        cache: false
-    - nodes/md_960/md_full_2/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_960/md_full_2/metrics_dict.csv
-    - nodes/md_960/md_full_2/model
-    - nodes/md_960/md_full_2/structures.h5
-    - nodes/md_960/md_full_2/structures.json
-    params:
-    - md_960_md_full_2
-    - md_960_md_full_2+thermostat
-  md_960_md_full_4:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_960_md_full_4
-    deps:
-    - nodes/md_960/AddData/atoms.h5
-    - nodes/md_960/AddData/node-meta.json
-    - nodes/models/Apax_2/apax_model
-    - nodes/models/Apax_2/metrics.json
-    - nodes/models/Apax_2/node-meta.json
-    - nodes/models/Apax_2/train_atoms.extxyz
-    - nodes/models/Apax_2/val_atoms.extxyz
-    metrics:
-    - nodes/md_960/md_full_4/node-meta.json:
-        cache: false
-    - nodes/md_960/md_full_4/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_960/md_full_4/metrics_dict.csv
-    - nodes/md_960/md_full_4/model
-    - nodes/md_960/md_full_4/structures.h5
-    - nodes/md_960/md_full_4/structures.json
-    params:
-    - md_960_md_full_4
-    - md_960_md_full_4+thermostat
-  md_960_md_full_8:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_960_md_full_8
-    deps:
-    - nodes/md_960/AddData/atoms.h5
-    - nodes/md_960/AddData/node-meta.json
-    - nodes/models/Apax_3/apax_model
-    - nodes/models/Apax_3/metrics.json
-    - nodes/models/Apax_3/node-meta.json
-    - nodes/models/Apax_3/train_atoms.extxyz
-    - nodes/models/Apax_3/val_atoms.extxyz
-    metrics:
-    - nodes/md_960/md_full_8/node-meta.json:
-        cache: false
-    - nodes/md_960/md_full_8/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_960/md_full_8/metrics_dict.csv
-    - nodes/md_960/md_full_8/model
-    - nodes/md_960/md_full_8/structures.h5
-    - nodes/md_960/md_full_8/structures.json
-    params:
-    - md_960_md_full_8
-    - md_960_md_full_8+thermostat
-  md_960_md_normal:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_960_md_normal
-    deps:
-    - nodes/md_960/AddData/atoms.h5
-    - nodes/md_960/AddData/node-meta.json
-    - nodes/models/Apax/apax_model
-    - nodes/models/Apax/metrics.json
-    - nodes/models/Apax/node-meta.json
-    - nodes/models/Apax/train_atoms.extxyz
-    - nodes/models/Apax/val_atoms.extxyz
-    metrics:
-    - nodes/md_960/md_normal/node-meta.json:
-        cache: false
-    - nodes/md_960/md_normal/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_960/md_normal/metrics_dict.csv
-    - nodes/md_960/md_normal/model
-    - nodes/md_960/md_normal/structures.h5
-    - nodes/md_960/md_normal/structures.json
-    params:
-    - md_960_md_normal
-    - md_960_md_normal+thermostat
-  md_960_md_shallow_16:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_960_md_shallow_16
-    deps:
-    - nodes/md_960/AddData/atoms.h5
-    - nodes/md_960/AddData/node-meta.json
-    - nodes/models/Apax_5/apax_model
-    - nodes/models/Apax_5/metrics.json
-    - nodes/models/Apax_5/node-meta.json
-    - nodes/models/Apax_5/train_atoms.extxyz
-    - nodes/models/Apax_5/val_atoms.extxyz
-    metrics:
-    - nodes/md_960/md_shallow_16/node-meta.json:
-        cache: false
-    - nodes/md_960/md_shallow_16/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_960/md_shallow_16/metrics_dict.csv
-    - nodes/md_960/md_shallow_16/model
-    - nodes/md_960/md_shallow_16/structures.h5
-    - nodes/md_960/md_shallow_16/structures.json
-    params:
-    - md_960_md_shallow_16
-    - md_960_md_shallow_16+thermostat
-  md_960_md_shallow_32:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_960_md_shallow_32
-    deps:
-    - nodes/md_960/AddData/atoms.h5
-    - nodes/md_960/AddData/node-meta.json
-    - nodes/models/Apax_6/apax_model
-    - nodes/models/Apax_6/metrics.json
-    - nodes/models/Apax_6/node-meta.json
-    - nodes/models/Apax_6/train_atoms.extxyz
-    - nodes/models/Apax_6/val_atoms.extxyz
-    metrics:
-    - nodes/md_960/md_shallow_32/node-meta.json:
-        cache: false
-    - nodes/md_960/md_shallow_32/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_960/md_shallow_32/metrics_dict.csv
-    - nodes/md_960/md_shallow_32/model
-    - nodes/md_960/md_shallow_32/structures.h5
-    - nodes/md_960/md_shallow_32/structures.json
-    params:
-    - md_960_md_shallow_32
-    - md_960_md_shallow_32+thermostat
-  md_960_md_shallow_8:
-    cmd: zntrack run ipsuite.nodes.ASEMD --name md_960_md_shallow_8
-    deps:
-    - nodes/md_960/AddData/atoms.h5
-    - nodes/md_960/AddData/node-meta.json
-    - nodes/models/Apax_4/apax_model
-    - nodes/models/Apax_4/metrics.json
-    - nodes/models/Apax_4/node-meta.json
-    - nodes/models/Apax_4/train_atoms.extxyz
-    - nodes/models/Apax_4/val_atoms.extxyz
-    metrics:
-    - nodes/md_960/md_shallow_8/node-meta.json:
-        cache: false
-    - nodes/md_960/md_shallow_8/steps_before_stopping.json:
-        cache: false
-    outs:
-    - nodes/md_960/md_shallow_8/metrics_dict.csv
-    - nodes/md_960/md_shallow_8/model
-    - nodes/md_960/md_shallow_8/structures.h5
-    - nodes/md_960/md_shallow_8/structures.json
-    params:
-    - md_960_md_shallow_8
-    - md_960_md_shallow_8+thermostat
-  models_AddData:
-    cmd: zntrack run ipsuite.nodes.AddData --name models_AddData
+  data_AddData:
+    cmd: zntrack run ipsuite.nodes.AddData --name data_AddData
     deps:
     - train_atoms.extxyz
-    metrics:
-    - nodes/models/AddData/node-meta.json:
-        cache: false
-    outs:
-    - nodes/models/AddData/atoms.h5
     params:
-    - models_AddData
-  models_AddData_1:
-    cmd: zntrack run ipsuite.nodes.AddData --name models_AddData_1
+    - data_AddData
+    outs:
+    - nodes/data/AddData/atoms.h5
+    metrics:
+    - nodes/data/AddData/node-meta.json:
+        cache: false
+  data_AddData_1:
+    cmd: zntrack run ipsuite.nodes.AddData --name data_AddData_1
     deps:
     - val_atoms.extxyz
-    metrics:
-    - nodes/models/AddData_1/node-meta.json:
-        cache: false
-    outs:
-    - nodes/models/AddData_1/atoms.h5
     params:
-    - models_AddData_1
-  models_Apax:
-    cmd: zntrack run apax.nodes.model.Apax --name models_Apax
+    - data_AddData_1
+    outs:
+    - nodes/data/AddData_1/atoms.h5
+    metrics:
+    - nodes/data/AddData_1/node-meta.json:
+        cache: false
+  data_ConfigurationSelection:
+    cmd: zntrack run ipsuite.nodes.RandomSelection --name data_ConfigurationSelection
     deps:
-    - nodes/models/AddData/atoms.h5
-    - nodes/models/AddData/node-meta.json
-    - nodes/models/AddData_1/atoms.h5
-    - nodes/models/AddData_1/node-meta.json
-    metrics:
-    - nodes/models/Apax/metrics.json:
-        cache: false
-    - nodes/models/Apax/node-meta.json:
-        cache: false
-    outs:
-    - nodes/models/Apax/apax_model
-    - nodes/models/Apax/train_atoms.extxyz
-    - nodes/models/Apax/val_atoms.extxyz
+    - nodes/data/AddData/atoms.h5
+    - nodes/data/AddData/node-meta.json
     params:
-    - models_Apax
-    - configs/config_full.yaml: null
-  models_Apax_1:
-    cmd: zntrack run apax.nodes.model.Apax --name models_Apax_1
+    - data_ConfigurationSelection
+    outs:
+    - nodes/data/ConfigurationSelection/selected_configurations.json
+    - nodes/data/ConfigurationSelection/selection.png
+    metrics:
+    - nodes/data/ConfigurationSelection/node-meta.json:
+        cache: false
+  data_ConfigurationSelection_1:
+    cmd: zntrack run ipsuite.nodes.RandomSelection --name data_ConfigurationSelection_1
     deps:
-    - nodes/models/AddData/atoms.h5
-    - nodes/models/AddData/node-meta.json
-    - nodes/models/AddData_1/atoms.h5
-    - nodes/models/AddData_1/node-meta.json
-    metrics:
-    - nodes/models/Apax_1/metrics.json:
-        cache: false
-    - nodes/models/Apax_1/node-meta.json:
-        cache: false
-    outs:
-    - nodes/models/Apax_1/apax_model
-    - nodes/models/Apax_1/train_atoms.extxyz
-    - nodes/models/Apax_1/val_atoms.extxyz
+    - nodes/data/AddData_1/atoms.h5
+    - nodes/data/AddData_1/node-meta.json
     params:
-    - models_Apax_1
-    - configs/config_full_2.yaml: null
-  models_Apax_2:
-    cmd: zntrack run apax.nodes.model.Apax --name models_Apax_2
+    - data_ConfigurationSelection_1
+    outs:
+    - nodes/data/ConfigurationSelection_1/selected_configurations.json
+    - nodes/data/ConfigurationSelection_1/selection.png
+    metrics:
+    - nodes/data/ConfigurationSelection_1/node-meta.json:
+        cache: false
+  models_ngpus_2_gm_bs8:
+    cmd: zntrack run apax.nodes.model.Apax --name models_ngpus_2_gm_bs8
     deps:
-    - nodes/models/AddData/atoms.h5
-    - nodes/models/AddData/node-meta.json
-    - nodes/models/AddData_1/atoms.h5
-    - nodes/models/AddData_1/node-meta.json
-    metrics:
-    - nodes/models/Apax_2/metrics.json:
-        cache: false
-    - nodes/models/Apax_2/node-meta.json:
-        cache: false
-    outs:
-    - nodes/models/Apax_2/apax_model
-    - nodes/models/Apax_2/train_atoms.extxyz
-    - nodes/models/Apax_2/val_atoms.extxyz
+    - nodes/data/AddData/atoms.h5
+    - nodes/data/AddData/node-meta.json
+    - nodes/data/AddData_1/atoms.h5
+    - nodes/data/AddData_1/node-meta.json
     params:
-    - models_Apax_2
-    - configs/config_full_4.yaml: null
-  models_Apax_3:
-    cmd: zntrack run apax.nodes.model.Apax --name models_Apax_3
+    - models_ngpus_2_gm_bs8
+    - configs/gm_bs8.yaml:
+    outs:
+    - nodes/models/ngpus_2/gm_bs8/apax_model
+    - nodes/models/ngpus_2/gm_bs8/train_atoms.extxyz
+    - nodes/models/ngpus_2/gm_bs8/val_atoms.extxyz
+    metrics:
+    - nodes/models/ngpus_2/gm_bs8/metrics.json:
+        cache: false
+    - nodes/models/ngpus_2/gm_bs8/node-meta.json:
+        cache: false
+  models_ngpus_2_gm_bs32:
+    cmd: zntrack run apax.nodes.model.Apax --name models_ngpus_2_gm_bs32
     deps:
-    - nodes/models/AddData/atoms.h5
-    - nodes/models/AddData/node-meta.json
-    - nodes/models/AddData_1/atoms.h5
-    - nodes/models/AddData_1/node-meta.json
-    metrics:
-    - nodes/models/Apax_3/metrics.json:
-        cache: false
-    - nodes/models/Apax_3/node-meta.json:
-        cache: false
-    outs:
-    - nodes/models/Apax_3/apax_model
-    - nodes/models/Apax_3/train_atoms.extxyz
-    - nodes/models/Apax_3/val_atoms.extxyz
+    - nodes/data/AddData/atoms.h5
+    - nodes/data/AddData/node-meta.json
+    - nodes/data/AddData_1/atoms.h5
+    - nodes/data/AddData_1/node-meta.json
     params:
-    - models_Apax_3
-    - configs/config_full_8.yaml: null
-  models_Apax_4:
-    cmd: zntrack run apax.nodes.model.Apax --name models_Apax_4
+    - models_ngpus_2_gm_bs32
+    - configs/gm_bs32.yaml:
+    outs:
+    - nodes/models/ngpus_2/gm_bs32/apax_model
+    - nodes/models/ngpus_2/gm_bs32/train_atoms.extxyz
+    - nodes/models/ngpus_2/gm_bs32/val_atoms.extxyz
+    metrics:
+    - nodes/models/ngpus_2/gm_bs32/metrics.json:
+        cache: false
+    - nodes/models/ngpus_2/gm_bs32/node-meta.json:
+        cache: false
+  models_ngpus_2_gm_bs16:
+    cmd: zntrack run apax.nodes.model.Apax --name models_ngpus_2_gm_bs16
     deps:
-    - nodes/models/AddData/atoms.h5
-    - nodes/models/AddData/node-meta.json
-    - nodes/models/AddData_1/atoms.h5
-    - nodes/models/AddData_1/node-meta.json
-    metrics:
-    - nodes/models/Apax_4/metrics.json:
-        cache: false
-    - nodes/models/Apax_4/node-meta.json:
-        cache: false
-    outs:
-    - nodes/models/Apax_4/apax_model
-    - nodes/models/Apax_4/train_atoms.extxyz
-    - nodes/models/Apax_4/val_atoms.extxyz
+    - nodes/data/AddData/atoms.h5
+    - nodes/data/AddData/node-meta.json
+    - nodes/data/AddData_1/atoms.h5
+    - nodes/data/AddData_1/node-meta.json
     params:
-    - models_Apax_4
-    - configs/config_shallow_8.yaml: null
-  models_Apax_5:
-    cmd: zntrack run apax.nodes.model.Apax --name models_Apax_5
+    - models_ngpus_2_gm_bs16
+    - configs/gm_bs16.yaml:
+    outs:
+    - nodes/models/ngpus_2/gm_bs16/apax_model
+    - nodes/models/ngpus_2/gm_bs16/train_atoms.extxyz
+    - nodes/models/ngpus_2/gm_bs16/val_atoms.extxyz
+    metrics:
+    - nodes/models/ngpus_2/gm_bs16/metrics.json:
+        cache: false
+    - nodes/models/ngpus_2/gm_bs16/node-meta.json:
+        cache: false
+  models_ngpus_2_gm_bs64:
+    cmd: zntrack run apax.nodes.model.Apax --name models_ngpus_2_gm_bs64
     deps:
-    - nodes/models/AddData/atoms.h5
-    - nodes/models/AddData/node-meta.json
-    - nodes/models/AddData_1/atoms.h5
-    - nodes/models/AddData_1/node-meta.json
-    metrics:
-    - nodes/models/Apax_5/metrics.json:
-        cache: false
-    - nodes/models/Apax_5/node-meta.json:
-        cache: false
-    outs:
-    - nodes/models/Apax_5/apax_model
-    - nodes/models/Apax_5/train_atoms.extxyz
-    - nodes/models/Apax_5/val_atoms.extxyz
+    - nodes/data/AddData/atoms.h5
+    - nodes/data/AddData/node-meta.json
+    - nodes/data/AddData_1/atoms.h5
+    - nodes/data/AddData_1/node-meta.json
     params:
-    - models_Apax_5
-    - configs/config_shallow_16.yaml: null
-  models_Apax_6:
-    cmd: zntrack run apax.nodes.model.Apax --name models_Apax_6
+    - models_ngpus_2_gm_bs64
+    - configs/gm_bs64.yaml:
+    outs:
+    - nodes/models/ngpus_2/gm_bs64/apax_model
+    - nodes/models/ngpus_2/gm_bs64/train_atoms.extxyz
+    - nodes/models/ngpus_2/gm_bs64/val_atoms.extxyz
+    metrics:
+    - nodes/models/ngpus_2/gm_bs64/metrics.json:
+        cache: false
+    - nodes/models/ngpus_2/gm_bs64/node-meta.json:
+        cache: false
+  models_ngpus_2_equiv_bs8:
+    cmd: zntrack run apax.nodes.model.Apax --name models_ngpus_2_equiv_bs8
     deps:
-    - nodes/models/AddData/atoms.h5
-    - nodes/models/AddData/node-meta.json
-    - nodes/models/AddData_1/atoms.h5
-    - nodes/models/AddData_1/node-meta.json
-    metrics:
-    - nodes/models/Apax_6/metrics.json:
-        cache: false
-    - nodes/models/Apax_6/node-meta.json:
-        cache: false
-    outs:
-    - nodes/models/Apax_6/apax_model
-    - nodes/models/Apax_6/train_atoms.extxyz
-    - nodes/models/Apax_6/val_atoms.extxyz
+    - nodes/data/AddData/atoms.h5
+    - nodes/data/AddData/node-meta.json
+    - nodes/data/AddData_1/atoms.h5
+    - nodes/data/AddData_1/node-meta.json
     params:
-    - models_Apax_6
-    - configs/config_shallow_32.yaml: null
+    - models_ngpus_2_equiv_bs8
+    - configs/equiv_bs8.yaml:
+    outs:
+    - nodes/models/ngpus_2/equiv_bs8/apax_model
+    - nodes/models/ngpus_2/equiv_bs8/train_atoms.extxyz
+    - nodes/models/ngpus_2/equiv_bs8/val_atoms.extxyz
+    metrics:
+    - nodes/models/ngpus_2/equiv_bs8/metrics.json:
+        cache: false
+    - nodes/models/ngpus_2/equiv_bs8/node-meta.json:
+        cache: false
+  models_ngpus_2_equiv_bs16:
+    cmd: zntrack run apax.nodes.model.Apax --name models_ngpus_2_equiv_bs16
+    deps:
+    - nodes/data/AddData/atoms.h5
+    - nodes/data/AddData/node-meta.json
+    - nodes/data/AddData_1/atoms.h5
+    - nodes/data/AddData_1/node-meta.json
+    params:
+    - models_ngpus_2_equiv_bs16
+    - configs/equiv_bs16.yaml:
+    outs:
+    - nodes/models/ngpus_2/equiv_bs16/apax_model
+    - nodes/models/ngpus_2/equiv_bs16/train_atoms.extxyz
+    - nodes/models/ngpus_2/equiv_bs16/val_atoms.extxyz
+    metrics:
+    - nodes/models/ngpus_2/equiv_bs16/metrics.json:
+        cache: false
+    - nodes/models/ngpus_2/equiv_bs16/node-meta.json:
+        cache: false
+  models_ngpus_2_equiv_bs32:
+    cmd: zntrack run apax.nodes.model.Apax --name models_ngpus_2_equiv_bs32
+    deps:
+    - nodes/data/AddData/atoms.h5
+    - nodes/data/AddData/node-meta.json
+    - nodes/data/AddData_1/atoms.h5
+    - nodes/data/AddData_1/node-meta.json
+    params:
+    - models_ngpus_2_equiv_bs32
+    - configs/equiv_bs32.yaml:
+    outs:
+    - nodes/models/ngpus_2/equiv_bs32/apax_model
+    - nodes/models/ngpus_2/equiv_bs32/train_atoms.extxyz
+    - nodes/models/ngpus_2/equiv_bs32/val_atoms.extxyz
+    metrics:
+    - nodes/models/ngpus_2/equiv_bs32/metrics.json:
+        cache: false
+    - nodes/models/ngpus_2/equiv_bs32/node-meta.json:
+        cache: false
+  models_ngpus_2_equiv_bs64:
+    cmd: zntrack run apax.nodes.model.Apax --name models_ngpus_2_equiv_bs64
+    deps:
+    - nodes/data/AddData/atoms.h5
+    - nodes/data/AddData/node-meta.json
+    - nodes/data/AddData_1/atoms.h5
+    - nodes/data/AddData_1/node-meta.json
+    params:
+    - models_ngpus_2_equiv_bs64
+    - configs/equiv_bs64.yaml:
+    outs:
+    - nodes/models/ngpus_2/equiv_bs64/apax_model
+    - nodes/models/ngpus_2/equiv_bs64/train_atoms.extxyz
+    - nodes/models/ngpus_2/equiv_bs64/val_atoms.extxyz
+    metrics:
+    - nodes/models/ngpus_2/equiv_bs64/metrics.json:
+        cache: false
+    - nodes/models/ngpus_2/equiv_bs64/node-meta.json:
+        cache: false
