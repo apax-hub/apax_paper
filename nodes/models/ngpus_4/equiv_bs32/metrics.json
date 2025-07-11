@@ -1,0 +1,10 @@
+{
+    "epoch": 14.0,
+    "epoch_time": 2.98241,
+    "train_energy_mae": 4.49381,
+    "train_forces_mae": 0.72866,
+    "train_loss": 23.84362,
+    "val_energy_mae": 3.27841,
+    "val_forces_mae": 0.6968,
+    "val_loss": 20.65577
+}
