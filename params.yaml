@@ -1,0 +1,1245 @@
+analysis_ConfigurationSelection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    n_configurations: 10
+    selection_method: max_dist
+analysis_bal:
+    base_feature_map:
+        layer_name: dense_1
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 10
+    rank_all: true
+    selection_method: max_dist
+chuncked_training_AddData:
+    lines_to_read: null
+chuncked_training_Apax:
+    nl_skin: 0.5
+    transformations: null
+chuncked_training_md_normal:
+    data_id: -1
+    repeat: null
+eval_PredictionMetrics:
+    figure_ymax: {}
+md_1920_AddData:
+    lines_to_read: null
+md_1920_md_full_2:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_1920_md_full_2+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_1920_md_full_4:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_1920_md_full_4+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_1920_md_full_8:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_1920_md_full_8+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_1920_md_normal:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_1920_md_normal+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_1920_md_shallow_16:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_1920_md_shallow_16+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_1920_md_shallow_32:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_1920_md_shallow_32+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_1920_md_shallow_8:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_1920_md_shallow_8+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_3840_AddData:
+    lines_to_read: null
+md_3840_md_full_2:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_3840_md_full_2+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_3840_md_full_4:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_3840_md_full_4+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_3840_md_full_8:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_3840_md_full_8+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_3840_md_normal:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_3840_md_normal+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_3840_md_shallow_16:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_3840_md_shallow_16+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_3840_md_shallow_32:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_3840_md_shallow_32+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_3840_md_shallow_8:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_3840_md_shallow_8+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_480_AddData:
+    lines_to_read: null
+md_480_md_full_2:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_480_md_full_2+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_480_md_full_4:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_480_md_full_4+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_480_md_full_8:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_480_md_full_8+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_480_md_normal:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_480_md_normal+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_480_md_shallow_16:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_480_md_shallow_16+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_480_md_shallow_32:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_480_md_shallow_32+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_480_md_shallow_8:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_480_md_shallow_8+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_7680_AddData:
+    lines_to_read: null
+md_7680_md_full_2:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_7680_md_full_2+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_7680_md_full_4:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_7680_md_full_4+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_7680_md_full_8:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_7680_md_full_8+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_7680_md_normal:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_7680_md_normal+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_7680_md_shallow_16:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_7680_md_shallow_16+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_7680_md_shallow_32:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_7680_md_shallow_32+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_7680_md_shallow_8:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_7680_md_shallow_8+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_960_AddData:
+    lines_to_read: null
+md_960_md_full_2:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_960_md_full_2+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_960_md_full_4:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_960_md_full_4+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_960_md_full_8:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_960_md_full_8+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_960_md_normal:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_960_md_normal+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_960_md_shallow_16:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_960_md_shallow_16+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_960_md_shallow_32:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_960_md_shallow_32+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_960_md_shallow_8:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 100000
+    use_momenta: false
+    wrap: false
+md_960_md_shallow_8+thermostat:
+    friction: 0.01
+    temperature: 400
+    time_step: 0.5
+md_ASEMD:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 200
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_ASEMD+thermostat:
+    friction: 1.0e-05
+    temperature: 300
+    time_step: 0.5
+md_ASEMD_1:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 2500
+    seed: 1
+    steps: 1000000
+    use_momenta: false
+    wrap: false
+md_ASEMD_1+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_ASEMD_2:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 2500
+    seed: 2
+    steps: 1000000
+    use_momenta: false
+    wrap: false
+md_ASEMD_2+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_ASEMD_3:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 100
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_ASEMD_3+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_ASEMD_4:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 100
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_ASEMD_4+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_ASEMD_5:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 100
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_ASEMD_5+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_ASEMD_6:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 100
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_ASEMD_6+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_ASEMD_7:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 100
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_ASEMD_7+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_ApaxCalibrate:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 480.0
+            width: 3.0
+md_ApaxCalibrate_1:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 960.0
+            width: 3.0
+md_ApaxCalibrate_2:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 1920.0
+            width: 3.0
+md_ApaxCalibrate_3:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 3840.0
+            width: 3.0
+md_ApaxCalibrate_4:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 7680.0
+            width: 3.0
+md_ApaxCalibrate_5:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 15360.0
+            width: 3.0
+md_ApaxCalibrate_6:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 15360.0
+            width: 3.0
+md_ApaxEnsemble:
+    nl_skin: 0.5
+    transformations:
+        udd:
+            height: 1.0
+            width: 0.5
+md_ConfigurationSelection:
+    indices:
+        _type: slice
+        value:
+            start: 0
+            step: null
+            stop: 750
+md_ConfigurationSelection_1:
+    indices:
+        _type: slice
+        value:
+            start: 0
+            step: null
+            stop: 750
+md_model_1:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 42.0
+            width: 1.2
+md_model_2:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 9600.0
+            width: 1.3
+md_model_4:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 19200.0
+            width: 1.3
+md_model_8:
+    batch_size: 2
+    criterion: ma_cal
+    nl_skin: 0.5
+    optimizer_bounds:
+    - 0.01
+    - 100.0
+    shared_factor: true
+    transformations:
+        udd:
+            height: 38400.0
+            width: 1.3
+md_udd_1:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 100
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_udd_1+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_1_seed_0:
+    data_id: 0
+    data_ids: null
+    dump_rate: 10
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 200
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_udd_1_seed_0+thermostat:
+    friction: 1.0e-05
+    temperature: 300
+    time_step: 0.5
+md_udd_1_seed_1:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 2500
+    seed: 1
+    steps: 1000000
+    use_momenta: false
+    wrap: false
+md_udd_1_seed_1+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_1_seed_2:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 2500
+    seed: 2
+    steps: 1000000
+    use_momenta: false
+    wrap: false
+md_udd_1_seed_2+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_2_seed_0:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 200
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_udd_2_seed_0+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_2_seed_1:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 2500
+    seed: 1
+    steps: 1000000
+    use_momenta: false
+    wrap: false
+md_udd_2_seed_1+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_2_seed_2:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 2500
+    seed: 2
+    steps: 1000000
+    use_momenta: false
+    wrap: false
+md_udd_2_seed_2+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_4:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 100
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_udd_4+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_4_seed_0:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 200
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_udd_4_seed_0+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_4_seed_1:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 2500
+    seed: 1
+    steps: 1000000
+    use_momenta: false
+    wrap: false
+md_udd_4_seed_1+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_4_seed_2:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 2500
+    seed: 2
+    steps: 1000000
+    use_momenta: false
+    wrap: false
+md_udd_4_seed_2+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_8_seed_0:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 200
+    seed: 0
+    steps: 200000
+    use_momenta: false
+    wrap: false
+md_udd_8_seed_0+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_8_seed_1:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 2500
+    seed: 1
+    steps: 1000000
+    use_momenta: false
+    wrap: false
+md_udd_8_seed_1+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+md_udd_8_seed_2:
+    data_id: 0
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 2500
+    seed: 2
+    steps: 1000000
+    use_momenta: false
+    wrap: false
+md_udd_8_seed_2+thermostat:
+    friction: 0.001
+    temperature: 300
+    time_step: 0.5
+models_AddData:
+    lines_to_read: null
+models_AddData_1:
+    lines_to_read: null
+models_Apax:
+    nl_skin: 0.5
+    transformations: null
+models_Apax_1:
+    nl_skin: 0.5
+    transformations: null
+models_Apax_2:
+    nl_skin: 0.5
+    transformations: null
+models_Apax_3:
+    nl_skin: 0.5
+    transformations: null
+models_Apax_4:
+    nl_skin: 0.5
+    transformations: null
+models_Apax_5:
+    nl_skin: 0.5
+    transformations: null
+models_Apax_6:
+    nl_skin: 0.5
+    transformations: null
+models_ConfigurationSelection:
+    n_configurations: 1000
+    seed: 1234
+models_ConfigurationSelection_1:
+    n_configurations: 100
+    seed: 1234
+models_MD22Dataset:
+    dataset: Ac-Ala3-NHMe

@@ -1,0 +1,224 @@
+plots:
+- nodes/md/udd_1_seed_0/metrics_dict.csv: {}
+stages:
+  analysis_bal:
+    cmd: zntrack run apax.nodes.BatchKernelSelection --name analysis_bal
+    deps:
+    - nodes/md/ASEMD/metrics_dict.csv
+    - nodes/md/ASEMD/model
+    - nodes/md/ASEMD/node-meta.json
+    - nodes/md/ASEMD/steps_before_stopping.json
+    - nodes/md/ASEMD/structures.h5
+    - nodes/md/ASEMD/structures.json
+    - nodes/md/udd_1_seed_0/metrics_dict.csv
+    - nodes/md/udd_1_seed_0/model
+    - nodes/md/udd_1_seed_0/node-meta.json
+    - nodes/md/udd_1_seed_0/steps_before_stopping.json
+    - nodes/md/udd_1_seed_0/structures.h5
+    - nodes/md/udd_1_seed_0/structures.json
+    - nodes/models/Apax_1/apax_model
+    - nodes/models/Apax_1/metrics.json
+    - nodes/models/Apax_1/node-meta.json
+    - nodes/models/Apax_1/train_atoms.extxyz
+    - nodes/models/Apax_1/val_atoms.extxyz
+    - nodes/models/ConfigurationSelection/node-meta.json
+    - nodes/models/ConfigurationSelection/selected_configurations.json
+    - nodes/models/ConfigurationSelection/selection.png
+    metrics:
+    - nodes/analysis/bal/node-meta.json:
+        cache: false
+    outs:
+    - nodes/analysis/bal/distances.png
+    - nodes/analysis/bal/features.png
+    - nodes/analysis/bal/selected_configurations.json
+    - nodes/analysis/bal/selection.png
+    params:
+    - analysis_bal
+  eval_Prediction:
+    cmd: zntrack run ipsuite.nodes.Prediction --name eval_Prediction
+    deps:
+    - nodes/models/Apax_1/apax_model
+    - nodes/models/Apax_1/metrics.json
+    - nodes/models/Apax_1/node-meta.json
+    - nodes/models/Apax_1/train_atoms.extxyz
+    - nodes/models/Apax_1/val_atoms.extxyz
+    - nodes/models/ConfigurationSelection_1/node-meta.json
+    - nodes/models/ConfigurationSelection_1/selected_configurations.json
+    - nodes/models/ConfigurationSelection_1/selection.png
+    metrics:
+    - nodes/eval/Prediction/node-meta.json:
+        cache: false
+    outs:
+    - nodes/eval/Prediction/atoms.h5
+  eval_PredictionMetrics:
+    cmd: zntrack run ipsuite.nodes.PredictionMetrics --name eval_PredictionMetrics
+    deps:
+    - nodes/eval/Prediction/atoms.h5
+    - nodes/eval/Prediction/node-meta.json
+    - nodes/models/ConfigurationSelection_1/node-meta.json
+    - nodes/models/ConfigurationSelection_1/selected_configurations.json
+    - nodes/models/ConfigurationSelection_1/selection.png
+    metrics:
+    - nodes/eval/PredictionMetrics/energy.json:
+        cache: false
+    - nodes/eval/PredictionMetrics/forces.json:
+        cache: false
+    - nodes/eval/PredictionMetrics/node-meta.json:
+        cache: false
+    - nodes/eval/PredictionMetrics/stress.json:
+        cache: false
+    - nodes/eval/PredictionMetrics/stress_deviat.json:
+        cache: false
+    - nodes/eval/PredictionMetrics/stress_hydro.json:
+        cache: false
+    outs:
+    - nodes/eval/PredictionMetrics/data.npz
+    - nodes/eval/PredictionMetrics/plots
+    params:
+    - eval_PredictionMetrics
+  md_ASEMD:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_ASEMD
+    deps:
+    - nodes/models/Apax_1/apax_model
+    - nodes/models/Apax_1/metrics.json
+    - nodes/models/Apax_1/node-meta.json
+    - nodes/models/Apax_1/train_atoms.extxyz
+    - nodes/models/Apax_1/val_atoms.extxyz
+    - nodes/models/ConfigurationSelection/node-meta.json
+    - nodes/models/ConfigurationSelection/selected_configurations.json
+    - nodes/models/ConfigurationSelection/selection.png
+    metrics:
+    - nodes/md/ASEMD/node-meta.json:
+        cache: false
+    - nodes/md/ASEMD/steps_before_stopping.json:
+        cache: false
+    outs:
+    - nodes/md/ASEMD/metrics_dict.csv
+    - nodes/md/ASEMD/model
+    - nodes/md/ASEMD/structures.h5
+    - nodes/md/ASEMD/structures.json
+    params:
+    - md_ASEMD
+    - md_ASEMD+thermostat
+  md_model_1:
+    cmd: zntrack run apax.nodes.model.ApaxCalibrate --name md_model_1
+    deps:
+    - nodes/models/Apax_1/apax_model
+    - nodes/models/Apax_1/metrics.json
+    - nodes/models/Apax_1/node-meta.json
+    - nodes/models/Apax_1/train_atoms.extxyz
+    - nodes/models/Apax_1/val_atoms.extxyz
+    - nodes/models/ConfigurationSelection/node-meta.json
+    - nodes/models/ConfigurationSelection/selected_configurations.json
+    - nodes/models/ConfigurationSelection/selection.png
+    metrics:
+    - nodes/md/model_1/metrics.json:
+        cache: false
+    - nodes/md/model_1/node-meta.json:
+        cache: false
+    params:
+    - md_model_1
+  md_udd_1_seed_0:
+    cmd: zntrack run ipsuite.nodes.ASEMD --name md_udd_1_seed_0
+    deps:
+    - nodes/md/model_1/metrics.json
+    - nodes/md/model_1/node-meta.json
+    - nodes/models/ConfigurationSelection/node-meta.json
+    - nodes/models/ConfigurationSelection/selected_configurations.json
+    - nodes/models/ConfigurationSelection/selection.png
+    metrics:
+    - nodes/md/udd_1_seed_0/node-meta.json:
+        cache: false
+    - nodes/md/udd_1_seed_0/steps_before_stopping.json:
+        cache: false
+    outs:
+    - nodes/md/udd_1_seed_0/metrics_dict.csv
+    - nodes/md/udd_1_seed_0/model
+    - nodes/md/udd_1_seed_0/structures.h5
+    - nodes/md/udd_1_seed_0/structures.json
+    params:
+    - md_udd_1_seed_0
+    - md_udd_1_seed_0+thermostat
+  models_Apax:
+    cmd: zntrack run apax.nodes.model.Apax --name models_Apax
+    deps:
+    - nodes/models/ConfigurationSelection/node-meta.json
+    - nodes/models/ConfigurationSelection/selected_configurations.json
+    - nodes/models/ConfigurationSelection/selection.png
+    - nodes/models/ConfigurationSelection_1/node-meta.json
+    - nodes/models/ConfigurationSelection_1/selected_configurations.json
+    - nodes/models/ConfigurationSelection_1/selection.png
+    metrics:
+    - nodes/models/Apax/metrics.json:
+        cache: false
+    - nodes/models/Apax/node-meta.json:
+        cache: false
+    outs:
+    - nodes/models/Apax/apax_model
+    - nodes/models/Apax/train_atoms.extxyz
+    - nodes/models/Apax/val_atoms.extxyz
+    params:
+    - models_Apax
+    - configs/config_shallow_pre.yaml: null
+  models_Apax_1:
+    cmd: zntrack run apax.nodes.model.Apax --name models_Apax_1
+    deps:
+    - nodes/models/Apax/apax_model
+    - nodes/models/Apax/metrics.json
+    - nodes/models/Apax/node-meta.json
+    - nodes/models/Apax/train_atoms.extxyz
+    - nodes/models/Apax/val_atoms.extxyz
+    - nodes/models/ConfigurationSelection/node-meta.json
+    - nodes/models/ConfigurationSelection/selected_configurations.json
+    - nodes/models/ConfigurationSelection/selection.png
+    - nodes/models/ConfigurationSelection_1/node-meta.json
+    - nodes/models/ConfigurationSelection_1/selected_configurations.json
+    - nodes/models/ConfigurationSelection_1/selection.png
+    metrics:
+    - nodes/models/Apax_1/metrics.json:
+        cache: false
+    - nodes/models/Apax_1/node-meta.json:
+        cache: false
+    outs:
+    - nodes/models/Apax_1/apax_model
+    - nodes/models/Apax_1/train_atoms.extxyz
+    - nodes/models/Apax_1/val_atoms.extxyz
+    params:
+    - models_Apax_1
+    - configs/config_shallow.yaml: null
+  models_ConfigurationSelection:
+    cmd: zntrack run ipsuite.nodes.RandomSelection --name models_ConfigurationSelection
+    deps:
+    - nodes/models/MD22Dataset/atoms.h5
+    - nodes/models/MD22Dataset/node-meta.json
+    metrics:
+    - nodes/models/ConfigurationSelection/node-meta.json:
+        cache: false
+    outs:
+    - nodes/models/ConfigurationSelection/selected_configurations.json
+    - nodes/models/ConfigurationSelection/selection.png
+    params:
+    - models_ConfigurationSelection
+  models_ConfigurationSelection_1:
+    cmd: zntrack run ipsuite.nodes.RandomSelection --name models_ConfigurationSelection_1
+    deps:
+    - nodes/models/ConfigurationSelection/node-meta.json
+    - nodes/models/ConfigurationSelection/selected_configurations.json
+    - nodes/models/ConfigurationSelection/selection.png
+    metrics:
+    - nodes/models/ConfigurationSelection_1/node-meta.json:
+        cache: false
+    outs:
+    - nodes/models/ConfigurationSelection_1/selected_configurations.json
+    - nodes/models/ConfigurationSelection_1/selection.png
+    params:
+    - models_ConfigurationSelection_1
+  models_MD22Dataset:
+    cmd: zntrack run ipsuite.nodes.MD22Dataset --name models_MD22Dataset
+    metrics:
+    - nodes/models/MD22Dataset/node-meta.json:
+        cache: false
+    outs:
+    - nodes/models/MD22Dataset/atoms.h5
+    params:
+    - models_MD22Dataset

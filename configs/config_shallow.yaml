@@ -1,0 +1,98 @@
+n_epochs: 1000
+seed: 1
+patience: null
+n_jitted_steps: 1
+data_parallel: True
+weight_average: null
+
+data:
+
+  dataset:
+    processing: cached
+    shuffle_buffer_size: 500
+
+  additional_properties_info: {}
+
+  batch_size: 4
+  valid_batch_size: 25
+
+  shift_method: "per_element_regression_shift"
+  shift_options: {"energy_regularisation": 1.0}
+
+  scale_method: "per_element_force_rms_scale"
+  scale_options: {}
+
+  pos_unit: Ang
+  energy_unit: eV
+
+model:
+  name: equiv-mp
+  features: 20
+  max_degree: 2
+  num_iterations: 2
+
+  nn: [32]
+
+  basis:
+    name: bessel
+    n_basis: 7
+    r_max: 5.0
+
+  ensemble:
+    kind: shallow
+    n_members: 8
+    force_variance: true
+
+
+  use_ntk: false
+  calc_stress: false
+  use_zbl: false
+
+  b_init: zeros
+  w_init: normal
+  descriptor_dtype: fp32
+  readout_dtype: fp32
+  scale_shift_dtype: fp32
+
+loss:
+- name: energy
+  loss_type: nll
+  weight: 1.0
+  atoms_exponent: 1
+- name: forces
+  loss_type: nll
+  atoms_exponent: 1
+
+metrics:
+- name: energy
+  reductions:
+  - mae
+- name: forces
+  reductions:
+  - mae
+
+optimizer:
+  name: adam
+  kwargs: {}
+  emb_lr: 0.005
+  nn_lr: 0.005
+  scale_lr: 0.001
+  shift_lr: 0.005
+  zbl_lr: 0.001
+  schedule:
+    end_value: 1.0e-06
+    name: linear
+    transition_begin: 0
+
+callbacks:
+- name: csv
+
+checkpoints:
+  ckpt_interval: 1
+  # The options below are used for transfer learning
+  base_model_checkpoint: null
+  reset_layers: []
+
+progress_bar:
+  disable_epoch_pbar: false
+  disable_batch_pbar: true
