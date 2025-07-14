@@ -1,0 +1,98 @@
+n_epochs: 150
+seed: 666
+patience: null
+n_jitted_steps: 1
+data_parallel: False
+weight_average: null
+
+data:
+  directory: models/
+  experiment: apax
+
+  dataset:
+    processing: cached
+    shuffle_buffer_size: 500
+
+  additional_properties_info: {}
+
+  batch_size: 1
+  valid_batch_size: 20
+
+  shift_method: "per_element_regression_shift"
+  shift_options: {"energy_regularisation": 1.0}
+
+  scale_method: "per_element_force_rms_scale"
+  scale_options: {}
+
+  pos_unit: Ang
+  energy_unit: eV
+
+model:
+  use_ntk: false
+  name: gmnn
+  basis:
+    name: bessel
+    n_basis: 16
+    r_max: 6.5
+
+  ensemble:
+    kind: shallow
+    n_members: 16
+
+  n_radial: 5
+  n_contr: 8
+  nn: [256, 256]
+
+  calc_stress: false
+
+  b_init: zeros
+  w_init: lecun
+  descriptor_dtype: fp32
+  readout_dtype: fp32
+  scale_shift_dtype: fp64
+  emb_init: uniform
+
+loss:
+- name: energy
+  loss_type: crps
+  weight: 1.0
+  atoms_exponent: 1
+- name: forces
+  loss_type: crps
+  weight: 4.0
+  atoms_exponent: 1
+  
+metrics:
+- name: energy
+  reductions:
+  - mae
+  - mse
+- name: forces
+  reductions:
+  - mae
+  - mse
+
+optimizer:
+  name: adam
+  kwargs: {}
+  emb_lr: 0.0005
+  nn_lr: 0.0005
+  scale_lr: 0.0005
+  shift_lr: 0.0005
+  schedule:
+    name: cyclic_cosine
+    period: 40
+    decay_factor: 0.95
+
+callbacks:
+- name: csv
+
+checkpoints:
+  ckpt_interval: 500
+  # The options below are used for transfer learning
+  base_model_checkpoint: null
+  reset_layers: []
+
+progress_bar:
+  disable_epoch_pbar: false
+  disable_batch_pbar: true
