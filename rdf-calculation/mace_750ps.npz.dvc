@@ -1,0 +1,5 @@
+outs:
+- md5: fef271b6fafa320a325d855ea6a77f01
+  size: 7238
+  hash: md5
+  path: mace_750ps.npz

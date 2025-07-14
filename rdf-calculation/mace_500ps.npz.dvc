@@ -1,0 +1,5 @@
+outs:
+- md5: 5ae164314a940f0f23a68a21e84525f4
+  size: 7238
+  hash: md5
+  path: mace_500ps.npz
