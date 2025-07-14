@@ -1,0 +1,5 @@
+[core]
+    remote = origin
+['remote "origin"']
+    url = s3://moritz-rene.schaefer-public/apax_paper
+    endpointurl = https://minio.icp.uni-stuttgart.de
