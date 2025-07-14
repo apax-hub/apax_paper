@@ -1,0 +1,643 @@
+PROD_MD_T_MD_373K:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 50000
+    use_momenta: true
+    wrap: false
+PROD_MD_T_MD_373K+thermostat:
+    friction: 0.001
+    temperature: 400
+    time_step: 0.5
+PROD_MD_dummy:
+    data_id: -1
+    repeat: null
+PROD_MD_dummy2:
+    data_id: -1
+    repeat: null
+PROD_MD_prod_373K:
+    data_id: -1
+    repeat: null
+PROD_MD_production_MD_373K:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: false
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 1000
+    seed: 42
+    steps: 2000000
+    use_momenta: true
+    wrap: false
+PROD_MD_production_MD_373K+thermostat:
+    friction: 0.001
+    temperature: 400
+    time_step: 0.5
+cycle_0_Apax:
+    nl_skin: 0.5
+    transformations: null
+cycle_0_ConfigurationSelection:
+    n_configurations: 20
+    seed: 1234
+cycle_0_PredictionMetrics:
+    figure_ymax: {}
+cycle_0_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+cycle_0_apax_sample_md+checks+1:
+    max_temperature: 700
+cycle_0_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+cycle_0_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+cycle_0_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+cycle_0_bal_selection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 30
+    rank_all: true
+    selection_method: max_dist
+cycle_1_Apax:
+    nl_skin: 0.5
+    transformations: null
+cycle_1_ConfigurationSelection:
+    n_configurations: 20
+    seed: 1234
+cycle_1_PredictionMetrics:
+    figure_ymax: {}
+cycle_1_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+cycle_1_apax_sample_md+checks+1:
+    max_temperature: 700
+cycle_1_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+cycle_1_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+cycle_1_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+cycle_1_bal_selection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 30
+    rank_all: true
+    selection_method: max_dist
+cycle_2_Apax:
+    nl_skin: 0.5
+    transformations: null
+cycle_2_ConfigurationSelection:
+    n_configurations: 20
+    seed: 1234
+cycle_2_PredictionMetrics:
+    figure_ymax: {}
+cycle_2_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+cycle_2_apax_sample_md+checks+1:
+    max_temperature: 700
+cycle_2_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+cycle_2_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+cycle_2_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+cycle_2_bal_selection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 30
+    rank_all: true
+    selection_method: max_dist
+cycle_3_Apax:
+    nl_skin: 0.5
+    transformations: null
+cycle_3_ConfigurationSelection:
+    n_configurations: 20
+    seed: 1234
+cycle_3_PredictionMetrics:
+    figure_ymax: {}
+cycle_3_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+cycle_3_apax_sample_md+checks+1:
+    max_temperature: 700
+cycle_3_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+cycle_3_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+cycle_3_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+cycle_3_bal_selection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 30
+    rank_all: true
+    selection_method: max_dist
+cycle_4_Apax:
+    nl_skin: 0.5
+    transformations: null
+cycle_4_ConfigurationSelection:
+    n_configurations: 20
+    seed: 1234
+cycle_4_PredictionMetrics:
+    figure_ymax: {}
+cycle_4_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+cycle_4_apax_sample_md+checks+1:
+    max_temperature: 700
+cycle_4_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+cycle_4_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+cycle_4_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+cycle_4_bal_selection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 30
+    rank_all: true
+    selection_method: max_dist
+cycle_5_Apax:
+    nl_skin: 0.5
+    transformations: null
+cycle_5_ConfigurationSelection:
+    n_configurations: 20
+    seed: 1234
+cycle_5_PredictionMetrics:
+    figure_ymax: {}
+cycle_5_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+cycle_5_apax_sample_md+checks+1:
+    max_temperature: 700
+cycle_5_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+cycle_5_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+cycle_5_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+cycle_5_bal_selection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 30
+    rank_all: true
+    selection_method: max_dist
+cycle_6_Apax:
+    nl_skin: 0.5
+    transformations: null
+cycle_6_ConfigurationSelection:
+    n_configurations: 20
+    seed: 1234
+cycle_6_PredictionMetrics:
+    figure_ymax: {}
+cycle_6_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+cycle_6_apax_sample_md+checks+1:
+    max_temperature: 700
+cycle_6_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+cycle_6_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+cycle_6_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+cycle_6_bal_selection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 30
+    rank_all: true
+    selection_method: max_dist
+cycle_7_Apax:
+    nl_skin: 0.5
+    transformations: null
+cycle_7_ConfigurationSelection:
+    n_configurations: 20
+    seed: 1234
+cycle_7_PredictionMetrics:
+    figure_ymax: {}
+cycle_7_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+cycle_7_apax_sample_md+checks+1:
+    max_temperature: 700
+cycle_7_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+cycle_7_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+cycle_7_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+cycle_7_bal_selection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 30
+    rank_all: true
+    selection_method: max_dist
+cycle_8_Apax:
+    nl_skin: 0.5
+    transformations: null
+cycle_8_ConfigurationSelection:
+    n_configurations: 20
+    seed: 1234
+cycle_8_PredictionMetrics:
+    figure_ymax: {}
+cycle_8_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+cycle_8_apax_sample_md+checks+1:
+    max_temperature: 700
+cycle_8_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+cycle_8_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+cycle_8_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+cycle_8_bal_selection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 30
+    rank_all: true
+    selection_method: max_dist
+cycle_9_Apax:
+    nl_skin: 0.5
+    transformations: null
+cycle_9_ConfigurationSelection:
+    n_configurations: 20
+    seed: 1234
+cycle_9_PredictionMetrics:
+    figure_ymax: {}
+cycle_9_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+cycle_9_apax_sample_md+checks+1:
+    max_temperature: 700
+cycle_9_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+cycle_9_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+cycle_9_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+cycle_9_bal_selection:
+    base_feature_map:
+        layer_name: dense_2
+        name: ll_grad
+    min_distance_threshold: 0.0
+    n_configurations: 30
+    rank_all: true
+    selection_method: max_dist
+setup_AddData:
+    lines_to_read: null
+setup_AddData_1:
+    lines_to_read: null
+setup_Apax:
+    nl_skin: 0.5
+    transformations: null
+setup_PredictionMetrics:
+    figure_ymax: {}
+setup_apax_sample_md:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 200000
+    use_momenta: false
+    wrap: false
+setup_apax_sample_md+checks+1:
+    max_temperature: 700
+setup_apax_sample_md+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+setup_apax_sample_md+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+setup_apax_sample_md+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+test_test:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 10000
+    use_momenta: false
+    wrap: false
+test_test+checks+1:
+    max_temperature: 700
+test_test+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+test_test+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+test_test+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
+test_test2:
+    data_id: -1
+    data_ids: null
+    dump_rate: 1000
+    pop_last: true
+    repeat:
+    - 1
+    - 1
+    - 1
+    sampling_rate: 50
+    seed: 42
+    steps: 10000
+    use_momenta: false
+    wrap: true
+test_test2+checks+1:
+    max_temperature: 700
+test_test2+checks+2:
+    larger_only: false
+    max_std: null
+    max_value: 3.0
+    minimum_window_size: 1
+    value: forces_uncertainty
+    window_size: 500
+test_test2+modifiers+0:
+    end_temperature: 523
+    interval: 1
+    num_oscillations: 3
+    start_temperature: 373
+    temperature_amplitude: 100
+test_test2+thermostat:
+    friction: 0.001
+    temperature: 373
+    time_step: 0.5
