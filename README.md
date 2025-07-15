@@ -18,7 +18,7 @@ Alternatively, the experiments can be reproduced by running `dvc repro`
     - Emim BF4 RDF calculations -> `emim_rdf_calc`
 - Training Parallelization -> `dp1`, ..., `dp8`
 - Inference Performance:
-      - Jax Performance -> `jax_performance`
-      - ASE Performance -> `ase_performance`
+    - Jax Performance -> `jax_performance`
+    - ASE Performance -> `ase_performance`
 - Inference Performance (Li3PO4) and RDF calculations-> `li3po4_rdfs`
 - Uncertainty Driven Dynamics -> `udd`
