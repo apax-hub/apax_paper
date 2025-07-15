@@ -10,8 +10,13 @@ Alternatively, the experiments can be reproduced by running `dvc repro`
 
 - Experiment-branch correspondence:
 - Batch Data Selection -> `bal`
-- Continuous Learning -> `continuous_learning`
+- Continuous Learning:
+    - 150 Epochs Training -> `cl150_training`
+    - 300 Epochs Training -> `cl300_training`
+    - 500 Epochs Training -> `cl500_training`
+    - Retraining Baseline -> `r1000_training`
+    - Emim BF4 RDF calculations -> `emim_rdf_calc`
 - Training Parallelization -> `dp1`, ..., `dp8`
 - Inference Performance (shallow ensembles) -> `perf_bench`
-- Inference Performance (Li3PO4) -> `perf_bench_li3po4`
+- Inference Performance (Li3PO4) and RDF calculations-> `li3po4_rdfs`
 - Uncertainty Driven Dynamics -> `udd`
